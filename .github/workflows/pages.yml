@@ -74,7 +74,11 @@ jobs:
       - name: Build CFP projections
         run: |
           python3 scripts/sync_championship_weekend.py
-          Rscript scripts/simulate_playoff.R 20000 current
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            Rscript scripts/simulate_playoff.R 20000 current --point-only
+          else
+            Rscript scripts/simulate_playoff.R 20000 current
+          fi
       - name: Keep proposed projection for review
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v4

@@ -43,3 +43,8 @@ const firstRound=html.split('<div class="mp-round mp-first">')[1].split('<div cl
 assert(/data-team="Team 22"[^>]*><b class="mp-seed">22\*<\/b>/.test(sidebar));
 assert(/data-team="Team 22"[^>]*><b class="mp-seed">12<\/b>/.test(firstRound));
 assert(!firstRound.includes('22*'));
+
+const explained=projectedHTML({games:[],seeds:bidSeeds,teams:rankedTeams,autoBids:['Team 22'],season:2026,esc,crestOf:ctx.crestOf,meta:{},projectionType:'predicted-scorelines',championshipScores:[{conference:'SEC',home_team:'Georgia',away_team:'Texas',home_points:31,away_points:15}]});
+assert(explained.includes('Championship scores behind this bracket'));
+assert(explained.includes('Georgia 31–15 Texas'));
+assert(!explained.includes('average final committee points'));

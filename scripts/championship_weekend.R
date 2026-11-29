@@ -104,6 +104,14 @@ export_championship_weekend <- function(input, simulations) {
   omitted <- input$games[input$games$game_type=='REG' & is.na(input$games$result),,drop=FALSE]
   poll <- read_json(file.path(viz,'cfp_rankings.json'))
   fitted <- read_json(file.path(viz,'committee_timeline_model.json'))
+  if('--point-only' %in% args) {
+    path <- file.path(viz,'playoff_current.json')
+    out <- read_json(path)
+    out$bracket <- weekend_point_projection(regular,input$teams,poll,fitted,fixtures,input$spec,model,out$teams)
+    write_json(out,path,auto_unbox=TRUE,pretty=TRUE,digits=8,null='null')
+    message('Refreshed predicted-scoreline bracket; probability draws preserved')
+    return(invisible(NULL))
+  }
   set.seed(20261204L)
   d <- weekend_draws(regular,input$teams,poll,fitted,fixtures,input$spec,model_results,simulations)
   names_draw <- rownames(d$seed)
@@ -140,7 +148,7 @@ export_championship_weekend <- function(input, simulations) {
   out$unavailable_regular_finals <- lapply(seq_len(nrow(omitted)),function(i) list(home=omitted$home_team[i],away=omitted$away_team[i]))
   out$regular_season_games_simulated <- 0L
   out$conference_method <- 'Confirmed championship participants are fixed in every draw; winners and margins alone vary. Unconfirmed fixtures are listed separately, never invented.'
-  out$bracket <- build_bracket(rows)
+  out$bracket <- weekend_point_projection(regular,input$teams,poll,fitted,fixtures,input$spec,model,rows)
   out$game_impacts <- NULL
   max_wins <- max(d$wins)
   out$win_dist <- setNames(lapply(seq_along(names_draw),function(i) as.list(tabulate(d$wins[i,]+1L,nbins=max_wins+1L))),names_draw)
@@ -151,4 +159,64 @@ export_championship_weekend <- function(input, simulations) {
   }),names_draw))
   write_json(out,template_path,auto_unbox=TRUE,pretty=TRUE,digits=8,null='null')
   message('Wrote championship-only projection: ',simulations,' draws; ',nrow(fixtures),' confirmed fixtures')
+}
+
+# Same probability, probit margin, points model and rounding as app.js predict/displayScore.
+weekend_scorelines <- function(fixtures, spec, football_model) {
+  side <- function(scorer, opponent, home) {
+    S <- unlist(football_model$teams[[scorer]], use.names=FALSE)
+    O <- unlist(football_model$teams[[opponent]], use.names=FALSE)
+    P <- football_model$points_v2
+    if(is.null(P) || is.null(P$team_inputs)) {
+      P <- football_model$points
+      return(P$intercept + sum(unlist(P$coef)*c(S[1],O[2],home)))
+    }
+    fallback <- c(28,28,P$league_pace,P$league_pace)
+    si <- unlist(P$team_inputs[[scorer]]); if(!length(si)) si <- fallback
+    oi <- unlist(P$team_inputs[[opponent]]); if(!length(oi)) oi <- fallback
+    x <- c(S[1],O[2],home,si[1],oi[2],si[3],oi[4],
+           si[1]*si[3]/P$league_pace,oi[2]*oi[4]/P$league_pace)
+    P$intercept + sum(unlist(P$coef)*x)
+  }
+  out <- fixtures
+  out$home_win_probability <- probability(fixtures$home_team,fixtures$away_team,fixtures$neutral==1,spec)
+  sigma <- spec$sigma %||% football_model$margin$sigma
+  margin <- qnorm(pmax(.001,pmin(.999,out$home_win_probability)))*sigma
+  for(i in seq_len(nrow(out))) {
+    h <- out$home_team[i]; a <- out$away_team[i]
+    total <- side(h,a,as.integer(out$neutral[i]!=1)) + side(a,h,0)
+    hp <- max(0,floor((total+margin[i])/2+.5)); ap <- max(0,floor((total-margin[i])/2+.5))
+    if(hp==ap) {if(margin[i]>=0) hp<-hp+1 else ap<-ap+1}
+    # A recorded championship final overrides the prediction.
+    if(!is.na(out$result[i])) {hp<-max(out$result[i],0);ap<-max(-out$result[i],0)}
+    out$home_points[i] <- hp; out$away_points[i] <- ap
+    out$result[i] <- hp-ap
+  }
+  out
+}
+
+weekend_point_projection <- function(regular,teams,poll,fitted,fixtures,spec,football_model,probability_rows) {
+  scores <- weekend_scorelines(fixtures,spec,football_model)
+  exact <- function(teams,games,week,spec) {
+    stopifnot(nrow(games)==nrow(scores))
+    games$result <- scores$result
+    list(games=games)
+  }
+  point <- weekend_draws(regular,teams,poll,fitted,scores,spec,exact,1L)
+  names_draw <- rownames(point$rank)
+  rows <- lapply(probability_rows,function(row) {
+    i <- match(row$team,names_draw)
+    row$predicted_resume_score <- 31-point$rank[i,1]
+    row$projected_rank <- point$rank[i,1]
+    row$conf_champ <- point$champions[i,1]
+    row
+  })
+  bracket <- build_bracket(rows)
+  bracket$selection_method <- 'Model-predicted championship scorelines; one coherent committee ranking and selection'
+  bracket$projection_type <- 'predicted-scorelines'
+  bracket$championship_scores <- lapply(seq_len(nrow(scores)),function(i) as.list(scores[i,]))
+  order <- order(point$rank[,1])
+  bracket$committee_rankings <- lapply(order,function(i) list(team=names_draw[i],rank=point$rank[i,1],
+    wins=point$wins[i,1],losses=point$losses[i,1]))
+  bracket
 }
