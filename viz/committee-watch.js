@@ -191,6 +191,35 @@
     wireHistory(host,history,esc);
     wireTeamLinks();
   }
-  root.CommitteeWatch={project,mount,staticScores,winPct,weeklyWindow,isTitle:title};
+
+  // Scenario transitions deliberately bypass the published board's calendar gate.
+  // Each regular-season week and championship weekend gets its own prior poll.
+  function scenarioTimeline({schedule,teams,poll,model}) {
+    if(!poll?.rankings || poll.rankings.length!==25 || ![1,2,3].includes(model?.version))
+      throw new Error('Current committee rankings and weekly model are required.');
+    const groups=new Map(), cutoff=String(poll.games_through).slice(0,10);
+    for(const g of schedule.filter(final)) {
+      if(day(g)<=cutoff || day(g)>'2026-12-06')continue;
+      const d=new Date(day(g)+'T12:00:00Z');
+      d.setUTCDate(d.getUTCDate()+(7-d.getUTCDay())%7);
+      const k=title(g)?'2026-12-06':d.toISOString().slice(0,10);
+      groups.set(k,Math.max(groups.get(k)||0,Date.parse(day(g))));
+    }
+    let current={...poll,rankings:poll.rankings.map(r=>({...r}))},order=[
+      ...current.rankings.slice().sort((a,b)=>a.rank-b.rank).map(r=>r.team),
+      ...teams.map(t=>t.team).filter(t=>!poll.rankings.some(r=>r.team===t)).sort()
+    ];
+    const transitions=[];
+    for(const [,timestamp] of [...groups].sort((a,b)=>a[0].localeCompare(b[0]))) {
+      const through=new Date(timestamp).toISOString().slice(0,10);
+      const scores=timelineScores(schedule,teams,current,through,model);
+      order=[...scores].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([t])=>t);
+      current={...current,games_through:through,rankings:order.slice(0,25).map((team,i)=>({team,rank:i+1}))};
+      transitions.push({through,rankings:current.rankings});
+    }
+    return {order,poll:current,transitions};
+  }
+
+  root.CommitteeWatch={scenarioTimeline,project,mount,staticScores,winPct,weeklyWindow,isTitle:title};
   if(typeof module!=='undefined')module.exports=root.CommitteeWatch;
 })(typeof window!=='undefined'?window:globalThis);
