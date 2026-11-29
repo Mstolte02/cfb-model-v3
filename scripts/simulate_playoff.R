@@ -21,7 +21,7 @@ if (utils::packageVersion("cfbseedR") < "0.3.0") {
 }
 
 args <- commandArgs(trailingOnly = TRUE)
-n_sims <- if (length(args) && grepl("^[0-9]+$", args[[1]])) as.integer(args[[1]]) else 2000L
+n_sims <- if (length(args) && grepl("^[0-9]+$", args[[1]])) as.integer(args[[1]]) else 20000L
 mode_arg <- if (length(args) >= 2L) args[[2]] else "both"
 if (!mode_arg %in% c("both", "preseason", "current")) {
   stop("mode must be one of: both, preseason, current")
@@ -32,6 +32,7 @@ source(file.path(root, "scripts", "playoff_record_odds.R"))
 source(file.path(root, "scripts", "committee_anchor.R"))
 source(file.path(root, "scripts", "committee_timeline.R"))
 source(file.path(root, "scripts", "conference_titles.R"))
+source(file.path(root, "scripts", "championship_weekend.R"))
 
 # cfbseedR splits work into chunks but deliberately leaves execution sequential
 # unless the caller selects a future plan. Use the runner's available cores while
@@ -444,6 +445,7 @@ export_run <- function(mode) {
   started <- Sys.time()
   message("starting ", mode, " projection")
   input <- make_inputs(mode)
+  if (mode == "current") return(export_championship_weekend(input, n_sims))
   set.seed(if (mode == "preseason") 20260825L else 20260913L)
   sim <- cfb_simulations(
     input$games, input$teams,
