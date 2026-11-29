@@ -894,7 +894,7 @@
   }
 
   /* Winner-only scenario builder and unified playoff paths. */
-  let scenarioMounted = false, pathsMounted = false;
+  let scenarioMounted = false, pathsMounted = false, championshipMounted = false;
   function simulationContext() {
     return {meta,playoff:playoffCurrent,schedule,ratings:ratings.teams,committee:committeeRankings,
       predict,crestOf,bracketFromSeeds,
@@ -903,6 +903,11 @@
         if(kh&&ka)return predict(g.h,g.a,g.n?"N":"A")?.pA??.5;
         return kh?FCS_WIN_P:ka?1-FCS_WIN_P:.5;
       }};
+  }
+  function renderChampionship() {
+    if(championshipMounted)return;
+    ChampionshipExplorer.mount(document.getElementById("championship-explorer"),{...simulationContext(),model:committeeTimeline});
+    championshipMounted=true;
   }
   function renderScenario() {
     if(scenarioMounted)return;
@@ -3328,6 +3333,7 @@
     else if (view === "matchup") renderMatchup();
     else if (view === "team") renderTeam();
     else if (view === "scenario") renderScenario();
+    else if (view === "championship") renderChampionship();
     else if (view === "ratings") renderRatings();
     else if (view === "players") renderPlayers();
     else if (view === "power") renderPower();
