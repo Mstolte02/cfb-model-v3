@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "scope": "championship-weekend-only",
+  "simulations": 20000,
+  "generated_at": "2026-11-29T05:35:35.957608+00:00",
+  "games": [
+    {
+      "conference": "Conference USA",
+      "home_team": "Liberty",
+      "away_team": "Jacksonville State",
+      "neutral": 0,
+      "result": null,
+      "id": "401869535"
+    },
+    {
+      "conference": "Sun Belt",
+      "home_team": "Georgia Southern",
+      "away_team": "Louisiana Tech",
+      "neutral": 0,
+      "result": null,
+      "id": "401869546"
+    },
+    {
+      "conference": "Big 12",
+      "home_team": "Utah",
+      "away_team": "Texas Tech",
+      "neutral": 1,
+      "result": null,
+      "id": "401869533"
+    },
+    {
+      "conference": "Pac-12",
+      "home_team": "Boise State",
+      "away_team": "San Diego State",
+      "neutral": 0,
+      "result": null,
+      "id": "401869542"
+    },
+    {
+      "conference": "ACC",
+      "home_team": "Miami",
+      "away_team": "Wake Forest",
+      "neutral": 1,
+      "result": null,
+      "id": "401858318"
+    },
+    {
+      "conference": "Mid-American",
+      "home_team": "Buffalo",
+      "away_team": "Toledo",
+      "neutral": 1,
+      "result": null,
+      "id": "401869536"
+    },
+    {
+      "conference": "SEC",
+      "home_team": "Georgia",
+      "away_team": "Texas",
+      "neutral": 1,
+      "result": null,
+      "id": "401869545"
+    },
+    {
+      "conference": "Big Ten",
+      "home_team": "UCLA",
+      "away_team": "Indiana",
+      "neutral": 1,
+      "result": null,
+      "id": "401869534"
+    },
+    {
+      "conference": "American Athletic",
+      "home_team": "UTSA",
+      "away_team": "North Texas",
+      "neutral": 0,
+      "result": null,
+      "id": "401869532"
+    }
+  ],
+  "unresolved": [
+    {
+      "conference": "Mountain West",
+      "home": "New Mexico",
+      "away": "TBD",
+      "id": "401874049"
+    }
+  ]
+}
