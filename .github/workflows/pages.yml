@@ -8,6 +8,11 @@ on:
     paths:
       - scripts/simulate_playoff.R
       - scripts/conference_titles.R
+      - scripts/championship_weekend.R
+      - scripts/sync_championship_weekend.py
+      - viz/data/championship_weekend.json
+      - tests/test_championship_weekend.R
+      - tests/test_championship_fixture_sync.py
       - tests/test_conference_titles.R
       - scripts/committee_anchor.R
       - scripts/committee_timeline.R
@@ -63,12 +68,13 @@ jobs:
           Rscript tests/test_committee_timeline.R
           Rscript tests/test_projected_bracket.R
           Rscript tests/test_conference_titles.R
+          Rscript tests/test_championship_weekend.R
+          python3 tests/test_championship_fixture_sync.py
           Rscript tests/test_preseason_snapshot.R
       - name: Build CFP projections
         run: |
-          # Rebuild once, then the simulator preserves the completed snapshot.
-          Rscript scripts/simulate_playoff.R 2000 preseason
-          Rscript scripts/simulate_playoff.R 2000 current
+          python3 scripts/sync_championship_weekend.py
+          Rscript scripts/simulate_playoff.R 20000 current
       - name: Keep proposed projection for review
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v4
@@ -85,7 +91,7 @@ jobs:
         run: |
           git config user.name "cfb-playoff-model[bot]"
           git config user.email "cfb-playoff-model[bot]@users.noreply.github.com"
-          git add viz/data/playoff_current.json viz/data/playoff_preseason.json
+          git add viz/data/playoff_current.json viz/data/championship_weekend.json viz/data/schedule.json
           if git diff --cached --quiet; then
             echo "Projection data is already current."
             exit 0
