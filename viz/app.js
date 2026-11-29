@@ -784,7 +784,7 @@
       : "Current projection — updates with completed games";
     const anchor = playoff.committee_anchor;
     document.getElementById("playoff-meta").innerHTML =
-      `<b>${snapshot}</b>. ${playoff.n_sims.toLocaleString()} simulated seasons. ${esc(playoff.basis || playoff.committee_proxy || "Football model projection")}${anchor ? `. <a href="${esc(anchor.source_url)}" target="_blank" rel="noopener">Committee release: ${esc(anchor.released)} ↗</a>` : ""}. The field, seeds and winners below are projections.`;
+      `<b>${snapshot}</b>. ${playoff.n_sims.toLocaleString()} ${playoff.simulation_scope==='championship-weekend-only'?'championship-weekend draws':'simulated seasons'}. ${esc(playoff.basis || playoff.committee_proxy || "Football model projection")}${anchor ? `. <a href="${esc(anchor.source_url)}" target="_blank" rel="noopener">Committee release: ${esc(anchor.released)} ↗</a>` : ""}. The field, seeds and winners below are projections.`;
 
     const P = playoff.teams;
     const byTeam = Object.fromEntries(P.map(t => [t.team, t]));
