@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-29T07:39:52Z",
+  "checked_at": "2026-11-29T20:40:03Z",
   "source": "CFBD /lines",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
-  "games": 1554,
-  "quotes": 2437,
-  "changed_quotes": 1,
-  "payload_hash": "4a170986de00daa57afa1548b9354d1dfa5956df66bd4a0da3f430e3e85ab16a"
+  "games": 1559,
+  "quotes": 2451,
+  "changed_quotes": 17,
+  "payload_hash": "46273ec8cb7eceffc479e7f90d179ba2686aa31bd8fc201336aa51df561b62dd"
 }
