@@ -31,6 +31,13 @@ changed[[2]]$predicted_resume_score <- 20.5
 lower <- build_bracket(changed)
 stopifnot(match('Alabama', lower$seeds) > 3,
           match('Notre Dame', lower$seeds) < match('Alabama', lower$seeds))
+# G6 point estimate follows national score order even when marginal bid odds disagree.
+g6_changed <- rows
+g6_changed[[7]]$g6_bid <- 0
+g6_changed[[11]]$g6_bid <- 1
+g6_bracket <- build_bracket(g6_changed)
+stopifnot('Team7' %in% unlist(g6_bracket$auto_bids),
+          !('Team11' %in% unlist(g6_bracket$auto_bids)))
 rows[[1]]$predicted_resume_score <- NULL
 stopifnot(inherits(try(build_bracket(rows), silent=TRUE), 'try-error'))
 cat('Projected bracket: one score order, independent-mode regression, loss movement, automatic bids and missing inputs passed\n')
