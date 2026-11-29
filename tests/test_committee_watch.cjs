@@ -139,3 +139,24 @@ test('unified model preserves nonlinear spacing, opponent-weighted regular margi
   assert.deepEqual(run(35).rows.map(r=>r.team),run(70).rows.map(r=>r.team));
   assert.ok(rank(run(35,true),winner)>rank(run(35,true),loser),'title margins must not enter regular-season term');
 });
+
+test('live board includes Saturday finals while leaving unfinished games unresolved',()=>{
+  const p={...poll,released:'2026-11-24',games_through:'2026-11-23'};
+  const base=schedule.filter(g=>g.d<='2026-11-23');
+  const completed={h:'Oregon',a:'Washington',d:'2026-11-28',hp:27,ap:33,f:1};
+  const unfinished={h:'Alabama',a:'Auburn',d:'2026-11-28',hp:23,ap:30,f:0};
+  const future={h:'Georgia',a:'Texas',d:'2026-12-05',hp:0,ap:35,f:1};
+  const snapshot=JSON.stringify(p);
+  const r=C.project({schedule:[...base,completed,unfinished,future],teams,poll:p,model:timeline,options:{includeCompleted:true},now:'2026-11-29T04:30:00Z'});
+  assert.equal(r.status,'live');assert.equal(r.pendingGames,1);assert.equal(r.newResults,true);
+  assert.equal(r.through,'2026-11-28');
+  assert.equal(r.rows.find(t=>t.team==='Oregon').results[0].result,'L');
+  assert.equal(r.rows.find(t=>t.team==='Washington').results[0].result,'W');
+  assert.equal(r.rows.find(t=>t.team==='Alabama').results.length,0);
+  assert.equal(r.rows.find(t=>t.team==='Georgia').results.length,0);
+  assert.equal(JSON.stringify(p),snapshot);
+});
+test('live board still rejects a stale official poll',()=>{
+  const r=runAt('2026-11-23T12:00:00Z',{options:{includeCompleted:true}});
+  assert.equal(r.status,'stale');assert.equal(r.newResults,false);
+});
