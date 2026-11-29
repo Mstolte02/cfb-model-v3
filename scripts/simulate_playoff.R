@@ -157,9 +157,9 @@ model_results <- function(teams, games, week_num, spec) {
 }
 
 make_inputs <- function(mode) {
-  # Selection Day precedes Army-Navy in 2026. Results after it cannot affect CFP.
+  # Freeze the completed regular-season calendar. Title fixtures are supplied separately.
   eligible_schedule <- if (mode == 'current') Filter(function(g)
-    as.Date(substr(g$d, 1, 10)) <= as.Date('2026-12-06'), schedule) else schedule
+    as.Date(substr(g$d, 1, 10)) <= as.Date('2026-11-29'), schedule) else schedule
   rows <- lapply(eligible_schedule, function(g) {
     played <- mode == "current" && isTRUE(as.logical(g$f)) && !is.null(g$hp) && !is.null(g$ap)
     data.frame(
