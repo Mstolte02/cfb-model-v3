@@ -74,3 +74,41 @@ test('a weekly advance retains its own prior poll for the next transition',()=>{
   const second=C.scenarioTimeline({...f,schedule:[...f.schedule,regular,...titles],poll:first.poll});
   assert.deepEqual(all.order,second.order);assert.equal(all.transitions.length,2);
 });
+test('simplified explorer accepts four title results and an explicit G6 qualifier',()=>{
+  const f=fixture(),titles=f.titles.slice(0,4),r=E.evaluate({...f,titles,g6Qualifier:'T5B'});
+  assert.equal(r.g6,'T5B');assert.ok(r.field.some(t=>t.team==='T5B'&&t.bid==='G6 qualifier'));
+  assert.throws(()=>E.evaluate({...f,titles,g6Qualifier:'Idle0'}));
+  assert.throws(()=>E.evaluate({...f,titles,g6Qualifier:'Missing'}));
+  const bs=E.bands({...f,titles,g6Qualifier:'T5B',conference:'SEC',team:'Idle0',winner:'T0B'});
+  assert.equal(bs[0].from,1);assert.equal(bs.at(-1).to,35);
+});
+test('G6 selection changes the bid without forcing seed twelve or changing ranks',()=>{
+  const f=fixture(),titles=f.titles.slice(0,4);
+  const a=E.evaluate({...f,titles,g6Qualifier:'T4A'}),b=E.evaluate({...f,titles,g6Qualifier:'T5B'});
+  assert.deepEqual(a.order,b.order);
+  const order=['T5B',...a.order.filter(t=>t!=='T5B')];
+  assert.equal(E.selectField(order,f.teams,titles,'T5B').field[0].team,'T5B');
+});
+test('confirmed 2026 championship participants are locked to the requested matchups',()=>{
+  assert.deepEqual(E.MATCHUPS.map(g=>[g.conf,g.h,g.a]),[
+    ['SEC','Georgia','Texas'],['ACC','Miami','Wake Forest'],['Big 12','Utah','Texas Tech'],['Big Ten','Indiana','UCLA']
+  ]);
+});
+test('simple UI has four winner cards, one G6 input and no participant setup',()=>{
+  const teamsData=require('../viz/data/teams.json'),ratings=require('../viz/data/ratings.json');
+  const nodes={},handlers={},host={innerHTML:'',querySelector:s=>nodes[s]||(nodes[s]={innerHTML:'',textContent:''}),addEventListener:(name,fn)=>handlers[name]=fn};
+  E.mount(host,{committee:require('../viz/data/cfp_rankings.json'),model:require('../viz/data/committee_timeline_model.json'),meta:teamsData,ratings:ratings.teams,schedule:require('../viz/data/schedule.json'),predict:()=>({pA:.6,margin:7}),crestOf:()=>({mark:'test.png'})});
+  assert.equal((host.innerHTML.match(/class="ce-card"/g)||[]).length,4);
+  assert.equal((host.innerHTML.match(/data-ce-g6/g)||[]).length,1);
+  assert.ok(!host.innerHTML.includes('data-ce-part'));
+  assert.ok(!host.innerHTML.includes('data-ce-regular'));
+  handlers.click({target:{closest:()=>({dataset:{ceAction:'model'}})}});
+  assert.ok(nodes['[data-ce-results]'].innerHTML.includes('<b>12</b>'));
+  handlers.change({target:{dataset:{ceG6:''},value:'Boise State'}});
+  assert.ok(nodes['[data-ce-results]'].innerHTML.includes('Boise State'));
+  handlers.click({target:{closest:()=>({dataset:{ceAction:'thresholds'}})}});
+  assert.ok(nodes['[data-ce-thresholds]'].innerHTML.includes('Georgia wins'));
+  assert.ok(nodes['[data-ce-thresholds]'].innerHTML.includes('Texas wins'));
+  handlers.click({target:{closest:()=>({dataset:{ceAction:'reset'}})}});
+  assert.ok(nodes['[data-ce-results]'].innerHTML.includes('Choose a G6 qualifier'));
+});
