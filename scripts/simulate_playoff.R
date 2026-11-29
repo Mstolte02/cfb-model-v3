@@ -374,8 +374,11 @@ build_bracket <- function(rows) {
   }
   pool <- rows[vapply(rows, function(x) x$conference %in% g6, logical(1))]
   if (length(pool)) {
-    score <- vapply(pool, row_number, numeric(1), key = "g6_bid")
-    take(pool[[which.max(score)]]$team)
+    # Point-estimate qualification must follow the same national score order as
+    # seeding, rather than the marginal frequency of winning a bid across draws.
+    score <- vapply(pool, row_number, numeric(1), key = "predicted_resume_score", fallback = -Inf)
+    ix <- order(-score, vapply(pool, `[[`, character(1), "team"))[1]
+    take(pool[[ix]]$team)
   }
   # Select and seed from ONE committee-score order. Independent seed modes can
   # combine incompatible forecasts (e.g. ND's #2 mode with Alabama's #3 mode).
