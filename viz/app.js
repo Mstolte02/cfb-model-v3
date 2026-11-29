@@ -789,6 +789,11 @@
     const P = playoff.teams;
     const byTeam = Object.fromEntries(P.map(t => [t.team, t]));
     const br = playoff.bracket;
+    const pointRanks = new Map((br?.committee_rankings||[]).map(r=>[r.team,r]));
+    const bracketTeams = P.map(t=>{
+      const r=pointRanks.get(t.team);
+      return r?{...t,predicted_resume_score:31-r.rank,projected_rank:r.rank,avg_wins:r.wins,avg_losses:r.losses}:t;
+    });
 
     if (!br) {
       document.getElementById("bracket").innerHTML =
@@ -801,8 +806,8 @@
         document.getElementById("bracket").innerHTML = '<p class="sub">The full-season preseason snapshot is being rebuilt.</p>';
       } else {
       document.getElementById("bracket").innerHTML = MarksPlayoff.projectedHTML({
-        games:G,seeds:br.seeds,teams:P,autoBids:br.auto_bids||[],season:playoff.season,
-        anchor,preseason:playoffVersion==="preseason",esc,crestOf,meta});
+        games:G,seeds:br.seeds,teams:bracketTeams,autoBids:br.auto_bids||[],season:playoff.season,
+        anchor,preseason:playoffVersion==="preseason",projectionType:br.projection_type,championshipScores:br.championship_scores||[],esc,crestOf,meta});
       }
     }
 
