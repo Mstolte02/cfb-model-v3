@@ -107,10 +107,13 @@
     if(ranked.length<poll.rankings.length)return {error:'The committee rankings name teams the model does not know.'};
     const cutoff=String(poll.games_through).slice(0,10);
     const window=weeklyWindow(now);
-    const stale=window.active&&cutoff!==window.baseline;
-    const pending=window.active&&!stale&&schedule.some(g=>g.st!=='postseason'&&day(g)>cutoff&&day(g)<=window.through&&!final(g));
-    const status=!window.active?'static':stale?'stale':pending?'pending':'projection';
-    const through=status==='projection'?window.through:cutoff;
+    const live=Boolean(o.includeCompleted);
+    const stale=live?cutoff<shift(window.today,-7):window.active&&cutoff!==window.baseline;
+    const target=live?window.today:window.through;
+    const pendingGames=schedule.filter(g=>g.st!=='postseason'&&day(g)>cutoff&&day(g)<=target&&!final(g)).length;
+    const pending=(window.active||live)&&!stale&&pendingGames>0;
+    const status=stale?'stale':live?'live':!window.active?'static':pending?'pending':'projection';
+    const through=status==='projection'||status==='live'?target:cutoff;
     const st=staticScores(teams,schedule,o),then=winPct(names,schedule,cutoff),currentPct=winPct(names,schedule,through);
     const proxy=new Map(names.map(t=>[t,o.weights.win_pct*then.get(t)+st.get(t).static]));
     // committee_anchor.R: spacing from the least-squares slope of score on committee rank.
@@ -120,7 +123,7 @@
     const intercept=mean(ranked.map(r=>proxy.get(r.team)+spacing*r.rank));
     const cfp=new Map(ranked.map(r=>[r.team,r.rank]));
     const anchor=new Map(names.map(t=>[t,cfp.has(t)?intercept-spacing*cfp.get(t):Math.min(proxy.get(t),intercept-spacing*26)]));
-    const timeline=[1,2,3].includes(model?.version)&&status==='projection'&&schedule.some(g=>final(g)&&day(g)>cutoff&&day(g)<=through)
+    const timeline=[1,2,3].includes(model?.version)&&['projection','live'].includes(status)&&schedule.some(g=>final(g)&&day(g)>cutoff&&day(g)<=through)
       ?timelineScores(schedule,teams,poll,through,model):null;
     const rows=names.map(t=>({team:t,current:cfp.get(t)??null,anchor:timeline?31-(cfp.get(t)??30):anchor.get(t),
       score:timeline?timeline.get(t):anchor.get(t)+o.weights.win_pct*(currentPct.get(t)-then.get(t)),pctThen:then.get(t),pctNow:currentPct.get(t),static:st.get(t).static}));
@@ -131,7 +134,7 @@
         const home=g.h===r.team,pf=home?g.hp:g.ap,pa=home?g.ap:g.hp;
         return {opponent:home?g.a:g.h,site:g.n?'vs':home?'':'at',result:pf>pa?'W':pf<pa?'L':'T',pf,pa,date:day(g)};});});
     const newResults=schedule.some(g=>final(g)&&day(g)>cutoff&&day(g)<=through);
-    return {rows,spacing,cutoff,through,status,released:poll.released,
+    return {rows,spacing,cutoff,through,status,pendingGames,released:poll.released,
       newResults,dropped:ranked.filter(r=>rows.find(x=>x.team===r.team).projected>25).map(r=>r.team)};
   }
 
@@ -166,7 +169,7 @@
   }
 
   function mount({host,schedule,teams,poll,model,history,archive,weights,esc,crestOf,wireTeamLinks}) {
-    const res=project({schedule,teams,poll,model,options:weights?{weights}:{}});
+    const res=project({schedule,teams,poll,model,options:{includeCompleted:true,...(weights?{weights}:{})}});
     if(res.error){host.innerHTML=`<p class="stock-empty">${esc(res.error)}</p>`;return;}
     const fmt=d=>{const [y,m,dd]=String(d).split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});};
     const crest=t=>{const c=crestOf(t);return `<span class="cw-crest" style="--plate:${c.plate}"><img src="${c.mark}" alt="" loading="lazy"></span>`;};
@@ -174,8 +177,8 @@
     const current=poll.rankings.map(r=>by.get(r.team));
     const projected=res.rows.slice(0,25);
     const move=r=>r.current==null?'<span class="cw-move cw-new">NEW</span>':r.change>0?`<span class="cw-move up">▲ ${r.change}</span>`:r.change<0?`<span class="cw-move down">▼ ${-r.change}</span>`:'<span class="cw-move">—</span>';
-    const statusText=res.status==='static'?'Static · projections update Sunday after games finish (Eastern Time)':res.status==='stale'?'Waiting for an updated official poll before projecting this week':res.status==='pending'?'Waiting for this week’s games to finish before updating':res.newResults?`After results through ${fmt(res.through)} · updates Sunday and Monday`:'No new results yet: matches the official order';
-    const games=r=>r.results.map(g=>`<span class="cw-game cw-${g.result}">${g.result} ${g.pf}–${g.pa} ${g.site?g.site+' ':''}${esc(g.opponent)}</span>`).join('')||`<span class="cw-game cw-idle">${res.status==='projection'?'No game':'—'}</span>`;
+    const statusText=res.status==='live'?(res.newResults?`Completed results through ${fmt(res.through)}${res.pendingGames?` · provisional: ${res.pendingGames} games remain today`:''}`:'No new completed results: matches the official order'):res.status==='static'?'Static · projections update Sunday after games finish (Eastern Time)':res.status==='stale'?'Waiting for an updated official poll before projecting this week':res.status==='pending'?'Waiting for this week’s games to finish before updating':res.newResults?`After results through ${fmt(res.through)} · updates Sunday and Monday`:'No new results yet: matches the official order';
+    const games=r=>r.results.map(g=>`<span class="cw-game cw-${g.result}">${g.result} ${g.pf}–${g.pa} ${g.site?g.site+' ':''}${esc(g.opponent)}</span>`).join('')||`<span class="cw-game cw-idle">${['projection','live'].includes(res.status)?'No completed game':'—'}</span>`;
     const row=(r,rank,side)=>`<li class="cw-row${side==='proj'&&r.change<0?' cw-fell':''}${side==='proj'&&(r.change>0||r.current==null)?' cw-rose':''}">
       <b class="cw-rank">${rank}</b>${crest(r.team)}<button type="button" class="team-link cw-team" data-team="${esc(r.team)}">${esc(r.team)}<small>${side==='proj'?r.recordNow:r.recordThen}</small></button>
       ${side==='proj'?`<span class="cw-last">${games(r)}</span>${move(r)}`:''}</li>`;
