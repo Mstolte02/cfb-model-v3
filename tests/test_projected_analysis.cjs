@@ -29,10 +29,10 @@ console.log('Analysis: conference races, every-team seed distribution and condit
 const rankedTeams=teams.map((t,i)=>({...t,conference:i===21||i===24?'Mountain West':'SEC'}));
 const bidSeeds=[...rankedTeams.slice(0,11).map(t=>t.team),'Team 22'];
 html=projectedHTML({games:[{top:'Team 5',bottom:'Team 22',p:.7}],seeds:bidSeeds,teams:rankedTeams,autoBids:['Team 22'],season:2026,esc,crestOf:ctx.crestOf,meta:{}});
-assert(html.includes('Projected committee #22'));
-assert(html.includes('Projected committee #25'));
-assert(html.includes('Team 22 · playoff seed 12'));
-assert(html.includes('Projected committee ranks · outside field'));
+assert(!html.includes('Projected committee #')); 
+assert(html.includes('* G6 automatic bid'));
+assert(!html.includes('Why this team gets the G6 bid'));
+assert(html.includes('Ranked teams outside the field'));
 assert(html.includes('data-team="Team 12"'));
 assert(/data-team="Team 12"[^>]*><b class="mp-seed">12<\/b>/.test(html));
-assert(/data-team="Team 22"[^>]*><b class="mp-seed">12<\/b>/.test(html));
+assert(/data-team="Team 22"[^>]*><b class="mp-seed">22\*<\/b>/.test(html));
