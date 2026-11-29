@@ -65,6 +65,41 @@
         "top12_overlap": 12,
         "top25_overlap": 23
       }
+    },
+    {
+      "target_release": "2026-12-01",
+      "captured_at": "2026-11-29T07:40:17.706Z",
+      "input_release": "2026-11-24",
+      "results_through": "2026-11-29",
+      "predicted": [
+        "Georgia",
+        "Utah",
+        "Texas",
+        "Notre Dame",
+        "Tennessee",
+        "Miami",
+        "Wake Forest",
+        "BYU",
+        "Texas Tech",
+        "Iowa",
+        "USC",
+        "Indiana",
+        "Alabama",
+        "Arizona",
+        "Oklahoma",
+        "Houston",
+        "UCLA",
+        "Florida",
+        "Ohio State",
+        "Oregon",
+        "Ole Miss",
+        "Washington",
+        "New Mexico",
+        "UTSA",
+        "Auburn"
+      ],
+      "actual": null,
+      "metrics": null
     }
   ]
 }

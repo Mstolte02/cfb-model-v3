@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-29T06:03:07Z",
+  "checked_at": "2026-11-29T07:39:52Z",
   "source": "CFBD /lines",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
   "results_source": "ESPN scoreboard",
   "lines_checked_this_check": true,
-  "lines_last_checked_at": "2026-11-29T06:03:07Z",
-  "quote_events": 11170,
-  "successful_checks": 362,
+  "lines_last_checked_at": "2026-11-29T07:39:52Z",
+  "quote_events": 11171,
+  "successful_checks": 363,
   "changed_quotes_this_check": 1,
   "games_with_quotes": 1554,
   "books_with_quotes": [
@@ -33,8 +33,8 @@
   "settlements": 27,
   "qualified_clv_observations": 22,
   "mean_consensus_clv": 0.006747278167910772,
-  "final_scores_published_this_check": 1,
-  "completed_rating_games_replayed": 758,
+  "final_scores_published_this_check": 2,
+  "completed_rating_games_replayed": 760,
   "availability": {
     "events": 1098,
     "last_event_at": "2026-10-25T15:57:07Z"
