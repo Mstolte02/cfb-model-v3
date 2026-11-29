@@ -41,3 +41,28 @@ for(i in 1:100){
 regular$result[1] <- NA_real_
 stopifnot(inherits(try(weekend_draws(regular,teams,poll,fitted,fixtures,NULL,fixed_results,2),silent=TRUE),'try-error'))
 cat('Championship-only draws: locked participants and regular records, no REG outcomes, weekly model parity, pod parity, 12-team selection passed\n')
+
+# The displayed bracket is one deterministic scoreline scenario, not marginal averages.
+for(e in parse('scripts/simulate_playoff.R')) {
+  if(is.call(e)&&identical(e[[1]],as.name('<-'))&&is.symbol(e[[2]])&&
+     as.character(e[[2]]) %in% c('row_number','build_bracket')) eval(e)
+}
+`%||%` <- function(x,y) if(is.null(x)) y else x
+probability <- function(home,away,neutral,spec) rep(.82,length(home))
+football <- list(margin=list(sigma=17.0736033627),points=list(intercept=23,coef=c(0,0,0)),
+  teams=setNames(lapply(names_fbs,function(t) c(0,0)),names_fbs))
+scorelines <- weekend_scorelines(fixtures,list(),football)
+stopifnot(all(scorelines$home_points==31),all(scorelines$away_points==15),all(scorelines$result==16))
+regular$result[1] <- 7
+probability_rows <- lapply(seq_along(names_fbs),function(i) list(team=names_fbs[i],
+  conference=conference[i],predicted_resume_score=26-i,conf_champ=if(grepl('B$',names_fbs[i])) 1 else 0,
+  seeds=as.list(rep(1/12,12))))
+before_rows <- probability_rows
+set.seed(42);before_rng <- .Random.seed
+bracket <- weekend_point_projection(regular,teams,poll,fitted,fixtures,list(),football,probability_rows)
+stopifnot(identical(before_rng,.Random.seed),identical(before_rows,probability_rows),
+          length(bracket$seeds)==12L,length(bracket$committee_rankings)==25L,
+          identical(bracket$projection_type,'predicted-scorelines'),
+          all(paste0('T',1:4,'A') %in% unlist(bracket$auto_bids)),
+          !any(paste0('T',1:4,'B') %in% unlist(bracket$auto_bids)))
+cat('Deterministic scoreline bracket: 31-15 alignment, coherent ranks, exact champions, unchanged probability rows and RNG passed\n')
