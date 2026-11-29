@@ -2,7 +2,7 @@
   "season": 2026,
   "scope": "championship-weekend-only",
   "simulations": 20000,
-  "generated_at": "2026-11-29T07:41:28.471726+00:00",
+  "generated_at": "2026-11-29T20:41:35.183954+00:00",
   "games": [
     {
       "conference": "Conference USA",
@@ -35,6 +35,14 @@
       "neutral": 0,
       "result": null,
       "id": "401869542"
+    },
+    {
+      "conference": "Mountain West",
+      "home_team": "New Mexico",
+      "away_team": "North Dakota State",
+      "neutral": 0,
+      "result": null,
+      "id": "401874049"
     },
     {
       "conference": "ACC",
@@ -77,12 +85,5 @@
       "id": "401869532"
     }
   ],
-  "unresolved": [
-    {
-      "conference": "Mountain West",
-      "home": "New Mexico",
-      "away": "TBD",
-      "id": "401874049"
-    }
-  ]
+  "unresolved": []
 }
