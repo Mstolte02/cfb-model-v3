@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-28T20:16:22Z",
-  "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback",
+  "checked_at": "2026-11-29T05:00:46Z",
+  "source": "CFBD /lines",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
   "results_source": "ESPN scoreboard",
   "lines_checked_this_check": true,
-  "lines_last_checked_at": "2026-11-28T20:16:22Z",
-  "quote_events": 11138,
-  "successful_checks": 359,
-  "changed_quotes_this_check": 84,
-  "games_with_quotes": 1553,
+  "lines_last_checked_at": "2026-11-29T05:00:46Z",
+  "quote_events": 11166,
+  "successful_checks": 360,
+  "changed_quotes_this_check": 28,
+  "games_with_quotes": 1554,
   "books_with_quotes": [
     "Bovada",
     "DraftKings"
@@ -27,34 +27,14 @@
     "reason": "scheduled"
   },
   "frozen_model_snapshots_this_check": 0,
-  "current_candidates": [
-    {
-      "game_id": 401860927,
-      "week": 13,
-      "start": "2026-11-29T03:00:00.000Z",
-      "home": "Fresno State",
-      "away": "Oregon State",
-      "side": "away",
-      "team": "Oregon State",
-      "model_side_p": 0.6457612048642659,
-      "consensus_side_p": 0.4159556807783563,
-      "gap": 0.2298055240859096,
-      "best_price": 132.0,
-      "break_even_p": 0.43103448275862066,
-      "books": 2,
-      "historical_lower_80": 0.2983475937178055,
-      "uncertainty_cleared": false,
-      "gate": "80% Jeffreys lower bound > best-price break-even + 1pp",
-      "model_fingerprint": "2ca96bcf1aa48184"
-    }
-  ],
+  "current_candidates": [],
   "entries": 27,
   "new_entries_this_check": 0,
   "settlements": 27,
   "qualified_clv_observations": 22,
   "mean_consensus_clv": 0.006747278167910772,
-  "final_scores_published_this_check": 6,
-  "completed_rating_games_replayed": 717,
+  "final_scores_published_this_check": 39,
+  "completed_rating_games_replayed": 756,
   "availability": {
     "events": 1098,
     "last_event_at": "2026-10-25T15:57:07Z"
