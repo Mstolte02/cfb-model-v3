@@ -33,10 +33,10 @@
   },
   "cfbd_lines": {
    "book": "DraftKings",
-   "as_of": "2026-11-24T03:23:57Z",
+   "as_of": "2026-11-30T21:33:47Z",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
    "timestamp_semantics": "weekly board lock; Monday 12:30 PM ET",
-   "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback"
+   "source": "ESPN scoreboard (DraftKings)"
   }
  },
  "markets": {
@@ -35166,92 +35166,288 @@
    }
   },
   {
+   "id": 401869535,
+   "week": 14,
+   "start": "2026-12-04T23:00Z",
+   "home": "Liberty",
+   "away": "Jacksonville State",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -13.5,
+     "spreadOpen": -12.5,
+     "homeMoneyline": -550.0,
+     "awayMoneyline": 410.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.775212103649,
+    "homeMargin": 12.90973453,
+    "homePower": 0.69514,
+    "awayPower": 0.536558
+   }
+  },
+  {
+   "id": 401869546,
+   "week": 14,
+   "start": "2026-12-05T00:00Z",
+   "home": "Georgia Southern",
+   "away": "Louisiana Tech",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -3.0,
+     "spreadOpen": -3.5,
+     "homeMoneyline": -148.0,
+     "awayMoneyline": 124.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.673707910975,
+    "homeMargin": 7.68611136,
+    "homePower": 0.664314,
+    "awayPower": 0.595431
+   }
+  },
+  {
+   "id": 401869533,
+   "week": 14,
+   "start": "2026-12-05T01:00Z",
+   "home": "Utah",
+   "away": "Texas Tech",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": -2.5,
+     "spreadOpen": -2.5,
+     "homeMoneyline": -142.0,
+     "awayMoneyline": 120.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.550653701103,
+    "homeMargin": 2.17369326,
+    "homePower": 0.835993,
+    "awayPower": 0.812535
+   }
+  },
+  {
    "id": 401869542,
    "week": 14,
-   "start": "2026-12-05T01:00:00.000Z",
+   "start": "2026-12-05T01:00Z",
    "home": "Boise State",
    "away": "San Diego State",
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -15.5,
+     "spread": -16.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -750,
-     "awayMoneyline": 525,
-     "source": "CFBD /lines",
-     "retrieved_at": "2026-11-24T03:23:57Z"
+     "homeMoneyline": -750.0,
+     "awayMoneyline": 525.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-24T03:23:57Z",
-    "recordedAt": "2026-11-24T03:23:57Z",
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "3c37c0288bc7a2ff",
-    "homeWinProbability": 0.863708190051,
-    "homeMargin": 18.73199948,
-    "homePower": 0.674324,
-    "awayPower": 0.397024
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.874302709742,
+    "homeMargin": 19.58288769,
+    "homePower": 0.682015,
+    "awayPower": 0.39128
+   }
+  },
+  {
+   "id": 401874049,
+   "week": 14,
+   "start": "2026-12-05T02:00Z",
+   "home": "New Mexico",
+   "away": "North Dakota State",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -7.0,
+     "spreadOpen": -7.5,
+     "homeMoneyline": -270.0,
+     "awayMoneyline": 220.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.766956504814,
+    "homeMargin": 12.44427533,
+    "homePower": 0.62172,
+    "awayPower": 0.4635
    }
   },
   {
    "id": 401858318,
    "week": 14,
-   "start": "2026-12-05T17:00:00.000Z",
+   "start": "2026-12-05T17:00Z",
    "home": "Miami",
    "away": "Wake Forest",
-   "neutral": false,
+   "neutral": true,
    "books": {
     "DraftKings": {
-     "spread": -2.5,
-     "spreadOpen": -3,
-     "homeMoneyline": -142,
-     "awayMoneyline": 120,
-     "source": "CFBD /lines",
-     "retrieved_at": "2026-11-24T03:23:57Z"
+     "spread": -3.5,
+     "spreadOpen": -3.0,
+     "homeMoneyline": -166.0,
+     "awayMoneyline": 140.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-24T03:23:57Z",
-    "recordedAt": "2026-11-24T03:23:57Z",
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "3c37c0288bc7a2ff",
-    "homeWinProbability": 0.532200042319,
-    "homeMargin": 1.37957061,
-    "homePower": 0.875063,
-    "awayPower": 0.892469
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.475863421535,
+    "homeMargin": -1.03360842,
+    "homePower": 0.883539,
+    "awayPower": 0.891882
    }
   },
   {
-   "id": 401862844,
-   "week": 15,
-   "start": "2026-12-12T20:00:00.000Z",
-   "home": "Army",
-   "away": "Navy",
-   "neutral": false,
+   "id": 401869536,
+   "week": 14,
+   "start": "2026-12-05T17:00Z",
+   "home": "Buffalo",
+   "away": "Toledo",
+   "neutral": true,
    "books": {
     "DraftKings": {
-     "spread": 2.5,
-     "spreadOpen": 2.5,
-     "homeMoneyline": 120,
-     "awayMoneyline": -142,
-     "source": "CFBD /lines",
-     "retrieved_at": "2026-11-24T03:23:57Z"
+     "spread": 7.5,
+     "spreadOpen": 6.0,
+     "homeMoneyline": 240.0,
+     "awayMoneyline": -298.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-24T03:23:57Z",
-    "recordedAt": "2026-11-24T03:23:57Z",
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "3c37c0288bc7a2ff",
-    "homeWinProbability": 0.60553630437,
-    "homeMargin": 4.57066702,
-    "homePower": 0.502112,
-    "awayPower": 0.483133
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.210922817856,
+    "homeMargin": -13.71391736,
+    "homePower": 0.318327,
+    "awayPower": 0.558536
+   }
+  },
+  {
+   "id": 401869545,
+   "week": 14,
+   "start": "2026-12-05T21:00Z",
+   "home": "Georgia",
+   "away": "Texas",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": -9.5,
+     "spreadOpen": -9.5,
+     "homeMoneyline": -375.0,
+     "awayMoneyline": 295.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.820938609336,
+    "homeMargin": 15.68975335,
+    "homePower": 0.961056,
+    "awayPower": 0.86622
+   }
+  },
+  {
+   "id": 401869532,
+   "week": 14,
+   "start": "2026-12-06T01:00Z",
+   "home": "UTSA",
+   "away": "North Texas",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -7.5,
+     "spreadOpen": -7.5,
+     "homeMoneyline": -305.0,
+     "awayMoneyline": 245.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.568812965095,
+    "homeMargin": 2.95975811,
+    "homePower": 0.526007,
+    "awayPower": 0.53546
+   }
+  },
+  {
+   "id": 401869534,
+   "week": 14,
+   "start": "2026-12-06T01:00Z",
+   "home": "UCLA",
+   "away": "Indiana",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": 14.0,
+     "spreadOpen": 11.5,
+     "homeMoneyline": 455.0,
+     "awayMoneyline": -625.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-11-30T21:33:47Z"
+    }
+   },
+   "modelSnapshot": {
+    "lockedAt": "2026-11-30T21:33:47Z",
+    "recordedAt": "2026-11-30T21:33:47Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "41cd2ed42ec0ed9d",
+    "homeWinProbability": 0.170166390384,
+    "homeMargin": -16.27981618,
+    "homePower": 0.613612,
+    "awayPower": 0.841681
    }
   }
  ],
  "weekly_lock": {
-  "locked_at": "2026-11-24T03:23:57Z",
+  "locked_at": "2026-11-30T21:33:47Z",
   "cadence": "Monday 12:30 PM ET",
   "timezone": "America/New_York",
   "reason": "scheduled"

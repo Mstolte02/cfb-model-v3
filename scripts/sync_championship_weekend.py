@@ -35,6 +35,8 @@ def fixtures(events, meta):
         result = int(sides['home']['score']) - int(sides['away']['score']) if status.get('completed') and status['name'] == 'STATUS_FINAL' else None
         games.append({'conference': conf, 'home_team': h, 'away_team': a,
                       'neutral': int(competition.get('neutralSite', conf in P4)),
+                      'start': event.get('date'),
+                      'week': (event.get('week') or {}).get('number', 14),
                       'result': result, 'id': event['id']})
     if any(sum(g['conference'] == c for g in games) != 1 for c in P4):
         raise ValueError('All four confirmed P4 championship fixtures are required')

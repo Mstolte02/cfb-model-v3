@@ -169,7 +169,7 @@ def fetch_advanced(key: str) -> list[dict]:
 def _fetch_public_json(url: str, timeout: int = 45) -> dict:
     """GET a keyless JSON endpoint. Windows goes through curl, as the CFBD fetch does."""
     if os.name == "nt":
-        proc = subprocess.run(["curl.exe", "-s", "-S", "-m", str(timeout), url],
+        proc = subprocess.run(["curl.exe", "--compressed", "-s", "-S", "-m", str(timeout), url],
                               capture_output=True, timeout=timeout + 10)
         if proc.returncode:
             raise RuntimeError(f"request failed: {proc.stderr.decode(errors='replace').strip()}")
@@ -188,6 +188,14 @@ def fetch_espn_lines(now: datetime, schedule_path: Path = SCHEDULE, fetch=None) 
     """
     get = fetch or _fetch_public_json
     schedule = json.loads(schedule_path.read_text(encoding="utf-8"))
+    championship_path = ROOT / 'viz/data/championship_weekend.json'
+    if schedule_path == SCHEDULE and championship_path.exists():
+        known = {int(g['id']) for g in schedule}
+        for g in json.loads(championship_path.read_text(encoding='utf-8')).get('games', []):
+            if g.get('start') and int(g['id']) not in known:
+                schedule.append({'id': int(g['id']), 'h': g['home_team'], 'a': g['away_team'],
+                                 'n': g['neutral'], 'w': g['week'], 'd': g['start'][:10],
+                                 'f': g.get('result') is not None})
     upcoming = {int(g["id"]): g for g in schedule if g.get("id") and not g.get("f")
                 and now.date().isoformat() <= g.get("d", "")
                 <= datetime.fromordinal(now.date().toordinal() + 8).date().isoformat()}
@@ -811,12 +819,33 @@ def _replay_ensemble(schedule, model, ratings, model_path, ratings_path,
     return len(finals)
 
 
+def confirmed_venues(schedule_path: Path = SCHEDULE, championship_path: Path | None = None) -> dict:
+    """Venue metadata belongs to fixtures, never to a sportsbook quote."""
+    championship_path = championship_path or ROOT / 'viz/data/championship_weekend.json'
+    out = {}
+    if schedule_path.exists():
+        for g in json.loads(schedule_path.read_text(encoding='utf-8')):
+            out[int(g['id'])] = (g['h'], g['a'], bool(g.get('n')))
+    if championship_path.exists():
+        for g in json.loads(championship_path.read_text(encoding='utf-8')).get('games', []):
+            out[int(g['id'])] = (g['home_team'], g['away_team'], bool(g['neutral']))
+    return out
+
+
+def fixture_neutral(venues: dict, game_id, home, away, fallback=False) -> bool:
+    fixture = venues.get(int(game_id))
+    if fixture and (home, away) == fixture[:2]:
+        return fixture[2]
+    return bool(fallback)
+
+
 def flatten(raw: list[dict], captured_at: str) -> list[dict]:
     # CFBD can return both an old and new spelling for the same provider/game.
     # Collapse those aliases before downstream identity and hashing logic sees them.
     # Prefer the most complete quote, then the canonical provider spelling, then a
     # deterministic serialized value when two equally complete rows disagree.
     rows: dict[tuple[int, str], tuple[tuple, dict]] = {}
+    venues = confirmed_venues()
     for game in raw:
         for line in game.get("lines") or []:
             raw_provider = line.get("provider")
@@ -826,7 +855,8 @@ def flatten(raw: list[dict], captured_at: str) -> list[dict]:
             row = {"captured_at": captured_at, "season": YEAR,
                    "game_id": int(game["id"]), "week": game.get("week"),
                    "start": game.get("startDate"), "home": game.get("homeTeam"),
-                   "away": game.get("awayTeam"), "neutral": bool(game.get("neutralSite")),
+                   "away": game.get("awayTeam"), "neutral": fixture_neutral(
+                       venues, game['id'], game.get('homeTeam'), game.get('awayTeam'), game.get('neutralSite')),
                    "provider": provider, "source": line.get("source", "CFBD /lines")}
             values = {field: line.get(field) for field in QUOTE_FIELDS}
             # CFBD/Bovada uses -100000 as an unavailable-moneyline sentinel on some
@@ -1080,6 +1110,7 @@ def group_games(quotes: dict[tuple, dict]) -> dict[int, list[dict]]:
 
 def weekly_payload(quotes: dict[tuple, dict]) -> list[dict]:
     out = []
+    venues = confirmed_venues()
     for _, lines in group_games(quotes).items():
         # Raw observations from other providers remain in the append-only research
         # ledger, but the public board and the results graded from it are DraftKings
@@ -1094,7 +1125,8 @@ def weekly_payload(quotes: dict[tuple, dict]) -> list[dict]:
                  for row in lines}
         row = {"id": first["game_id"], "week": first.get("week"),
                "start": first.get("start"), "home": first.get("home"),
-               "away": first.get("away"), "neutral": bool(first.get("neutral")),
+               "away": first.get("away"), "neutral": fixture_neutral(
+                   venues, first['game_id'], first.get('home'), first.get('away'), first.get('neutral')),
                "books": books}
         if int(first["game_id"]) in BET_EXCLUDED_GAME_IDS:
             row["bettingExcluded"] = True
