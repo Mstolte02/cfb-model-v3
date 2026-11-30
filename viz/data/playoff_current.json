@@ -10420,7 +10420,7 @@
     "method": "Weekly as-of CFP transitions; regular season fixed"
   },
   "record_odds": {
-    "generated_at": "2026-11-30T02:29:02Z",
+    "generated_at": "2026-11-30T08:42:51Z",
     "min_samples": 30,
     "checkpoints": [
       {
@@ -12802,7 +12802,7 @@
   "committee_model_revision": "unified-nonlinear-opponent-margin-2026-11-21",
   "simulation_scope": "championship-weekend-only",
   "postseason_simulated": false,
-  "generated_at": "2026-11-30T02:29:02Z",
+  "generated_at": "2026-11-30T08:42:51Z",
   "championship_games": [
     {
       "conference": "Conference USA",
