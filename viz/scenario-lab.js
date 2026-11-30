@@ -24,8 +24,11 @@
       const members=names.filter(t=>conf(t)===c);
       members.sort((a,b)=>{const A=records[a],B=records[b],diff=B.cWins/Math.max(1,B.cGames)-A.cWins/Math.max(1,A.cGames);if(Math.abs(diff)>1e-10)return diff;const h2h=meetings.filter(([w,l])=>w===a&&l===b).length-meetings.filter(([w,l])=>w===b&&l===a).length;return -h2h||(power[b]-power[a])||a.localeCompare(b);});
       if(members.length<2)continue;
-      const [h,a]=members,w=[h,a].includes(titles[c])?titles[c]:null;
-      titleGames.push({conf:c,h,a,winner:w});if(w)add(h,a,w,false);
+      const confirmed=playoff?.championship_games?.find(g=>g.conference===c);
+      const [h,a]=confirmed?[confirmed.home_team,confirmed.away_team]:members;
+      const w=[h,a].includes(titles[c])?titles[c]:null;
+      const neutral=confirmed?Boolean(confirmed.neutral):!['American Athletic','Conference USA','Mountain West','Pac-12','Sun Belt'].includes(c);
+      titleGames.push({conf:c,h,a,neutral,confirmed:!!confirmed,winner:w});if(w)add(h,a,w,false);
     }
     const titleRemaining=titleGames.filter(t=>!t.winner).length;
     const complete=!remaining&&titleGames.length>0&&!titleRemaining;
