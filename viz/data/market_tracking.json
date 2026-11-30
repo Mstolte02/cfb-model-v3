@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-29T20:40:03Z",
+  "checked_at": "2026-11-30T08:39:08Z",
   "source": "CFBD /lines",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
   "results_source": "ESPN scoreboard",
   "lines_checked_this_check": true,
-  "lines_last_checked_at": "2026-11-29T20:40:03Z",
-  "quote_events": 11188,
-  "successful_checks": 364,
-  "changed_quotes_this_check": 17,
-  "games_with_quotes": 1559,
+  "lines_last_checked_at": "2026-11-30T08:39:08Z",
+  "quote_events": 11200,
+  "successful_checks": 365,
+  "changed_quotes_this_check": 12,
+  "games_with_quotes": 1560,
   "books_with_quotes": [
     "Bovada",
     "DraftKings"
@@ -30,11 +30,11 @@
   "current_candidates": [],
   "entries": 27,
   "new_entries_this_check": 0,
-  "settlements": 27,
+  "settlements": 28,
   "qualified_clv_observations": 22,
   "mean_consensus_clv": 0.006747278167910772,
   "final_scores_published_this_check": 0,
-  "completed_rating_games_replayed": 760,
+  "completed_rating_games_replayed": 761,
   "availability": {
     "events": 1098,
     "last_event_at": "2026-10-25T15:57:07Z"
