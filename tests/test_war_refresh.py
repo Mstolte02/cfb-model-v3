@@ -10,6 +10,21 @@ from scripts import war_inseason_backtest as backtest
 
 
 class RefreshHistoryTests(unittest.TestCase):
+    def test_missing_weekly_snaps_cannot_publish_a_current_war_label(self):
+        from scripts import sync_pff_war_windows as windows
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in (*windows.LEGACY, *windows.POSITION):
+                (root / f'{name}.csv').write_text('cached report')
+            published = root / 'published.json'
+            published.write_text('{"through_week":10}')
+            with patch.object(windows, 'window_dir', return_value=root), \
+                 patch.object(refresh, 'PFF_API_DIR', root), \
+                 patch.object(refresh.IW, 'OUT', published):
+                with self.assertRaisesRegex(SystemExit, 'Incomplete weekly playing-time inputs'):
+                    refresh.main(13, False, True)
+            self.assertEqual(json.loads(published.read_text()), {'through_week':10})
+
     def test_refresh_preserves_published_pregame_inputs(self):
         with tempfile.TemporaryDirectory() as tmp:
             team = Path(tmp) / 'team.json'

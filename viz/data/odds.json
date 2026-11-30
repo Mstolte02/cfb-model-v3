@@ -33,7 +33,7 @@
   },
   "cfbd_lines": {
    "book": "DraftKings",
-   "as_of": "2026-11-30T21:33:47Z",
+   "as_of": "2026-11-30T21:56:39Z",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
    "timestamp_semantics": "weekly board lock; Monday 12:30 PM ET",
    "source": "ESPN scoreboard (DraftKings)"
@@ -35179,18 +35179,18 @@
      "homeMoneyline": -550.0,
      "awayMoneyline": 410.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.775212103649,
-    "homeMargin": 12.90973453,
-    "homePower": 0.69514,
-    "awayPower": 0.536558
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.780595184171,
+    "homeMargin": 13.21846737,
+    "homePower": 0.704692,
+    "awayPower": 0.543922
    }
   },
   {
@@ -35207,18 +35207,18 @@
      "homeMoneyline": -148.0,
      "awayMoneyline": 124.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.673707910975,
-    "homeMargin": 7.68611136,
-    "homePower": 0.664314,
-    "awayPower": 0.595431
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.687317863806,
+    "homeMargin": 8.33639176,
+    "homePower": 0.676936,
+    "awayPower": 0.598835
    }
   },
   {
@@ -35235,18 +35235,18 @@
      "homeMoneyline": -142.0,
      "awayMoneyline": 120.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.550653701103,
-    "homeMargin": 2.17369326,
-    "homePower": 0.835993,
-    "awayPower": 0.812535
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.55398241568,
+    "homeMargin": 2.31739072,
+    "homePower": 0.838373,
+    "awayPower": 0.813855
    }
   },
   {
@@ -35263,18 +35263,18 @@
      "homeMoneyline": -750.0,
      "awayMoneyline": 525.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.874302709742,
-    "homeMargin": 19.58288769,
-    "homePower": 0.682015,
-    "awayPower": 0.39128
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.888230334087,
+    "homeMargin": 20.78148723,
+    "homePower": 0.696384,
+    "awayPower": 0.386678
    }
   },
   {
@@ -35291,18 +35291,18 @@
      "homeMoneyline": -270.0,
      "awayMoneyline": 220.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.766956504814,
-    "homeMargin": 12.44427533,
-    "homePower": 0.62172,
-    "awayPower": 0.4635
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.780391778071,
+    "homeMargin": 13.20672326,
+    "homePower": 0.638718,
+    "awayPower": 0.469291
    }
   },
   {
@@ -35319,18 +35319,18 @@
      "homeMoneyline": -166.0,
      "awayMoneyline": 140.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.475863421535,
-    "homeMargin": -1.03360842,
-    "homePower": 0.883539,
-    "awayPower": 0.891882
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.495350946144,
+    "homeMargin": -0.19897088,
+    "homePower": 0.891584,
+    "awayPower": 0.893368
    }
   },
   {
@@ -35347,18 +35347,18 @@
      "homeMoneyline": 240.0,
      "awayMoneyline": -298.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.210922817856,
-    "homeMargin": -13.71391736,
-    "homePower": 0.318327,
-    "awayPower": 0.558536
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.194423776285,
+    "homeMargin": -14.71248138,
+    "homePower": 0.31781,
+    "awayPower": 0.574065
    }
   },
   {
@@ -35372,21 +35372,21 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "homeMoneyline": -380.0,
+     "awayMoneyline": 300.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.820938609336,
-    "homeMargin": 15.68975335,
-    "homePower": 0.961056,
-    "awayPower": 0.86622
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.815002961346,
+    "homeMargin": 15.30622006,
+    "homePower": 0.962586,
+    "awayPower": 0.874889
    }
   },
   {
@@ -35403,18 +35403,18 @@
      "homeMoneyline": -305.0,
      "awayMoneyline": 245.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.568812965095,
-    "homeMargin": 2.95975811,
-    "homePower": 0.526007,
-    "awayPower": 0.53546
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.577112009543,
+    "homeMargin": 3.32099936,
+    "homePower": 0.532588,
+    "awayPower": 0.535712
    }
   },
   {
@@ -35431,23 +35431,23 @@
      "homeMoneyline": 455.0,
      "awayMoneyline": -625.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-11-30T21:33:47Z"
+     "retrieved_at": "2026-11-30T21:56:39Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-11-30T21:33:47Z",
-    "recordedAt": "2026-11-30T21:33:47Z",
+    "lockedAt": "2026-11-30T21:56:39Z",
+    "recordedAt": "2026-11-30T21:56:39Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "41cd2ed42ec0ed9d",
-    "homeWinProbability": 0.170166390384,
-    "homeMargin": -16.27981618,
-    "homePower": 0.613612,
-    "awayPower": 0.841681
+    "modelFingerprint": "ec2f0063a9f02a2e",
+    "homeWinProbability": 0.168159110887,
+    "homeMargin": -16.41567864,
+    "homePower": 0.60581,
+    "awayPower": 0.836446
    }
   }
  ],
  "weekly_lock": {
-  "locked_at": "2026-11-30T21:33:47Z",
+  "locked_at": "2026-11-30T21:56:39Z",
   "cadence": "Monday 12:30 PM ET",
   "timezone": "America/New_York",
   "reason": "scheduled"

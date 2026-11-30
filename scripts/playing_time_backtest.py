@@ -35,10 +35,10 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from config import ARTIFACTS  # noqa: E402
+from config import ARTIFACTS, PFF_API_DIR  # noqa: E402
 from src.war_window import GROUP  # noqa: E402
 
-WEEKLY = ROOT.parent / "source-data" / "pff_api" / "player_weekly"
+WEEKLY = PFF_API_DIR / "player_weekly"
 OUT = ARTIFACTS / "playing_time_backtest.json"
 SEASONS = [2021, 2022, 2023, 2024, 2025]
 GRADED = [2023, 2024, 2025]

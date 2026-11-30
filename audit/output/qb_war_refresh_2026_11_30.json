@@ -1,0 +1,138 @@
+{
+  "before_week": 10,
+  "after_week": 13,
+  "previous_top_10": [
+    {
+      "team": "Ole Miss",
+      "name": "Trinidad Chambliss",
+      "war": 1.098,
+      "old_rank": 1,
+      "new_war": 1.117,
+      "new_rank": 1
+    },
+    {
+      "team": "Louisville",
+      "name": "Lincoln Kienholz",
+      "war": 1.087,
+      "old_rank": 2,
+      "new_war": 1.073,
+      "new_rank": 3
+    },
+    {
+      "team": "USC",
+      "name": "Jayden Maiava",
+      "war": 1.053,
+      "old_rank": 3,
+      "new_war": 1.062,
+      "new_rank": 4
+    },
+    {
+      "team": "Notre Dame",
+      "name": "CJ Carr",
+      "war": 0.939,
+      "old_rank": 4,
+      "new_war": 0.977,
+      "new_rank": 5
+    },
+    {
+      "team": "Miami",
+      "name": "Darian Mensah",
+      "war": 0.936,
+      "old_rank": 5,
+      "new_war": 1.104,
+      "new_rank": 2
+    },
+    {
+      "team": "Arizona",
+      "name": "Noah Fifita",
+      "war": 0.85,
+      "old_rank": 6,
+      "new_war": 0.914,
+      "new_rank": 6
+    },
+    {
+      "team": "Oklahoma State",
+      "name": "Drew Mestemaker",
+      "war": 0.843,
+      "old_rank": 7,
+      "new_war": 0.817,
+      "new_rank": 13
+    },
+    {
+      "team": "LSU",
+      "name": "Sam Leavitt",
+      "war": 0.838,
+      "old_rank": 8,
+      "new_war": 0.81,
+      "new_rank": 14
+    },
+    {
+      "team": "Nebraska",
+      "name": "Anthony Colandrea",
+      "war": 0.821,
+      "old_rank": 9,
+      "new_war": 0.91,
+      "new_rank": 7
+    },
+    {
+      "team": "West Virginia",
+      "name": "Michael Hawkins Jr.",
+      "war": 0.815,
+      "old_rank": 10,
+      "new_war": 0.792,
+      "new_rank": 16
+    }
+  ],
+  "current_top_10": [
+    {
+      "team": "Ole Miss",
+      "name": "Trinidad Chambliss",
+      "war": 1.117
+    },
+    {
+      "team": "Miami",
+      "name": "Darian Mensah",
+      "war": 1.104
+    },
+    {
+      "team": "Louisville",
+      "name": "Lincoln Kienholz",
+      "war": 1.073
+    },
+    {
+      "team": "USC",
+      "name": "Jayden Maiava",
+      "war": 1.062
+    },
+    {
+      "team": "Notre Dame",
+      "name": "CJ Carr",
+      "war": 0.977
+    },
+    {
+      "team": "Arizona",
+      "name": "Noah Fifita",
+      "war": 0.914
+    },
+    {
+      "team": "Nebraska",
+      "name": "Anthony Colandrea",
+      "war": 0.91
+    },
+    {
+      "team": "Utah",
+      "name": "Devon Dampier",
+      "war": 0.832
+    },
+    {
+      "team": "Texas State",
+      "name": "Brad Jackson",
+      "war": 0.829
+    },
+    {
+      "team": "Missouri",
+      "name": "Austin Simmons",
+      "war": 0.827
+    }
+  ]
+}

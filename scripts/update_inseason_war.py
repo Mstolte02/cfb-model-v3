@@ -25,7 +25,7 @@ warnings.filterwarnings("ignore")
 
 import pandas as pd  # noqa: E402
 
-from config import ROOT  # noqa: E402
+from config import ROOT, PFF_API_DIR  # noqa: E402
 from src import inseason_war as IW  # noqa: E402
 
 SEASON = 2026
@@ -203,6 +203,18 @@ def main(week: int | None, refit: bool, skip_pull: bool, history: bool = False):
         raise SystemExit(
             f"incomplete PFF window through week {week}: missing {', '.join(missing)}; "
             "published player WAR was not changed")
+    # Player quality and actual playing time must cover the same cutoff. The team
+    # form capture does not fetch these reports, and old snap files otherwise make
+    # a new WAR build look current while still using an earlier week's usage.
+    if not skip_pull:
+        from scripts import sync_pff_weekly_players as weekly_sync
+        weekly_sync.main([SEASON], range(1, week + 1))
+    weekly_missing = [f'{side}_{SEASON}_w{w:02d}.csv'
+                      for w in range(1, week + 1) for side in ('offense', 'defense')
+                      if not (PFF_API_DIR / 'player_weekly' / f'{side}_{SEASON}_w{w:02d}.csv').exists()]
+    if weekly_missing:
+        raise SystemExit('Incomplete weekly playing-time inputs; published WAR unchanged: '
+                         + ', '.join(weekly_missing))
     players = ww.load_players_from(files, SEASON)
     fc = ww.facet_contrib(players, SEASON, weight_season=SEASON - 1)
     hist = B.history()
