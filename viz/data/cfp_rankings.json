@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "released": "2026-11-24",
-  "games_through": "2026-11-23",
+  "released": "2026-12-01",
+  "games_through": "2026-11-30",
   "source": "CFP Selection Committee via ESPN",
   "source_url": "https://collegefootballplayoff.com/rankings",
   "provider_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
@@ -28,43 +28,43 @@
     },
     {
       "rank": 6,
-      "team": "Alabama"
-    },
-    {
-      "rank": 7,
       "team": "Miami"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "team": "Wake Forest"
     },
     {
-      "rank": 9,
-      "team": "UCLA"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "team": "BYU"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "team": "Texas Tech"
     },
     {
-      "rank": 12,
-      "team": "Oregon"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "team": "Iowa"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "team": "Indiana"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "team": "USC"
+    },
+    {
+      "rank": 13,
+      "team": "Alabama"
+    },
+    {
+      "rank": 14,
+      "team": "UCLA"
+    },
+    {
+      "rank": 15,
+      "team": "Oklahoma"
     },
     {
       "rank": 16,
@@ -72,7 +72,7 @@
     },
     {
       "rank": 17,
-      "team": "Oklahoma"
+      "team": "Oregon"
     },
     {
       "rank": 18,
@@ -80,31 +80,31 @@
     },
     {
       "rank": 19,
-      "team": "Louisville"
-    },
-    {
-      "rank": 20,
       "team": "Florida"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "team": "Ohio State"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "team": "Ole Miss"
     },
     {
-      "rank": 23,
-      "team": "Missouri"
-    },
-    {
-      "rank": 24,
+      "rank": 22,
       "team": "Washington"
     },
     {
+      "rank": 23,
+      "team": "Auburn"
+    },
+    {
+      "rank": 24,
+      "team": "Kentucky"
+    },
+    {
       "rank": 25,
-      "team": "Nebraska"
+      "team": "Wisconsin"
     }
   ]
 }

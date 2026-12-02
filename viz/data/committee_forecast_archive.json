@@ -98,8 +98,38 @@
         "UTSA",
         "Auburn"
       ],
-      "actual": null,
-      "metrics": null
+      "actual": [
+        "Georgia",
+        "Utah",
+        "Texas",
+        "Notre Dame",
+        "Tennessee",
+        "Miami",
+        "Wake Forest",
+        "BYU",
+        "Texas Tech",
+        "Iowa",
+        "Indiana",
+        "USC",
+        "Alabama",
+        "UCLA",
+        "Oklahoma",
+        "Arizona",
+        "Oregon",
+        "Houston",
+        "Florida",
+        "Ohio State",
+        "Ole Miss",
+        "Washington",
+        "Auburn",
+        "Kentucky",
+        "Wisconsin"
+      ],
+      "metrics": {
+        "rank_mae": 1.08,
+        "top12_overlap": 12,
+        "top25_overlap": 23
+      }
     }
   ]
 }
