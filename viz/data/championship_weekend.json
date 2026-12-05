@@ -2,7 +2,7 @@
   "season": 2026,
   "scope": "championship-weekend-only",
   "simulations": 20000,
-  "generated_at": "2026-12-01T07:51:11.357715+00:00",
+  "generated_at": "2026-12-05T21:27:00+00:00",
   "games": [
     {
       "conference": "Conference USA",
@@ -11,7 +11,7 @@
       "neutral": 0,
       "start": "2026-12-04T23:00Z",
       "week": 14,
-      "result": null,
+      "result": -3,
       "id": "401869535"
     },
     {
@@ -21,7 +21,7 @@
       "neutral": 0,
       "start": "2026-12-05T00:00Z",
       "week": 14,
-      "result": null,
+      "result": 24,
       "id": "401869546"
     },
     {
@@ -31,7 +31,7 @@
       "neutral": 1,
       "start": "2026-12-05T01:00Z",
       "week": 14,
-      "result": null,
+      "result": 1,
       "id": "401869533"
     },
     {
@@ -41,7 +41,7 @@
       "neutral": 0,
       "start": "2026-12-05T01:00Z",
       "week": 14,
-      "result": null,
+      "result": 11,
       "id": "401869542"
     },
     {
@@ -51,7 +51,7 @@
       "neutral": 0,
       "start": "2026-12-05T02:00Z",
       "week": 14,
-      "result": null,
+      "result": 3,
       "id": "401874049"
     },
     {
@@ -61,7 +61,7 @@
       "neutral": 1,
       "start": "2026-12-05T17:00Z",
       "week": 14,
-      "result": null,
+      "result": -3,
       "id": "401858318"
     },
     {
@@ -71,7 +71,7 @@
       "neutral": 1,
       "start": "2026-12-05T17:00Z",
       "week": 14,
-      "result": null,
+      "result": -1,
       "id": "401869536"
     },
     {
