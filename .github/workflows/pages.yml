@@ -9,6 +9,9 @@ on:
       - scripts/simulate_playoff.R
       - scripts/conference_titles.R
       - scripts/championship_weekend.R
+      - scripts/simulate_official_playoff.py
+      - viz/data/cfp_bracket_2026.json
+      - tests/test_official_playoff.py
       - scripts/sync_championship_weekend.py
       - viz/data/championship_weekend.json
       - tests/test_championship_weekend.R
@@ -70,6 +73,7 @@ jobs:
           Rscript tests/test_conference_titles.R
           Rscript tests/test_championship_weekend.R
           python3 tests/test_championship_fixture_sync.py
+          python3 -m unittest tests.test_official_playoff
           Rscript tests/test_preseason_snapshot.R
       - name: Build CFP projections
         run: |

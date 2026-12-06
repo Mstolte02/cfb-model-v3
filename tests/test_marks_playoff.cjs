@@ -30,3 +30,12 @@ assert(projected.includes('PROJECTED PLAYOFF'));assert(projected.includes('PROJE
 assert(projected.includes('Starting from CFP rankings · 2026-11-03'));
 assert(projected.includes('67%'));assert(projected.includes('33%'));assert(projected.includes('CFP #1'));
 assert(projected.includes('ALL MATCHUPS ARE PROJECTED'));
+const official=require('../viz/data/playoff_current.json');
+const fixed=projectedHTML({games:official.bracket.games,seeds:official.bracket.seeds,teams:official.teams,
+  autoBids:official.bracket.auto_bids,season:2026,anchor:official.committee_anchor,
+  official:true,esc:s=>String(s),crestOf:()=>({mark:'logo.png',plate:'#123456'}),meta:{}});
+assert(fixed.includes('OFFICIAL FIELD'));
+assert(fixed.includes('The official field and seeds are locked'));
+assert(!fixed.includes('PROJECTED FIELD'));
+assert(!fixed.includes('The projected bracket uses average final committee points'));
+assert(!fixed.split('<aside class="mp-field">')[1].split('</aside>')[0].includes('data-team="Boise State"'));

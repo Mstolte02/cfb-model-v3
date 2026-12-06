@@ -1,0 +1,12 @@
+{
+  "season": 2026,
+  "released": "2026-12-06",
+  "source_url": "https://www.nbcsports.com/college-football/news/college-football-playoff-12-team-bracket-byes-for-georgia-utah-notre-dame-wake-forest-indiana-on-road",
+  "format_url": "https://collegefootballplayoff.com/sports/2026/8/9/bracket-place-holder",
+  "seeds": [
+    "Georgia", "Utah", "Notre Dame", "Wake Forest", "Texas", "Tennessee",
+    "Miami", "BYU", "Indiana", "Texas Tech", "Iowa", "Boise State"
+  ],
+  "auto_bids": ["Georgia", "Utah", "Wake Forest", "Indiana", "Boise State", "Notre Dame"],
+  "records": {"Boise State": [11, 2]}
+}

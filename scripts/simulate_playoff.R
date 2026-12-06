@@ -433,6 +433,12 @@ resolve_snapshot_bracket <- function(bracket, spec) {
 }
 
 export_run <- function(mode) {
+  if (mode == "current" && file.exists(file.path(viz, "cfp_bracket_2026.json"))) {
+    status <- system2("python3", c(file.path(root, "scripts", "simulate_official_playoff.py"),
+                                   as.character(n_sims)))
+    if (status != 0L) stop("Official CFP bracket simulation failed")
+    return(invisible(NULL))
+  }
   template_path <- file.path(viz, paste0("playoff_", mode, ".json"))
   if (mode == "preseason" && file.exists(template_path) && !"--rebuild-preseason" %in% args) {
     saved <- read_json(template_path)

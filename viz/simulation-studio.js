@@ -37,6 +37,10 @@
   }
   function paths(host,ctx){
     const pl=ctx.playoff,data=pl.record_odds,impacts=pl.game_impacts;
+    if(pl.simulation_scope==='official-bracket-playoffs'){
+      host.innerHTML='<div class="sim-empty">The playoff field is set. Open the Projected Playoff bracket for official seeds, matchup probabilities and simulated advancement.</div>';
+      return;
+    }
     if(!data){host.innerHTML='<div class="sim-empty">Playoff paths are waiting for the season simulation.</div>';return;}
     let showAllSwings=false,routeTeam=ctx.meta.Indiana?'Indiana':null;
     let mode='swings',team=null,query='',conference='',week=String([...new Set((impacts?.games||[]).map(g=>g.week))].sort((a,b)=>a-b)[0]||'all'),checkpoint='final',loss='';

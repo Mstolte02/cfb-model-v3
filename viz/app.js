@@ -782,10 +782,11 @@
     const playoff = cur().playoff;
     const snapshot = playoffVersion === "preseason"
       ? "Preseason snapshot — permanently locked"
-      : "Current projection — updates with completed games";
+      : playoff.simulation_scope === "official-bracket-playoffs"
+        ? "Official bracket — model playoff simulation" : "Current projection — updates with completed games";
     const anchor = playoff.committee_anchor;
     document.getElementById("playoff-meta").innerHTML =
-      `<b>${snapshot}</b>. ${playoff.n_sims.toLocaleString()} ${playoff.simulation_scope==='championship-weekend-only'?'championship-weekend draws':'simulated seasons'}. ${esc(playoff.basis || playoff.committee_proxy || "Football model projection")}${anchor ? `. <a href="${esc(anchor.source_url)}" target="_blank" rel="noopener">Committee release: ${esc(anchor.released)} ↗</a>` : ""}. The field, seeds and winners below are projections.`;
+      `<b>${snapshot}</b>. ${playoff.n_sims.toLocaleString()} ${playoff.simulation_scope==='official-bracket-playoffs'?'playoff draws':playoff.simulation_scope==='championship-weekend-only'?'championship-weekend draws':'simulated seasons'}. ${esc(playoff.basis || playoff.committee_proxy || "Football model projection")}${anchor ? `. <a href="${esc(anchor.source_url)}" target="_blank" rel="noopener">${playoff.simulation_scope==='official-bracket-playoffs'?'Official bracket':'Committee release'}: ${esc(anchor.released)} ↗</a>` : ""}. ${playoff.simulation_scope==='official-bracket-playoffs'?'The field and seeds are official; future winners are model projections.':'The field, seeds and winners below are projections.'}`;
 
     const P = playoff.teams;
     const byTeam = Object.fromEntries(P.map(t => [t.team, t]));
@@ -808,7 +809,7 @@
       } else {
       document.getElementById("bracket").innerHTML = MarksPlayoff.projectedHTML({
         games:G,seeds:br.seeds,teams:bracketTeams,autoBids:br.auto_bids||[],season:playoff.season,
-        anchor,preseason:playoffVersion==="preseason",projectionType:br.projection_type,championshipScores:br.championship_scores||[],esc,crestOf,meta});
+        anchor,preseason:playoffVersion==="preseason",official:playoff.simulation_scope==="official-bracket-playoffs",projectionType:br.projection_type,championshipScores:br.championship_scores||[],esc,crestOf,meta});
       }
     }
 

@@ -29,6 +29,7 @@ test('with no new results the projection is the committee order',()=>{
 });
 
 test('a new loss drops a team and a new win never drops it',()=>{
+  if(playoff.simulation_scope==='official-bracket-playoffs')return; // final poll is fixed after Selection Day
   const cut=String(poll.games_through).slice(0,10),base=schedule.filter(g=>String(g.d).slice(0,10)<=cut);
   const team=poll.rankings[0].team,d=C.weeklyWindow(new Date(cut+'T12:00:00Z').getTime()+7*86400000).today;
   const projectionDate=d+'T12:00:00Z';
