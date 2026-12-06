@@ -23,7 +23,7 @@
      diagnostics.json is not fetched: the Method page was its only reader, and pulling
      25KB on every load to render nothing is a cost with no page behind it.
      scripts/export_diagnostics.py still writes the file. */
-  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive] = await Promise.all([
+  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend] = await Promise.all([
     fetchJSON("data/teams.json"),
     fetchJSON("data/schedule.json"),
     fetchJSON("data/players.json").catch(() => ({})),
@@ -47,6 +47,7 @@
     fetchJSON("data/committee_timeline_model.json").catch(() => null),
     fetchJSON("data/committee_backtest.json").catch(() => null),
     fetchJSON("data/committee_forecast_archive.json").catch(() => null),
+    fetchJSON("data/championship_weekend.json").catch(() => null),
   ]);
   /* In-season WAR joins by team and player name, the key the exporter writes. Every
      projected roster player is present; PFF updates the measured players while an
@@ -3095,11 +3096,26 @@
     return edge > 0 ? 100 / 110 : edge < 0 ? -1 : 0;
   }
 
-  /* Every 2026 game that has been played, keyed by the CFBD id the odds feed uses.
-     export_viz puts `f`/`hp`/`ap` on the schedule; before that the page could not
-     tell a played game from an upcoming one. */
+  /* The regular-season schedule omits conference championships. Match the separate
+     confirmed title results to the locked odds board by id and teams. Its result
+     is a margin, not a literal score, so display the winning margin honestly. */
   const finals = new Map(schedule.filter(g => g.f && g.id != null)
     .map(g => [g.id, { home: g.hp, away: g.ap, week: g.w, d: g.d }]));
+  if (championshipWeekend?.season === odds.season) {
+    const quoted = new Map(marketGames.map(g => [String(g.id), g]));
+    for (const g of championshipWeekend.games || []) {
+      const locked = quoted.get(String(g.id));
+      if (!locked || !Number.isFinite(g.result) || finals.has(locked.id)) continue;
+      const sameSides = locked.home === g.home_team && locked.away === g.away_team;
+      const swappedSides = locked.home === g.away_team && locked.away === g.home_team;
+      if (!sameSides && !swappedSides) continue;
+      const margin = sameSides ? g.result : -g.result;
+      const winner = margin > 0 ? locked.home : locked.away;
+      finals.set(locked.id, { home: Math.max(margin, 0), away: Math.max(-margin, 0),
+        week: locked.week, d: g.start, marginOnly: true,
+        display: `${winner} by ${Math.abs(margin)}` });
+    }
+  }
 
   /* ---------- CFBD Model Pick'Em export ----------
      The Pick'Em importer takes four columns - id,home,away,predicted - keyed on the
@@ -3179,7 +3195,7 @@
       const f = finals.get(g.id);
       const profit = settleBet(g, market, f.home, f.away);
       if (profit == null) return null;
-      return { ...g, market, bet, profit, score: `${f.away}–${f.home}`, played: f };
+      return { ...g, market, bet, profit, score: f.display || `${f.away}–${f.home}`, played: f };
     }).filter(Boolean);
     return later;
   }
@@ -3256,7 +3272,7 @@
         <div class="tk-row ${b.profit > 0 ? "win" : b.profit < 0 ? "loss" : "push"}">
           <div><small>WK ${b.week}</small>${teamMini(b.away)}<i>at</i>${teamMini(b.home)}</div>
           <div><small>${MKT_LABEL[b.market]}</small><b>${b.bet}</b></div>
-          <div><small>Final</small><b>${b.score}</b></div>
+          <div><small>${b.played.marginOnly ? "Final margin" : "Final"}</small><b>${esc(b.score)}</b></div>
           <div class="tk-pl"><small>${b.profit > 0 ? "Won" : b.profit < 0 ? "Lost" : "Push"}</small><b>${money(b.profit * UNIT)}</b></div>
         </div>`).join("");
       // The break-even line follows the bets actually settled, not only the filter.
