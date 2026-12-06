@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "released": "2026-12-01",
-  "games_through": "2026-11-30",
+  "released": "2026-12-06",
+  "games_through": "2026-12-05",
   "source": "CFP Selection Committee via ESPN",
   "source_url": "https://collegefootballplayoff.com/rankings",
   "provider_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
@@ -16,23 +16,23 @@
     },
     {
       "rank": 3,
-      "team": "Texas"
-    },
-    {
-      "rank": 4,
       "team": "Notre Dame"
     },
     {
+      "rank": 4,
+      "team": "Wake Forest"
+    },
+    {
       "rank": 5,
-      "team": "Tennessee"
+      "team": "Texas"
     },
     {
       "rank": 6,
-      "team": "Miami"
+      "team": "Tennessee"
     },
     {
       "rank": 7,
-      "team": "Wake Forest"
+      "team": "Miami"
     },
     {
       "rank": 8,
@@ -40,15 +40,15 @@
     },
     {
       "rank": 9,
-      "team": "Texas Tech"
+      "team": "Indiana"
     },
     {
       "rank": 10,
-      "team": "Iowa"
+      "team": "Texas Tech"
     },
     {
       "rank": 11,
-      "team": "Indiana"
+      "team": "Iowa"
     },
     {
       "rank": 12,
@@ -60,11 +60,11 @@
     },
     {
       "rank": 14,
-      "team": "UCLA"
+      "team": "Oklahoma"
     },
     {
       "rank": 15,
-      "team": "Oklahoma"
+      "team": "UCLA"
     },
     {
       "rank": 16,
