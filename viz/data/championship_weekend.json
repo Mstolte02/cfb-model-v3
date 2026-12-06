@@ -2,8 +2,18 @@
   "season": 2026,
   "scope": "championship-weekend-only",
   "simulations": 20000,
-  "generated_at": "2026-12-05T21:27:00+00:00",
+  "generated_at": "2026-12-06T03:35:50.538467+00:00",
   "games": [
+    {
+      "conference": "Big 12",
+      "home_team": "Utah",
+      "away_team": "Texas Tech",
+      "neutral": 1,
+      "start": "2026-12-05T01:00Z",
+      "week": 14,
+      "result": 1,
+      "id": "401869533"
+    },
     {
       "conference": "Conference USA",
       "home_team": "Liberty",
@@ -23,16 +33,6 @@
       "week": 14,
       "result": 24,
       "id": "401869546"
-    },
-    {
-      "conference": "Big 12",
-      "home_team": "Utah",
-      "away_team": "Texas Tech",
-      "neutral": 1,
-      "start": "2026-12-05T01:00Z",
-      "week": 14,
-      "result": 1,
-      "id": "401869533"
     },
     {
       "conference": "Pac-12",
@@ -55,6 +55,36 @@
       "id": "401874049"
     },
     {
+      "conference": "Big Ten",
+      "home_team": "Indiana",
+      "away_team": "UCLA",
+      "neutral": 1,
+      "start": "2026-12-06T01:00Z",
+      "week": 14,
+      "result": null,
+      "id": "401869534"
+    },
+    {
+      "conference": "American Athletic",
+      "home_team": "UTSA",
+      "away_team": "North Texas",
+      "neutral": 0,
+      "start": "2026-12-06T01:00Z",
+      "week": 14,
+      "result": null,
+      "id": "401869532"
+    },
+    {
+      "conference": "SEC",
+      "home_team": "Georgia",
+      "away_team": "Texas",
+      "neutral": 1,
+      "start": "2026-12-05T21:00Z",
+      "week": 14,
+      "result": 17,
+      "id": "401869545"
+    },
+    {
       "conference": "ACC",
       "home_team": "Miami",
       "away_team": "Wake Forest",
@@ -73,36 +103,6 @@
       "week": 14,
       "result": -1,
       "id": "401869536"
-    },
-    {
-      "conference": "SEC",
-      "home_team": "Georgia",
-      "away_team": "Texas",
-      "neutral": 1,
-      "start": "2026-12-05T21:00Z",
-      "week": 14,
-      "result": null,
-      "id": "401869545"
-    },
-    {
-      "conference": "Big Ten",
-      "home_team": "UCLA",
-      "away_team": "Indiana",
-      "neutral": 1,
-      "start": "2026-12-06T01:00Z",
-      "week": 14,
-      "result": null,
-      "id": "401869534"
-    },
-    {
-      "conference": "American Athletic",
-      "home_team": "UTSA",
-      "away_team": "North Texas",
-      "neutral": 0,
-      "start": "2026-12-06T01:00Z",
-      "week": 14,
-      "result": null,
-      "id": "401869532"
     }
   ],
   "unresolved": []

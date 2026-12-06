@@ -3305,13 +3305,13 @@
         <td class="num ${s.roi > 0 ? "good" : s.roi < 0 ? "bad" : ""}">${signedPct(s.roi)}</td></tr>`).join("");
 
     host.innerHTML = `<div class="tk-panel"><h3>${span}</h3>${tileRow(t, picked)}
-      <table class="tk-table"><thead><tr><th>Market</th><th class="num">Gate</th><th class="num">Bets</th>
+      <div class="tk-table-wrap"><table class="tk-table"><thead><tr><th>Market</th><th class="num">Gate</th><th class="num">Bets</th>
         <th class="num">Record</th><th class="num">Hit</th><th class="num">Profit</th><th class="num">ROI</th></tr></thead>
-        <tbody>${byMarket}</tbody></table>
+        <tbody>${byMarket}</tbody></table></div>
       ${bySeason ? `<h4>${MKT_LABEL[picked[0]]} by season</h4>
-      <table class="tk-table"><thead><tr><th>Season</th><th class="num">Bets</th>
+      <div class="tk-table-wrap"><table class="tk-table"><thead><tr><th>Season</th><th class="num">Bets</th>
         <th class="num">Record</th><th class="num">Hit</th><th class="num">Profit</th><th class="num">ROI</th></tr></thead>
-        <tbody>${bySeason}</tbody></table>` : ""}
+        <tbody>${bySeason}</tbody></table></div>` : ""}
     </div>`;
   }
 

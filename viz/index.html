@@ -171,19 +171,19 @@
   <section id="view-tracking" class="view">
     <div class="view-head editorial-head"><span class="eyebrow">Flat <b id="tk-unit">$50</b> a bet</span><h2>What the flagged bets actually did.</h2>
       <p class="sub">Retrospective 2026 results: today’s selection rule applied to every week’s saved DraftKings lines and frozen predictions, not the original historical selections. $50 per selection; spread payouts assume −110, moneylines use the saved price. Unfinished games remain pending.</p></div>
-    <div class="dash-toolbar">
+    <div class="dash-toolbar tk-toolbar">
       <div class="seg" id="tk-period">
         <button class="seg-btn active" data-period="current">Current</button>
         <button class="seg-btn" data-period="historical">Historical</button>
       </div>
-      <label for="tk-week">Week</label><select id="tk-week" aria-label="Tracking week"></select>
+      <div class="tk-week-control"><label for="tk-week">Week</label><select id="tk-week" aria-label="Tracking week"></select></div>
       <div class="seg" id="tk-market">
         <button class="seg-btn active" data-market="all">All markets</button>
         <button class="seg-btn" data-market="spread">Spread</button>
         <button class="seg-btn" data-market="moneyline">Moneyline</button>
       </div>
-      <span class="spacer"></span><span id="tk-count" class="dash-count"></span>
     </div>
+    <p id="tk-count" class="dash-count tk-count" role="status" aria-live="polite"></p>
     <div id="tk-body"></div>
   </section>
 
