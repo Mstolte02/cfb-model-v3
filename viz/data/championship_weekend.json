@@ -2,7 +2,7 @@
   "season": 2026,
   "scope": "championship-weekend-only",
   "simulations": 20000,
-  "generated_at": "2026-12-06T03:43:16.646073+00:00",
+  "generated_at": "2026-12-06T07:47:39.722153+00:00",
   "games": [
     {
       "conference": "Big 12",
@@ -55,26 +55,6 @@
       "id": "401874049"
     },
     {
-      "conference": "Big Ten",
-      "home_team": "Indiana",
-      "away_team": "UCLA",
-      "neutral": 1,
-      "start": "2026-12-06T01:00Z",
-      "week": 14,
-      "result": null,
-      "id": "401869534"
-    },
-    {
-      "conference": "American Athletic",
-      "home_team": "UTSA",
-      "away_team": "North Texas",
-      "neutral": 0,
-      "start": "2026-12-06T01:00Z",
-      "week": 14,
-      "result": null,
-      "id": "401869532"
-    },
-    {
       "conference": "SEC",
       "home_team": "Georgia",
       "away_team": "Texas",
@@ -95,6 +75,16 @@
       "id": "401858318"
     },
     {
+      "conference": "Big Ten",
+      "home_team": "Indiana",
+      "away_team": "UCLA",
+      "neutral": 1,
+      "start": "2026-12-06T01:00Z",
+      "week": 14,
+      "result": 10,
+      "id": "401869534"
+    },
+    {
       "conference": "Mid-American",
       "home_team": "Buffalo",
       "away_team": "Toledo",
@@ -103,6 +93,16 @@
       "week": 14,
       "result": -1,
       "id": "401869536"
+    },
+    {
+      "conference": "American Athletic",
+      "home_team": "UTSA",
+      "away_team": "North Texas",
+      "neutral": 0,
+      "start": "2026-12-06T01:00Z",
+      "week": 14,
+      "result": 1,
+      "id": "401869532"
     }
   ],
   "unresolved": []
