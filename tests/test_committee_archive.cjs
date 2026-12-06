@@ -15,7 +15,8 @@ test('freeze next poll prediction, update it on Monday, reconcile only on public
   assert.equal(first.entries[0].predicted.length,25);assert.equal(first.entries[0].actual,null);
   const second=update({archive:first,schedule,teams,poll,model,now:'2026-11-23T15:00:00Z'});
   assert.equal(second.entries.length,1);
-  const published=currentPoll;
+  // The fixture is a Nov. 24 publication even after the checked-in poll advances.
+  const published={...currentPoll,released:'2026-11-24',games_through:'2026-11-23'};
   const final=update({archive:second,schedule,teams,poll:published,model,now:'2026-11-24T23:00:00Z'});
   assert.equal(final.entries.length,1);assert.equal(final.entries[0].actual.length,25);
   assert.ok(final.entries[0].metrics.rank_mae>=0);assert.ok(final.entries[0].metrics.top12_overlap<=12);
