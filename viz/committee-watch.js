@@ -132,7 +132,7 @@
       r.recordThen=record(schedule,r.team,cutoff);r.recordNow=record(schedule,r.team,through);
       r.results=schedule.filter(g=>final(g)&&(g.h===r.team||g.a===r.team)&&day(g)>cutoff&&day(g)<=through).map(g=>{
         const home=g.h===r.team,pf=home?g.hp:g.ap,pa=home?g.ap:g.hp;
-        return {opponent:home?g.a:g.h,site:g.n?'vs':home?'':'at',result:pf>pa?'W':pf<pa?'L':'T',pf,pa,date:day(g)};});});
+        return {opponent:home?g.a:g.h,site:g.n?'vs':home?'':'at',result:pf>pa?'W':pf<pa?'L':'T',pf,pa,marginOnly:Boolean(g.marginOnly),date:day(g)};});});
     const newResults=schedule.some(g=>final(g)&&day(g)>cutoff&&day(g)<=through);
     return {rows,spacing,cutoff,through,status,pendingGames,released:poll.released,
       newResults,dropped:ranked.filter(r=>rows.find(x=>x.team===r.team).projected>25).map(r=>r.team)};
@@ -168,7 +168,34 @@
     season.addEventListener('change',changeSeason);week.addEventListener('change',render);changeSeason();
   }
 
-  function mount({host,schedule,teams,poll,model,history,archive,weights,esc,crestOf,wireTeamLinks}) {
+  // The regular-season schedule omits conference championships; their confirmed
+  // results are published separately. Margins are sufficient for the fitted model,
+  // but are not literal scorelines.
+  function mergeChampionships(schedule,fixtures) {
+    const merged=schedule.slice();
+    for(const g of fixtures||[]){
+      if(!Number.isFinite(g.result)||g.result===0||!g.start||!g.home_team||!g.away_team)continue;
+      const i=merged.findIndex(x=>(g.id!=null&&x.id!=null&&String(x.id)===String(g.id))||
+        (title(x)&&x.h===g.home_team&&x.a===g.away_team));
+      if(i>=0&&final(merged[i]))continue;
+      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(g.start));
+      const part=t=>parts.find(p=>p.type===t).value;
+      const row={...(i>=0?merged[i]:{}),h:g.home_team,a:g.away_team,n:g.neutral,w:g.week,
+        d:part('year')+'-'+part('month')+'-'+part('day'),id:g.id,f:1,
+        hp:Math.max(g.result,0),ap:Math.max(-g.result,0),game_type:'CONF_CHAMP',marginOnly:true};
+      if(i>=0)merged[i]=row;else merged.push(row);
+    }
+    return merged;
+  }
+
+  async function mount({host,schedule,teams,poll,model,history,archive,weights,esc,crestOf,wireTeamLinks}) {
+    try {
+      const response=await fetch('data/championship_weekend.json',{cache:'no-cache'});
+      if(response.ok){
+        const championships=await response.json();
+        if(championships.season===poll.season) schedule=mergeChampionships(schedule,championships.games);
+      }
+    } catch(error) { console.warn('Committee Watch championship results unavailable',error); }
     const res=project({schedule,teams,poll,model,options:{includeCompleted:true,...(weights?{weights}:{})}});
     if(res.error){host.innerHTML=`<p class="stock-empty">${esc(res.error)}</p>`;return;}
     const fmt=d=>{const [y,m,dd]=String(d).split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});};
@@ -178,7 +205,7 @@
     const projected=res.rows.slice(0,25);
     const move=r=>r.current==null?'<span class="cw-move cw-new">NEW</span>':r.change>0?`<span class="cw-move up">▲ ${r.change}</span>`:r.change<0?`<span class="cw-move down">▼ ${-r.change}</span>`:'<span class="cw-move">—</span>';
     const statusText=res.status==='live'?(res.newResults?`Completed results through ${fmt(res.through)}${res.pendingGames?` · provisional: ${res.pendingGames} games remain today`:''}`:'No new completed results: matches the official order'):res.status==='static'?'Static · projections update Sunday after games finish (Eastern Time)':res.status==='stale'?'Waiting for an updated official poll before projecting this week':res.status==='pending'?'Waiting for this week’s games to finish before updating':res.newResults?`After results through ${fmt(res.through)} · updates Sunday and Monday`:'No new results yet: matches the official order';
-    const games=r=>r.results.map(g=>`<span class="cw-game cw-${g.result}">${g.result} ${g.pf}–${g.pa} ${g.site?g.site+' ':''}${esc(g.opponent)}</span>`).join('')||`<span class="cw-game cw-idle">${['projection','live'].includes(res.status)?'No completed game':'—'}</span>`;
+    const games=r=>r.results.map(g=>`<span class="cw-game cw-${g.result}">${g.result} ${g.marginOnly?Math.abs(g.pf-g.pa)+' pts':g.pf+'–'+g.pa} ${g.site?g.site+' ':''}${esc(g.opponent)}</span>`).join('')||`<span class="cw-game cw-idle">${['projection','live'].includes(res.status)?'No completed game':'—'}</span>`;
     const row=(r,rank,side)=>`<li class="cw-row${side==='proj'&&r.change<0?' cw-fell':''}${side==='proj'&&(r.change>0||r.current==null)?' cw-rose':''}">
       <b class="cw-rank">${rank}</b>${crest(r.team)}<button type="button" class="team-link cw-team" data-team="${esc(r.team)}">${esc(r.team)}<small>${side==='proj'?r.recordNow:r.recordThen}</small></button>
       ${side==='proj'?`<span class="cw-last">${games(r)}</span>${move(r)}`:''}</li>`;
@@ -223,6 +250,6 @@
     return {order,poll:current,transitions};
   }
 
-  root.CommitteeWatch={scenarioTimeline,project,mount,staticScores,winPct,weeklyWindow,isTitle:title};
+  root.CommitteeWatch={mergeChampionships,scenarioTimeline,project,mount,staticScores,winPct,weeklyWindow,isTitle:title};
   if(typeof module!=='undefined')module.exports=root.CommitteeWatch;
 })(typeof window!=='undefined'?window:globalThis);
