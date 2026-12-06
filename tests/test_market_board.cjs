@@ -15,6 +15,28 @@ function board(now, lockedResults = {bets: []}) {
 }
 const game = {id: 1, week: 6, start: '2026-10-11T00:00Z', home: 'A', away: 'B',
   gap: 4, marketValue: -3};
+test('confirmed championship margins settle locked games without inventing scores', () => {
+  const read = name => JSON.parse(fs.readFileSync(require.resolve('../viz/data/'+name+'.json'), 'utf8'));
+  const schedule = read('schedule');
+  const odds = read('odds');
+  const championshipWeekend = read('championship_weekend');
+  const marketGames = odds.weekly.filter(g => g.books?.DraftKings);
+  const block = source.slice(source.indexOf('  const finals = new Map('),
+    source.indexOf('  /* ---------- CFBD Model Pick'));
+  const ctx = vm.createContext({schedule, odds, championshipWeekend, marketGames});
+  vm.runInContext(block + '\nthis.results = finals;', ctx);
+  for (const title of championshipWeekend.games.filter(g => Number.isFinite(g.result))) {
+    const final = ctx.results.get(Number(title.id));
+    const quote = marketGames.find(g => String(g.id) === String(title.id));
+    const margin = quote.home === title.home_team ? title.result : -title.result;
+    assert(final, `missing title result ${title.id}`);
+    assert.equal(final.home - final.away, margin);
+    assert.equal(final.display, `${margin > 0 ? quote.home : quote.away} by ${Math.abs(margin)}`);
+    assert.equal(final.marginOnly, true);
+  }
+  assert.equal(ctx.results.size, schedule.filter(g => g.f && g.id != null).length +
+    championshipWeekend.games.filter(g => Number.isFinite(g.result)).length);
+});
 test('locked bets remain visible throughout the week and after kickoff without quote checks', () => {
   for (const day of ['06', '10', '12']) {
     assert.equal(board(`2026-10-${day}T22:45Z`).betToPlace(game, 'spread'), 'A -3.0');
