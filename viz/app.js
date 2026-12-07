@@ -23,7 +23,7 @@
      diagnostics.json is not fetched: the Method page was its only reader, and pulling
      25KB on every load to render nothing is a cost with no page behind it.
      scripts/export_diagnostics.py still writes the file. */
-  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend] = await Promise.all([
+  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend, futuresPreseason, officialBracket] = await Promise.all([
     fetchJSON("data/teams.json"),
     fetchJSON("data/schedule.json"),
     fetchJSON("data/players.json").catch(() => ({})),
@@ -48,6 +48,8 @@
     fetchJSON("data/committee_backtest.json").catch(() => null),
     fetchJSON("data/committee_forecast_archive.json").catch(() => null),
     fetchJSON("data/championship_weekend.json").catch(() => null),
+    fetchJSON("data/futures_preseason.json").catch(() => null),
+    fetchJSON("data/cfp_bracket_2026.json").catch(() => null),
   ]);
   /* In-season WAR joins by team and player name, the key the exporter writes. Every
      projected roster player is present; PFF updates the measured players while an
@@ -2372,18 +2374,27 @@
     stockMeasure=b.dataset.stockMeasure;document.querySelectorAll('[data-stock-measure]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});renderStockWatch();
   }));
   document.getElementById('stock-search').addEventListener('input',renderStockWatch);
-  // Most Deserving: one prepared snapshot (opponent strength) shared by the board,
-  // the résumé lab and Mark's Playoff. Assumption changes reuse it without refitting.
+  // Conference championship results are separate from the regular-season schedule.
+  // Their source records the winner's margin, so preserve that without presenting
+  // the artificial score pair as a real final.
+  const deservingSchedule = schedule.concat((championshipWeekend?.season === ratings.season
+    ? championshipWeekend.games || [] : []).filter(g => Number.isFinite(g.result) &&
+      Number(g.result) !== 0 && g.home_team && g.away_team).map(g => ({
+        id: g.id, h: g.home_team, a: g.away_team, hp: Math.max(0, g.result),
+        ap: Math.max(0, -g.result), f: 1, n: !!g.neutral, w: g.week,
+        d: g.start, st: 'conference', marginOnly: true
+      })));
+  // The board and résumé lab use the same complete results snapshot.
   let deservingRows=null,deservingContext=null,deservingLabMounted=false;
   function deservingData() {
-    if(!deservingContext){deservingContext=RankingHistory.prepare(schedule,[...FBS],deservingModel);
-      deservingRows=RankingHistory.deserving(schedule,meta,[...FBS],deservingModel,{context:deservingContext});}
+    if(!deservingContext){deservingContext=RankingHistory.prepare(deservingSchedule,[...FBS],deservingModel);
+      deservingRows=RankingHistory.deserving(deservingSchedule,meta,[...FBS],deservingModel,{context:deservingContext});}
     return deservingRows;
   }
   function renderDeserving() {
     const host=document.getElementById('deserving-top25');
     if(!deservingModel){host.innerHTML='<p class="stock-empty">Résumé model unavailable. Reload to try again.</p>';return;}
-    const rows=deservingData(),through=`${ratings.season} · ${ratings.history?.at(-1)?.label||'Season to date'}`;
+    const rows=deservingData(),through=`${ratings.season} · Through conference championships`;
     document.getElementById('deserving-date').textContent=through;
     host.innerHTML=rows.length?rankingGrid(rows.filter(r=>r.rank<=25),'Résumé score',r=>DeservingLab.signed(r.score)):'<p class="stock-empty">The board opens after the first completed FBS matchup.</p>';
     // The lab is built only when someone opens it.
@@ -2412,6 +2423,15 @@
     if(!deservingModel) { document.getElementById("marks-playoff").innerHTML="<p>Résumé model unavailable.</p>"; return; }
     deservingData();
     MarksPlayoff.mount({rows:deservingRows,model:deservingModel,meta,schedule,poll:committeeRankings,season:ratings.season,host:document.getElementById("marks-playoff"),esc,crestOf,wireTeamLinks});
+  }
+
+  let futuresMounted = false;
+  function renderFutures() {
+    if (futuresMounted) return;
+    Futures.mount({host: document.getElementById('futures-board'), odds,
+      preseason: playoffPreseason, model, schedule, championshipWeekend,
+      bracket: officialBracket, futuresPreseason, players, esc, logoURL, wireTeamLinks});
+    futuresMounted = true;
   }
 
   function fillPowerHistoryTeams() {
@@ -3136,41 +3156,6 @@
     }
   }
 
-  // Archived weeks 1–2 were reconstructed from start-of-week ratings after the
-  // fact. Keep that distinction visible; never substitute today's live ratings.
-  const seasonPredictions = marketGames.filter(g =>
-    g.modelSnapshot && Number.isFinite(g.modelSnapshot.homeWinProbability) &&
-    Number.isFinite(g.modelSnapshot.homeMargin) && finals.has(g.id) &&
-    (new Date(g.modelSnapshot.recordedAt).getTime() < new Date(g.start).getTime() ||
-      g.modelSnapshot.basis?.startsWith("replayed start-of-week ratings")));
-  const predictionWeek = document.getElementById("prediction-week");
-  predictionWeek.add(new Option("All results", "all"));
-  [...new Set(seasonPredictions.map(g => g.week))].sort((a, b) => b - a)
-    .forEach(w => predictionWeek.add(new Option(slateLabel(w), String(w))));
-  predictionWeek.addEventListener("change", renderSeasonPredictions);
-  function renderSeasonPredictions() {
-    const shown = seasonPredictions.filter(g => predictionWeek.value === "all" ||
-      g.week === Number(predictionWeek.value));
-    const correct = seasonPredictions.filter(g => {
-      const f = finals.get(g.id);
-      return (g.modelSnapshot.homeWinProbability > .5 && f.home > f.away) ||
-        (g.modelSnapshot.homeWinProbability < .5 && f.home < f.away);
-    }).length;
-    const host = document.getElementById("season-predictions-body");
-    host.innerHTML = `<p class="season-predictions-summary"><b>${correct} of ${seasonPredictions.length}</b> winners called correctly (${seasonPredictions.length ? (100 * correct / seasonPredictions.length).toFixed(1) : "0.0"}%) · ${shown.length} results shown</p>
-      <div class="season-predictions-list">${shown.sort((a,b) => b.week-a.week || String(b.start).localeCompare(String(a.start))).map(g => {
-        const s = g.modelSnapshot, f = finals.get(g.id), pickHome = s.homeWinProbability >= .5;
-        const winner = f.home > f.away ? g.home : g.away;
-        const predictedWinner = pickHome ? g.home : g.away;
-        return `<div class="season-prediction-row"><small>${slateLabel(g.week)}</small>
-          <span>${teamMini(g.away)} <i>at</i> ${teamMini(g.home)}</span>
-          <span>Pick <b>${esc(predictedWinner)}</b> · ${pct(pickHome ? s.homeWinProbability : 1-s.homeWinProbability, 1)}<small>Projected margin: ${esc(predictedWinner)} by ${Math.abs(s.homeMargin).toFixed(1)}</small></span>
-          <span>Final <b>${esc(f.display || `${f.away}–${f.home}`)}</b></span>
-          <strong class="${predictedWinner === winner ? "correct" : "incorrect"}">${predictedWinner === winner ? "Correct" : "Miss"}</strong></div>`;
-      }).join("")}</div>`;
-    wireTeamLinks();
-  }
-
   /* ---------- CFBD Model Pick'Em export ----------
      The Pick'Em importer takes four columns - id,home,away,predicted - keyed on the
      ESPN game id that odds.json already carries under `id`, so the names are there
@@ -3413,8 +3398,7 @@
     else if (view === "players") renderPlayers();
     else if (view === "power") renderPower();
     else if (view === "deserving") renderDeserving();
-    else if (view === "marks-playoff") renderMarksPlayoff();
-    else if (view === "committee") renderCommittee();
+    else if (view === "futures") renderFutures();
     else if (view === "stock-watch") renderStockWatch();
     else if (view === "power-history") renderPowerHistory();
     else if (view === "market") renderWeeklyLines();
@@ -3426,7 +3410,7 @@
     fillPowerHistoryTeams();
     renderPlayoff(); renderMatchup(); renderTeam();
     renderRatings(); renderPlayers();
-    renderPower(); renderDeserving(); renderStockWatch(); renderPowerHistory(); renderLeaders(); renderWeeklyLines(); renderSeasonPredictions(); renderTracking();
+    renderPower(); renderDeserving(); renderStockWatch(); renderPowerHistory(); renderLeaders(); renderWeeklyLines(); renderTracking();
   }
   // Check the client-side power reproduces the exported column before anyone edits
   // anything. A scenario is only meaningful as a difference from the published

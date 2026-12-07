@@ -39,8 +39,8 @@ const p=require('../viz/data/playoff_current.json');
 const missing={...p,record_odds:null,teams:p.teams.map(({predicted_resume_score,resume_score_parts,...t})=>t)};
 assert(rows({playoff:missing,ratings:ratings.teams,meta,schedule,committee}).every(t=>t.score===null));
 const fs=require('fs'),index=fs.readFileSync('viz/index.html','utf8');
-assert(index.includes('data-view="resume-scores"'));assert(index.includes('id="view-resume-scores"'));assert(!index.includes('How the field is chosen'));
-console.log('Resume scores: both snapshots, exported score decomposition, CFP baseline ordering, incomplete data and tab wiring passed');
+assert(!index.includes('data-view="resume-scores"'));assert(index.includes('id="view-resume-scores"'));assert(!index.includes('How the field is chosen'));
+console.log('Resume scores: snapshots remain valid, while the completed season hides this simulation tab');
 
 // A new simulation must never borrow the previous simulation's ranking scores.
 assert(rows({playoff:{...missing,record_odds:{generated_at:'new-run'}},snapshots}).every(t=>t.score===null));

@@ -29,7 +29,8 @@
      in earlier seasons. It never depends on any current team's record.
 
      q_g = chance the reference team wins game g (same opponent, same venue).
-     Every completed regular-season FBS-v-FBS game g of team i adds
+     Every supplied completed FBS-v-FBS game g of team i adds (the live board
+     supplies regular-season and conference championship games, not CFP games):
 
         loss term         -omega * (1 - W_g)              (W = 1 win, 0 loss, .5 tie)
         schedule term      1 - q_g                         (reference team's loss chance)
@@ -121,7 +122,7 @@
       .map(g=>{
         const neutral=!!g.n,swap=neutral&&g.a<g.h;
         const w=Number.isFinite(g.w)?g.w:null;
-        return swap?{h:g.a,a:g.h,hp:g.ap,ap:g.hp,n:true,d:g.d||'',id:g.id,w}:{h:g.h,a:g.a,hp:g.hp,ap:g.ap,n:neutral,d:g.d||'',id:g.id,w};
+        return swap?{h:g.a,a:g.h,hp:g.ap,ap:g.hp,n:true,d:g.d||'',id:g.id,w,marginOnly:!!g.marginOnly}:{h:g.h,a:g.a,hp:g.hp,ap:g.ap,n:neutral,d:g.d||'',id:g.id,w,marginOnly:!!g.marginOnly};
       })
       // Fixed order: identical inputs in any order give bit-identical sums.
       .sort((x,y)=>String(x.d).localeCompare(String(y.d))||x.h.localeCompare(y.h)||x.a.localeCompare(y.a)||x.hp-y.hp||x.ap-y.ap);
@@ -167,7 +168,7 @@
       return {team,games:own.map(x=>{
         const home=x.i===t,opp=home?x.j:x.i,g=x.g;
         return {opponent:names[opp],date:g.d,id:g.id,site:g.n?'neutral':home?'home':'away',venue:g.n?0:home?1:-1,
-          pf:home?g.hp:g.ap,pa:home?g.ap:g.hp,oppRating:loo[opp]};
+          pf:home?g.hp:g.ap,pa:home?g.ap:g.hp,marginOnly:g.marginOnly,oppRating:loo[opp]};
       })};
     });
     return {cal,names,teams,week,priorWeight:pw,inSeasonBand:n>=20?band(12):null};

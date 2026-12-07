@@ -8,6 +8,7 @@
   const record=r=>`${r.wins}–${r.losses}${r.ties?'–'+r.ties:''}`;
   const lossWord=n=>Math.abs(n)===1?'loss':'losses';
   const gapText=g=>Math.abs(g)<0.01?Math.abs(g).toFixed(3):Math.abs(g).toFixed(2);
+  const scoreText=g=>g.marginOnly?`${g.pf>g.pa?'Won':'Lost'} by ${Math.abs(g.pf-g.pa)}`:`${g.pf}–${g.pa}`;
 
   // Most informative default comparison: the highest pair where the team with more
   // losses ranks ahead (a conditional override); otherwise #1 against #2.
@@ -43,7 +44,7 @@
     rows.push({label:'Net ranking advantage',value:c.net,total:true});
     const ahead=a.rank<b.rank?a:b.rank<a.rank?b:null,behind=ahead===a?b:a,window=assumptions.head_to_head_window||0;
     const sideOf=t=>t===a?1:-1;
-    const games=c.meetings.map(g=>`${g.result==='W'?a.team:b.team} won ${Math.max(g.pf,g.pa)}–${Math.min(g.pf,g.pa)}${g.date?` (${String(g.date).slice(5).replace('-','/')})`:''}`);
+    const games=c.meetings.map(g=>`${g.result==='W'?a.team:b.team} won ${g.marginOnly?'by '+Math.abs(g.pf-g.pa):Math.max(g.pf,g.pa)+'–'+Math.min(g.pf,g.pa)}${g.date?` (${String(g.date).slice(5).replace('-','/')})`:''}`);
     let headToHead=null;
     if(c.meetings.length){
       const winner=c.headToHeadNet>0?a:c.headToHeadNet<0?b:null,loser=winner===a?b:a;
@@ -173,15 +174,15 @@
       const options=sel=>rows.map(r=>`<option value="${esc(r.team)}"${r.team===sel?' selected':''}>#${r.rank} ${esc(r.team)} (${record(r)})</option>`).join('');
       if(!a||!b){panel('h2h').innerHTML='<p class="md-note">Two ranked teams are needed for a comparison.</p>';return;}
       const best=r=>r.ledger.filter(g=>g.result==='W').sort((x,y)=>y.total-x.total)[0],worst=r=>r.ledger.filter(g=>g.result==='L').sort((x,y)=>x.total-y.total)[0];
-      const gameLine=g=>g?`${where(g)} <small>${g.pf}–${g.pa}</small>`:'—';
+      const gameLine=g=>g?`${where(g)} <small>${scoreText(g)}</small>`:'—';
       const card=(r,side)=>`<div class="md-card md-${side}" style="--plate:${crestOf(r.team).plate}">${crest(r.team)}<div class="md-card-body"><span class="md-card-rank">#${r.rank} résumé</span><button type="button" class="team-link md-card-name" data-team="${esc(r.team)}">${esc(r.team)}</button>
         <dl><div><dt>Record</dt><dd>${record(r)}</dd></div><div><dt>Résumé score</dt><dd>${signed(r.score)}</dd></div>
         <div><dt>Best win</dt><dd class="md-dd-text">${gameLine(best(r))}</dd></div><div><dt>Worst loss</dt><dd class="md-dd-text">${gameLine(worst(r))}</dd></div></dl></div></div>`;
       const meet=a.ledger.filter(g=>g.opponent===b.team);
-      const h2hLine=meet.length?`<p class="md-h2h-note">They played: ${meet.map(g=>`${g.result==='W'?a.team:b.team} won ${Math.max(g.pf,g.pa)}–${Math.min(g.pf,g.pa)}`).join('; ')}.</p>`:'';
+      const h2hLine=meet.length?`<p class="md-h2h-note">They played: ${meet.map(g=>`${g.result==='W'?a.team:b.team} won ${g.marginOnly?'by '+Math.abs(g.pf-g.pa):Math.max(g.pf,g.pa)+'–'+Math.min(g.pf,g.pa)}`).join('; ')}.</p>`:'';
       const receipt=r=>{const gs=[...r.ledger].sort((x,y)=>Math.abs(y.total)-Math.abs(x.total)),hh=r.headToHeadGames.filter(x=>Math.abs(x.value)>=0.005&&!x.cap);
         return `<div class="md-receipt" style="--plate:${crestOf(r.team).plate}"><h5>${crest(r.team)}${esc(r.team)}<span>${signed(r.score)}</span></h5><table><tbody>
-        ${gs.map(g=>`<tr><td><span class="md-res md-${g.result}">${g.result}</span> ${where(g)} <span class="md-score-sm">${g.pf}–${g.pa}</span> ${tierTag(g)}</td><td class="num ${g.total>=0?'md-pos':'md-neg'}">${signed(g.total)}</td></tr>`).join('')}
+        ${gs.map(g=>`<tr><td><span class="md-res md-${g.result}">${g.result}</span> ${where(g)} <span class="md-score-sm">${scoreText(g)}</span> ${tierTag(g)}</td><td class="num ${g.total>=0?'md-pos':'md-neg'}">${signed(g.total)}</td></tr>`).join('')}
         ${hh.map(x=>`<tr class="md-h2h-line"><td>Head-to-head nudge: ${x.won?'beat':'lost to'} ${esc(x.team)}</td><td class="num">${signed(x.value)}</td></tr>`).join('')}
         <tr class="md-sum md-total"><td>Résumé score</td><td class="num">${signed(r.score)}</td></tr></tbody></table></div>`;};
       panel('h2h').innerHTML=`<div class="md-pickers"><label>Team A<select data-md-pick="0">${options(ta)}</select></label><button type="button" class="md-swap" aria-label="Swap teams">⇄</button><label>Team B<select data-md-pick="1">${options(tb)}</select></label></div>
