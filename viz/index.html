@@ -23,7 +23,6 @@
   </div>
   <nav class="hub-nav" aria-label="Primary">
     <button class="hub-tab active" data-hub="rankings" data-default="power">Power Rankings</button>
-    <button class="hub-tab" data-hub="futures" data-default="futures">Season Predictions</button>
     <button class="hub-tab" data-hub="simulation" data-default="playoff">Simulation</button>
     <button class="hub-tab" data-hub="weekly" data-default="market">Weekly</button>
     <button class="hub-tab" data-hub="people" data-default="leaders">Ratings</button>
@@ -50,7 +49,6 @@
   <nav class="section-nav" data-hub-nav="simulation">
     <button class="tab" data-view="playoff">Projected bracket</button>
   </nav>
-  <nav class="section-nav" data-hub-nav="futures"><button class="tab" data-view="futures">Season predictions</button></nav>
 </div>
 
 <main>
@@ -155,12 +153,6 @@
     <div id="weekly-lines"></div>
   </section>
 
-  <section id="view-futures" class="view">
-    <div class="view-head editorial-head"><span class="eyebrow">2026 preseason futures</span><h2>Season predictions and results.</h2>
-      <p class="sub">The model and sportsbook prices are frozen at their preseason snapshots. Results and $50 flat-stake returns update as each market settles. The Heisman index ranked candidates but did not produce a calibrated betting probability.</p></div>
-    <div id="futures-board"></div>
-  </section>
-
   <section id="view-tracking" class="view">
     <div class="view-head editorial-head"><span class="eyebrow">Flat <b id="tk-unit">$50</b> a bet</span><h2>What the flagged bets actually did.</h2>
       <p class="sub">Retrospective 2026 results: today’s selection rule applied to every week’s saved DraftKings lines and frozen predictions, not the original historical selections. $50 per selection; spread payouts assume −110, moneylines use the saved price. Unfinished games remain pending.</p></div>
@@ -214,7 +206,6 @@
 <script src="championship-explorer.js"></script>
 <script src="movers.js"></script>
 <script src="resume-scores.js?v=2"></script>
-<script src="futures.js"></script>
 <script src="app.js?v=73"></script>
 </body>
 </html>

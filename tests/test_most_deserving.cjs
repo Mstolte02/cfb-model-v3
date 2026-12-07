@@ -3,6 +3,8 @@
 'use strict';
 const test=require('node:test');
 const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
 const R=require('../viz/ranking-history.js');
 const model=require('../viz/data/deserving-model.json');
 const close=(a,b,tol=1e-9,msg='')=>assert.ok(Math.abs(a-b)<=tol,`${msg} ${a} != ${b}`);
@@ -18,6 +20,21 @@ const LEAGUE=[
   game('F','A',3,14,{d:'2026-09-22'}),game('F','B',13,20,{d:'2026-09-29'}),game('C','F',35,0,{d:'2026-10-06'}),game('B','D',27,24,{d:'2026-10-06',n:1})
 ];
 const compact=rows=>rows.map(r=>[r.team,r.rank,r.score]);
+
+test('published Most Deserving includes confirmed conference titles',()=>{
+  const source=fs.readFileSync(require.resolve('../viz/app.js'),'utf8');
+  const schedule=require('../viz/data/schedule.json');
+  const championshipWeekend=require('../viz/data/championship_weekend.json');
+  const block=source.slice(source.indexOf('  const deservingSchedule = schedule.concat('),
+    source.indexOf('  // The board and résumé lab use the same complete results snapshot.'));
+  const ctx=vm.createContext({schedule,championshipWeekend,ratings:{season:2026}});
+  vm.runInContext(block+'\nthis.games=deservingSchedule;',ctx);
+  const titles=ctx.games.slice(schedule.length);
+  assert.equal(titles.length,10);
+  assert(titles.every(g=>g.marginOnly&&g.st==='conference'&&g.hp-g.ap!==0));
+  const names=require('../viz/data/ratings.json').teams.map(t=>t.team);
+  assert.equal(R.deserving(ctx.games,{},names,model).find(r=>r.team==='Utah').wins,12);
+});
 
 test('model file is the calibrated earned-results model',()=>{
   assert.equal(model.method,'earned-results');

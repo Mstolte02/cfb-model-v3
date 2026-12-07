@@ -27,6 +27,7 @@ The last commit with the board live is `f4c16e6` ("v5.1"). The local tag
 | `futures-board.html` | The hub tab, the section nav and the `#view-dash` section from `viz/index.html`, and the old social-card description |
 | `futures-board.js` | Every block removed from `viz/app.js`: the data fetch, the season forecast table, the futures and win-total rows of `BET_RULES`, the board's model side and renderers, the event wiring and the render calls |
 | `futures-board.css` | The rules removed from `viz/style.css`, including the media-query lines |
+| `results-board.js` | The December results and ROI view, removed from the site after the season. It is archived here so its settlement logic can be reviewed later. |
 
 Each block starts with a comment that says where it was.
 

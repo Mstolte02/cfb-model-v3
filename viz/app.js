@@ -23,7 +23,7 @@
      diagnostics.json is not fetched: the Method page was its only reader, and pulling
      25KB on every load to render nothing is a cost with no page behind it.
      scripts/export_diagnostics.py still writes the file. */
-  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend, futuresPreseason, officialBracket] = await Promise.all([
+  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend] = await Promise.all([
     fetchJSON("data/teams.json"),
     fetchJSON("data/schedule.json"),
     fetchJSON("data/players.json").catch(() => ({})),
@@ -48,8 +48,6 @@
     fetchJSON("data/committee_backtest.json").catch(() => null),
     fetchJSON("data/committee_forecast_archive.json").catch(() => null),
     fetchJSON("data/championship_weekend.json").catch(() => null),
-    fetchJSON("data/futures_preseason.json").catch(() => null),
-    fetchJSON("data/cfp_bracket_2026.json").catch(() => null),
   ]);
   /* In-season WAR joins by team and player name, the key the exporter writes. Every
      projected roster player is present; PFF updates the measured players while an
@@ -2425,15 +2423,6 @@
     MarksPlayoff.mount({rows:deservingRows,model:deservingModel,meta,schedule,poll:committeeRankings,season:ratings.season,host:document.getElementById("marks-playoff"),esc,crestOf,wireTeamLinks});
   }
 
-  let futuresMounted = false;
-  function renderFutures() {
-    if (futuresMounted) return;
-    Futures.mount({host: document.getElementById('futures-board'), odds,
-      preseason: playoffPreseason, model, schedule, championshipWeekend,
-      bracket: officialBracket, futuresPreseason, players, esc, logoURL, wireTeamLinks});
-    futuresMounted = true;
-  }
-
   function fillPowerHistoryTeams() {
     const select = document.getElementById("power-history-team");
     if (!select || select.options.length) return;
@@ -3398,7 +3387,6 @@
     else if (view === "players") renderPlayers();
     else if (view === "power") renderPower();
     else if (view === "deserving") renderDeserving();
-    else if (view === "futures") renderFutures();
     else if (view === "stock-watch") renderStockWatch();
     else if (view === "power-history") renderPowerHistory();
     else if (view === "market") renderWeeklyLines();
