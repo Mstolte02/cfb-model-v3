@@ -22,7 +22,7 @@ test('confirmed championship margins settle locked games without inventing score
   const championshipWeekend = read('championship_weekend');
   const marketGames = odds.weekly.filter(g => g.books?.DraftKings);
   const block = source.slice(source.indexOf('  const finals = new Map('),
-    source.indexOf('  /* ---------- CFBD Model Pick'));
+    source.indexOf('  // Archived weeks 1–2 were reconstructed'));
   const ctx = vm.createContext({schedule, odds, championshipWeekend, marketGames});
   vm.runInContext(block + '\nthis.results = finals;', ctx);
   for (const title of championshipWeekend.games.filter(g => Number.isFinite(g.result))) {
@@ -36,6 +36,19 @@ test('confirmed championship margins settle locked games without inventing score
   }
   assert.equal(ctx.results.size, schedule.filter(g => g.f && g.id != null).length +
     championshipWeekend.games.filter(g => Number.isFinite(g.result)).length);
+});
+test('postseason board includes Army–Navy and unpriced official first-round games', () => {
+  const read = name => JSON.parse(fs.readFileSync(require.resolve('../viz/data/'+name+'.json'), 'utf8'));
+  const odds = read('odds'), playoffCurrent = read('playoff_current');
+  const section = source.slice(source.indexOf('  const postseasonWeek = 15;'),
+    source.indexOf('  /* Which week is "now".'));
+  const context = vm.createContext({odds, playoffCurrent, marketGames:odds.weekly,
+    boardGames:null, isFBS:()=>true});
+  vm.runInContext(section + '\nthis.games = boardGames; this.label = slateLabel;', context);
+  assert.equal(context.label(15), 'Post-Season');
+  assert(context.games.some(g => g.home === 'Army' && g.away === 'Navy'));
+  assert.equal(context.games.filter(g => g.playoffFixture).length, 4);
+  assert(context.games.filter(g => g.playoffFixture).every(g => !g.books.DraftKings));
 });
 test('locked bets remain visible throughout the week and after kickoff without quote checks', () => {
   for (const day of ['06', '10', '12']) {

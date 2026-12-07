@@ -151,7 +151,7 @@
         <button class="seg-btn active" data-market="spread">Spread</button>
         <button class="seg-btn" data-market="moneyline">Moneyline</button>
       </div>
-      <label>Week <select id="weekly-week"></select></label>
+      <label>Slate <select id="weekly-week"></select></label>
       <span class="market-source">Lines: <b>DraftKings</b></span>
       <button type="button" class="csv-btn" id="pickem-export"
         aria-controls="pickem-panel" aria-expanded="false"
@@ -166,6 +166,10 @@
     </div>
     <div id="market-tracking"></div>
     <div id="weekly-lines"></div>
+    <section class="season-predictions" aria-labelledby="season-predictions-title">
+      <div class="season-predictions-head"><div><span class="eyebrow">2026 season archive</span><h3 id="season-predictions-title">Every prediction, with results</h3><p>Model picks and final scores for FBS games on the odds board, including games without a flagged bet. Weeks 1–2 were replayed from start-of-week ratings after the games; later snapshots were saved before kickoff.</p></div><label>Results week <select id="prediction-week"></select></label></div>
+      <div id="season-predictions-body"></div>
+    </section>
   </section>
 
   <section id="view-tracking" class="view">

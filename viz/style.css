@@ -1032,6 +1032,22 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 26px
   background: var(--panel); text-align: center; }
 .weekly-empty b { display: block; font: 700 16px/1.35 var(--sans); }
 .weekly-empty small { display: block; margin-top: 7px; color: var(--muted); font: 12px/1.5 var(--sans); }
+.season-predictions { margin: 30px 0; border-top: 1px solid var(--line2); padding-top: 25px; }
+.season-predictions-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 18px; }
+.season-predictions-head h3 { margin: 5px 0; font-size: 22px; }
+.season-predictions-head p, .season-predictions-summary { color: var(--muted); font-size: 13px; }
+.season-predictions-head label { white-space: nowrap; font-size: 12px; }
+.season-predictions-head select { margin-left: 6px; }
+.season-predictions-summary b { color: var(--text); }
+.season-predictions-list { max-height: 640px; overflow: auto; border: 1px solid var(--line2); border-radius: 12px; }
+.season-prediction-row { display: grid; grid-template-columns: 95px minmax(200px,1.4fr) minmax(200px,1fr) minmax(120px,.6fr) 70px; align-items: center; gap: 12px; padding: 12px 15px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.season-prediction-row:last-child { border-bottom: 0; }
+.season-prediction-row > span:nth-child(2) { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.season-prediction-row .mini-team { display: inline-flex; }
+.season-prediction-row small { display: block; color: var(--muted); font-size: 11px; }
+.season-prediction-row .correct { color: var(--green); }
+.season-prediction-row .incorrect { color: var(--red); }
+@media (max-width: 760px) { .season-predictions-head { align-items: start; flex-direction: column; } .season-predictions-list { overflow: auto; } .season-prediction-row { min-width: 760px; } }
 
 /* ---------- Tracking Mark's Model ---------- */
 .tk-toolbar { gap: 12px; padding: 14px 16px; margin: 0;

@@ -2867,18 +2867,32 @@
   const marketGames = (odds.weekly || []).filter(g =>
     g.books && g.books.DraftKings && isFBS(g.home) && isFBS(g.away));
 
+  // The official first-round bracket is known before sportsbooks post prices.
+  // Show those matchups as projections, then use the real odds row when it arrives.
+  const postseasonWeek = 15;
+  const playoffFixtures = (playoffCurrent?.bracket?.games || [])
+    .filter(g => g.round === "R1" && g.top && g.bottom)
+    .map(g => ({ home: g.site === g.bottom ? g.bottom : g.top,
+      away: g.site === g.bottom ? g.top : g.bottom, neutral: false,
+      week: postseasonWeek, playoffFixture: true, books: {} }))
+    .filter(g => !marketGames.some(quoted =>
+      quoted.home === g.home && quoted.away === g.away));
+  const boardGames = [...marketGames, ...playoffFixtures];
+  const slateLabel = w => w === postseasonWeek ? "Post-Season" : `Week ${w}`;
+
   /* Which week is "now". Weeks run Tuesday to Monday in practice, but the only
      calendar the page has is the kickoff times themselves, so the current week is
      the earliest one that has not finished - a week counts as live until six hours
      after its last kickoff, which covers the game in progress. Once the last week
      with a posted line is over the board stays on it rather than emptying out. */
   function currentWeek() {
-    const weeks = [...new Set(marketGames.map(g => g.week))].sort((a, b) => a - b);
+    const weeks = [...new Set(boardGames.map(g => g.week))].sort((a, b) => a - b);
     if (!weeks.length) return null;
     const now = Date.now(), OVER = 6 * 3600 * 1000;
     for (const w of weeks) {
-      const last = Math.max(...marketGames.filter(g => g.week === w)
+      const last = Math.max(...boardGames.filter(g => g.week === w && g.start)
         .map(g => new Date(g.start).getTime() || 0));
+      if (w === postseasonWeek && playoffFixtures.length) return w;
       if (now < last + OVER) return w;
     }
     return weeks[weeks.length - 1];
@@ -2886,10 +2900,10 @@
   function fillWeeklyWeeks() {
     const sel = document.getElementById("weekly-week");
     if (sel.options.length) return;
-    const weeks = [...new Set(marketGames.map(g => g.week))].sort((a, b) => a - b);
+    const weeks = [...new Set(boardGames.map(g => g.week))].sort((a, b) => a - b);
     weeks.forEach(w => {
-      const n = marketGames.filter(g => g.week === w).length;
-      sel.add(new Option(`Week ${w} (${n} game${n === 1 ? "" : "s"})`, String(w)));
+      const n = boardGames.filter(g => g.week === w).length;
+      sel.add(new Option(`${slateLabel(w)} (${n} game${n === 1 ? "" : "s"})`, String(w)));
     });
     sel.add(new Option("All weeks", "__all"));
     const cw = currentWeek();
@@ -2911,6 +2925,7 @@
      export all have to print the one number. */
   function boardPredict(g) {
     const live = predict(g.home, g.away, g.neutral ? "N" : "A", g.week);
+    if (g.playoffFixture) return live;
     const frozen = g.modelSnapshot;
     // Never manufacture a historical pick from today’s ratings.
     if (!frozen && new Date(g.start).getTime() <= Date.now()) return null;
@@ -2923,10 +2938,11 @@
   }
 
   function marketRows(games, market) {
-    return games.filter(g => g.books.DraftKings).map(g => {
-      const line = g.books.DraftKings;
+    return games.filter(g => g.books.DraftKings || g.playoffFixture).map(g => {
+      const line = g.books.DraftKings || {};
       const r = boardPredict(g);
       if (!r) return { ...g, line, r: null, gap: null };
+      if (g.playoffFixture) return { ...g, line, r, gap: null, marketValue: null, modelValue: null };
       if (market === "moneyline") {
         const ih = line.homeMoneyline == null ? null : implied(line.homeMoneyline);
         const ia = line.awayMoneyline == null ? null : implied(line.awayMoneyline);
@@ -2984,7 +3000,7 @@
     const market = weeklyMarket;
     const weekSel = document.getElementById("weekly-week").value;
     const week = weekSel === "__all" ? null : Number(weekSel);
-    const inWeek = marketGames.filter(g => week == null || g.week === week);
+    const inWeek = boardGames.filter(g => week == null || g.week === week);
     const rows = marketRows(inWeek, market)
       .sort((a, b) => (a.week || 99) - (b.week || 99) || String(a.start).localeCompare(String(b.start)));
     const betRows = rows.filter(g => betToPlace(g, market));
@@ -2994,7 +3010,7 @@
     const bookLabel = "DraftKings";
     if (!rows.length) {
       document.getElementById("weekly-lines").innerHTML = `<div class="weekly-empty">
-        <b>No FBS game in ${week == null ? "the schedule" : "week " + week} has a DraftKings line.</b>
+        <b>No FBS game in ${week == null ? "the schedule" : slateLabel(week)} is available yet.</b>
         <small>Later weeks post prices as the season gets closer.</small></div>`;
       return;
     }
@@ -3008,14 +3024,16 @@
     document.getElementById("weekly-lines").innerHTML = `<div class="weekly-board"><div class="weekly-head"><span>Game</span><span>${esc(bookLabel)}</span><span>Model</span><span>Model gap</span><span>Bet</span></div>${visibleRows.map(g => {
       const lean = g.gap >= 0 ? g.home : g.away;
       const marketText = g.marketValue == null ? "—" : market === "moneyline" ? americanOdds(g.marketValue) : `${g.marketValue > 0 ? "+" : ""}${Number(g.marketValue).toFixed(1)}`;
-      const modelText = g.modelValue == null ? "—" : market === "moneyline" ? pct(g.modelValue, 1) : `${g.modelValue > 0 && market === "spread" ? "+" : ""}${g.modelValue.toFixed(1)}`;
+      const projectedValue = g.playoffFixture && g.r ? (market === "spread" ? -g.r.margin : Math.max(g.r.pA, 1 - g.r.pA)) : null;
+      const modelValue = g.modelValue ?? projectedValue;
+      const modelText = modelValue == null ? "—" : market === "moneyline" ? `${esc(abbr(g.r.pA >= .5 ? g.home : g.away))} ${pct(modelValue, 1)}` : `${modelValue > 0 ? "+" : ""}${modelValue.toFixed(1)}`;
       const gapText = g.gap == null ? "—" : `${esc(abbr(lean))} ${market === "moneyline" ? pct(Math.abs(g.gap), 1) : Math.abs(g.gap).toFixed(1)}`;
       const bet = betToPlace(g, market);
       const final = bet ? finals.get(g.id) : null;
       const profit = final ? settleBet(g, market, final.home, final.away) : null;
       const resultClass = profit > 0 ? " win" : profit < 0 ? " loss"
         : profit === 0 ? " push" : "";
-      return `<div class="weekly-row${resultClass}"><div><small>WK ${g.week}</small>${teamMini(g.away)}<i>at</i>${teamMini(g.home)}</div><div><b>${marketText}</b><small>${marketLabel}</small></div><div><b>${modelText}</b><small>${g.r ? `${Math.round(g.r.scoreB)}–${Math.round(g.r.scoreA)}` : "unrated opponent"}</small></div><div class="edge"><b>${gapText}</b></div><div class="bet-cell">${bet ? `<span class="bet-tag">BET</span><b>${bet}</b>` : `<span class="bet-none">—</span>`}</div></div>`;
+      return `<div class="weekly-row${resultClass}"><div><small>${slateLabel(g.week)}${g.playoffFixture ? " · CFP first round" : ""}</small>${teamMini(g.away)}<i>at</i>${teamMini(g.home)}</div><div><b>${marketText}</b><small>${g.playoffFixture ? "Line pending" : marketLabel}</small></div><div><b>${modelText}</b><small>${g.r ? `${Math.round(g.r.scoreB)}–${Math.round(g.r.scoreA)}` : "unrated opponent"}</small></div><div class="edge"><b>${gapText}</b></div><div class="bet-cell">${bet ? `<span class="bet-tag">BET</span><b>${bet}</b>` : `<span class="bet-none">—</span>`}</div></div>`;
     }).join("")}</div>`;
     wireTeamLinks();
   }
@@ -3026,7 +3044,7 @@
     const host = document.getElementById("market-tracking");
     host.innerHTML = `<button type="button" class="bet-filter${betsOnly ? " active" : ""}"
       id="bet-filter" aria-pressed="${betsOnly}">
-      <span><small>${week == null ? "All listed weeks" : "Week " + week}</small>
+      <span><small>${week == null ? "All listed weeks" : slateLabel(week)}</small>
       <b>Model bets</b></span>
       <strong>${betCount}</strong>
       <em>${betsOnly ? `Showing ${betCount} of ${gameCount}` : "Show bets only"}</em>
@@ -3118,6 +3136,41 @@
     }
   }
 
+  // Archived weeks 1–2 were reconstructed from start-of-week ratings after the
+  // fact. Keep that distinction visible; never substitute today's live ratings.
+  const seasonPredictions = marketGames.filter(g =>
+    g.modelSnapshot && Number.isFinite(g.modelSnapshot.homeWinProbability) &&
+    Number.isFinite(g.modelSnapshot.homeMargin) && finals.has(g.id) &&
+    (new Date(g.modelSnapshot.recordedAt).getTime() < new Date(g.start).getTime() ||
+      g.modelSnapshot.basis?.startsWith("replayed start-of-week ratings")));
+  const predictionWeek = document.getElementById("prediction-week");
+  predictionWeek.add(new Option("All results", "all"));
+  [...new Set(seasonPredictions.map(g => g.week))].sort((a, b) => b - a)
+    .forEach(w => predictionWeek.add(new Option(slateLabel(w), String(w))));
+  predictionWeek.addEventListener("change", renderSeasonPredictions);
+  function renderSeasonPredictions() {
+    const shown = seasonPredictions.filter(g => predictionWeek.value === "all" ||
+      g.week === Number(predictionWeek.value));
+    const correct = seasonPredictions.filter(g => {
+      const f = finals.get(g.id);
+      return (g.modelSnapshot.homeWinProbability > .5 && f.home > f.away) ||
+        (g.modelSnapshot.homeWinProbability < .5 && f.home < f.away);
+    }).length;
+    const host = document.getElementById("season-predictions-body");
+    host.innerHTML = `<p class="season-predictions-summary"><b>${correct} of ${seasonPredictions.length}</b> winners called correctly (${seasonPredictions.length ? (100 * correct / seasonPredictions.length).toFixed(1) : "0.0"}%) · ${shown.length} results shown</p>
+      <div class="season-predictions-list">${shown.sort((a,b) => b.week-a.week || String(b.start).localeCompare(String(a.start))).map(g => {
+        const s = g.modelSnapshot, f = finals.get(g.id), pickHome = s.homeWinProbability >= .5;
+        const winner = f.home > f.away ? g.home : g.away;
+        const predictedWinner = pickHome ? g.home : g.away;
+        return `<div class="season-prediction-row"><small>${slateLabel(g.week)}</small>
+          <span>${teamMini(g.away)} <i>at</i> ${teamMini(g.home)}</span>
+          <span>Pick <b>${esc(predictedWinner)}</b> · ${pct(pickHome ? s.homeWinProbability : 1-s.homeWinProbability, 1)}<small>Projected margin: ${esc(predictedWinner)} by ${Math.abs(s.homeMargin).toFixed(1)}</small></span>
+          <span>Final <b>${esc(f.display || `${f.away}–${f.home}`)}</b></span>
+          <strong class="${predictedWinner === winner ? "correct" : "incorrect"}">${predictedWinner === winner ? "Correct" : "Miss"}</strong></div>`;
+      }).join("")}</div>`;
+    wireTeamLinks();
+  }
+
   /* ---------- CFBD Model Pick'Em export ----------
      The Pick'Em importer takes four columns - id,home,away,predicted - keyed on the
      ESPN game id that odds.json already carries under `id`, so the names are there
@@ -3160,7 +3213,7 @@
     panel.hidden = false;
     document.getElementById("pickem-export").setAttribute("aria-expanded", "true");
     document.getElementById("pickem-label").textContent =
-      `Pick'Em data · ${week == null ? "All weeks" : "Week " + week}`;
+      `Pick'Em data · ${week == null ? "All weeks" : slateLabel(week)}`;
     document.getElementById("pickem-copy-status").textContent = "Select the text to copy, or use Copy data.";
     if (focus) { text.focus(); text.select(); }
   }
@@ -3373,7 +3426,7 @@
     fillPowerHistoryTeams();
     renderPlayoff(); renderMatchup(); renderTeam();
     renderRatings(); renderPlayers();
-    renderPower(); renderDeserving(); renderStockWatch(); renderPowerHistory(); renderLeaders(); renderWeeklyLines(); renderTracking();
+    renderPower(); renderDeserving(); renderStockWatch(); renderPowerHistory(); renderLeaders(); renderWeeklyLines(); renderSeasonPredictions(); renderTracking();
   }
   // Check the client-side power reproduces the exported column before anyone edits
   // anything. A scenario is only meaningful as a difference from the published
