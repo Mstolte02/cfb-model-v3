@@ -33,7 +33,7 @@
   },
   "cfbd_lines": {
    "book": "DraftKings",
-   "as_of": "2026-12-01T07:49:40Z",
+   "as_of": "2026-12-08T05:44:18Z",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
    "timestamp_semantics": "weekly board lock; Monday 12:30 PM ET",
    "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback"
@@ -35468,6 +35468,42 @@
    }
   },
   {
+   "id": 401934104,
+   "week": 14,
+   "start": "2026-12-05T17:00:00.000Z",
+   "home": "Mercer",
+   "away": "North Dakota",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": 6.5,
+     "spreadOpen": 7.5,
+     "homeMoneyline": 214,
+     "awayMoneyline": -277,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
+   "id": 401934110,
+   "week": 14,
+   "start": "2026-12-05T17:00:00.000Z",
+   "home": "Youngstown State",
+   "away": "Tennessee Tech",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -12.5,
+     "spreadOpen": -11.5,
+     "homeMoneyline": -464,
+     "awayMoneyline": 334,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
    "id": 401858318,
    "week": 14,
    "start": "2026-12-05T17:00Z",
@@ -35521,6 +35557,114 @@
     "homeMargin": -14.71248138,
     "homePower": 0.31781,
     "awayPower": 0.574065
+   }
+  },
+  {
+   "id": 401872642,
+   "week": 14,
+   "start": "2026-12-05T19:00:00.000Z",
+   "home": "Prairie View A&M",
+   "away": "Alabama A&M",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -1.5,
+     "spreadOpen": -1.5,
+     "homeMoneyline": -130,
+     "awayMoneyline": 105,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
+   "id": 401934108,
+   "week": 14,
+   "start": "2026-12-05T19:00:00.000Z",
+   "home": "Lamar",
+   "away": "Austin Peay",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": 1.5,
+     "spreadOpen": 1.5,
+     "homeMoneyline": -113,
+     "awayMoneyline": -110,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
+   "id": 401934109,
+   "week": 14,
+   "start": "2026-12-05T19:00:00.000Z",
+   "home": "Stephen F. Austin",
+   "away": "Lehigh",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -17.5,
+     "spreadOpen": -16.5,
+     "homeMoneyline": -1540,
+     "awayMoneyline": 770,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
+   "id": 401934105,
+   "week": 14,
+   "start": "2026-12-05T20:00:00.000Z",
+   "home": "Montana State",
+   "away": "Harvard",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -20.5,
+     "spreadOpen": -18.5,
+     "homeMoneyline": -2100,
+     "awayMoneyline": 910,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
+   "id": 401934107,
+   "week": 14,
+   "start": "2026-12-05T20:00:00.000Z",
+   "home": "South Dakota State",
+   "away": "Weber State",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -20.5,
+     "spreadOpen": -20.5,
+     "homeMoneyline": -1620,
+     "awayMoneyline": 800,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
+   "id": 401934106,
+   "week": 14,
+   "start": "2026-12-05T21:00:00.000Z",
+   "home": "Tarleton State",
+   "away": "Montana",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -7,
+     "spreadOpen": -6.5,
+     "homeMoneyline": -261,
+     "awayMoneyline": 203,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
    }
   },
   {
@@ -35608,36 +35752,54 @@
    }
   },
   {
+   "id": 401934103,
+   "week": 14,
+   "start": "2026-12-06T03:00:00.000Z",
+   "home": "South Dakota",
+   "away": "Northern Arizona",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -7.5,
+     "spreadOpen": -9.5,
+     "homeMoneyline": -343,
+     "awayMoneyline": 259,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-08T05:44:18Z"
+    }
+   }
+  },
+  {
    "id": 401862844,
    "week": 15,
-   "start": "2026-12-12T20:00:00.000Z",
+   "start": "2026-12-12T20:00Z",
    "home": "Army",
    "away": "Navy",
    "neutral": true,
    "books": {
     "DraftKings": {
-     "spread": -1.5,
+     "spread": 1.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": -115,
-     "awayMoneyline": -105,
-     "source": "CFBD /lines",
-     "retrieved_at": "2026-12-01T07:49:40Z"
+     "homeMoneyline": 102.0,
+     "awayMoneyline": -122.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-12-08T05:44:18Z"
     }
    },
    "modelSnapshot": {
-    "lockedAt": "2026-12-01T07:49:40Z",
-    "recordedAt": "2026-12-01T07:49:40Z",
+    "lockedAt": "2026-12-08T05:44:18Z",
+    "recordedAt": "2026-12-08T05:44:18Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "b57bbe19d62b20a5",
-    "homeWinProbability": 0.537450830739,
-    "homeMargin": 1.60515124,
-    "homePower": 0.512827,
-    "awayPower": 0.485179
+    "modelFingerprint": "84dc22a3b0a27d86",
+    "homeWinProbability": 0.537434915952,
+    "homeMargin": 1.60446711,
+    "homePower": 0.512843,
+    "awayPower": 0.485208
    }
   }
  ],
  "weekly_lock": {
-  "locked_at": "2026-12-01T07:49:40Z",
+  "locked_at": "2026-12-08T05:44:18Z",
   "cadence": "Monday 12:30 PM ET",
   "timezone": "America/New_York",
   "reason": "scheduled"
