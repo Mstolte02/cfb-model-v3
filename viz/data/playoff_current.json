@@ -820,7 +820,7 @@
       "conf_champ": 0,
       "playoff": 1.0,
       "bye": 0.0,
-      "qf": 0.50925,
+      "qf": 0.5092,
       "sf": 0.0528,
       "final": 0.01685,
       "champ": 0.0043,
@@ -2057,7 +2057,7 @@
       "conf_champ": 1,
       "playoff": 1.0,
       "bye": 0.0,
-      "qf": 0.49075,
+      "qf": 0.4908,
       "sf": 0.06525,
       "final": 0.0262,
       "champ": 0.00735,
@@ -5371,7 +5371,7 @@
       "playoff": 1.0,
       "bye": 0.0,
       "qf": 0.85315,
-      "sf": 0.37995,
+      "sf": 0.38,
       "final": 0.09095,
       "champ": 0.0339,
       "seeds": [
@@ -6467,7 +6467,7 @@
       "playoff": 1.0,
       "bye": 1.0,
       "qf": 1.0,
-      "sf": 0.5962,
+      "sf": 0.59615,
       "final": 0.15915,
       "champ": 0.0679,
       "seeds": [
@@ -7081,7 +7081,7 @@
   "committee_model_revision": "unified-nonlinear-opponent-margin-2026-11-21",
   "simulation_scope": "official-bracket-playoffs",
   "postseason_simulated": true,
-  "generated_at": "2026-12-08T05:46:05Z",
+  "generated_at": "2026-12-08T18:45:50Z",
   "championship_games": [
     {
       "conference": "Big 12",
