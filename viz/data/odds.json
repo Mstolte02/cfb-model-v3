@@ -37,6 +37,13 @@
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
    "timestamp_semantics": "weekly board lock; Monday 12:30 PM ET",
    "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback"
+  },
+  "draftkings_playoff": {
+   "book": "DraftKings",
+   "as_of": "2026-12-13",
+   "url": "https://sportsbook.draftkings.com/leagues/football/ncaaf/",
+   "timestamp_semantics": "retrieval date; sportsbook quote time not provided",
+   "source": "DraftKings Sportsbook first-round CFP market"
   }
  },
  "markets": {
@@ -1438,7 +1445,7 @@
    "week": 1,
    "start": "2026-08-29T19:00:00.000Z",
    "home": "USC",
-   "away": "San Jos\u00e9 State",
+   "away": "San José State",
    "books": {
     "DraftKings": {
      "spread": -37.5,
@@ -2254,7 +2261,7 @@
    "week": 1,
    "start": "2026-09-04T22:30:00.000Z",
    "home": "Eastern Michigan",
-   "away": "San Jos\u00e9 State",
+   "away": "San José State",
    "books": {
     "DraftKings": {
      "spread": -1.5,
@@ -6539,7 +6546,7 @@
    "id": 401864504,
    "week": 2,
    "start": "2026-09-13T01:00:00.000Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "Cal Poly",
    "neutral": false,
    "books": {
@@ -9181,7 +9188,7 @@
    "id": 401860888,
    "week": 3,
    "start": "2026-09-20T03:00:00.000Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "Fresno State",
    "neutral": false,
    "books": {
@@ -14068,7 +14075,7 @@
    "week": 5,
    "start": "2026-10-04T03:59:00.000Z",
    "home": "Hawai'i",
-   "away": "San Jos\u00e9 State",
+   "away": "San José State",
    "neutral": false,
    "books": {
     "DraftKings": {
@@ -14100,8 +14107,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -425.0,
-     "awayMoneyline": 330.0,
+     "homeMoneyline": -425,
+     "awayMoneyline": 330,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14126,10 +14133,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 2.5,
-     "homeMoneyline": 124.0,
-     "awayMoneyline": -148.0,
+     "homeMoneyline": 124,
+     "awayMoneyline": -148,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14156,8 +14163,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14184,8 +14191,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -13.5,
-     "homeMoneyline": -600.0,
-     "awayMoneyline": 440.0,
+     "homeMoneyline": -600,
+     "awayMoneyline": 440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14212,8 +14219,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -135.0,
-     "awayMoneyline": 114.0,
+     "homeMoneyline": -135,
+     "awayMoneyline": 114,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14238,10 +14245,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
+     "spread": -7,
      "spreadOpen": -6.5,
-     "homeMoneyline": -278.0,
-     "awayMoneyline": 225.0,
+     "homeMoneyline": -278,
+     "awayMoneyline": 225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14268,8 +14275,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -115.0,
-     "awayMoneyline": -105.0,
+     "homeMoneyline": -115,
+     "awayMoneyline": -105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14332,8 +14339,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -185.0,
-     "awayMoneyline": 154.0,
+     "homeMoneyline": -185,
+     "awayMoneyline": 154,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14358,10 +14365,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -1.5,
-     "homeMoneyline": -166.0,
-     "awayMoneyline": 140.0,
+     "homeMoneyline": -166,
+     "awayMoneyline": 140,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14387,9 +14394,9 @@
    "books": {
     "DraftKings": {
      "spread": -5.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14409,15 +14416,15 @@
    "id": 401864519,
    "week": 6,
    "start": "2026-10-10T01:00Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "Wyoming",
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "spread": -6,
+     "spreadOpen": -6,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14444,8 +14451,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -410.0,
-     "awayMoneyline": 320.0,
+     "homeMoneyline": -410,
+     "awayMoneyline": 320,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14652,8 +14659,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -180.0,
-     "awayMoneyline": 150.0,
+     "homeMoneyline": -180,
+     "awayMoneyline": 150,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14678,10 +14685,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 140.0,
-     "awayMoneyline": -166.0,
+     "spread": 3,
+     "spreadOpen": 3,
+     "homeMoneyline": 140,
+     "awayMoneyline": -166,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14707,9 +14714,9 @@
    "books": {
     "DraftKings": {
      "spread": -9.5,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -360.0,
-     "awayMoneyline": 285.0,
+     "spreadOpen": -10,
+     "homeMoneyline": -360,
+     "awayMoneyline": 285,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14734,10 +14741,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -4.0,
+     "spread": -4,
      "spreadOpen": -4.5,
-     "homeMoneyline": -185.0,
-     "awayMoneyline": 154.0,
+     "homeMoneyline": -185,
+     "awayMoneyline": 154,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14762,10 +14769,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 2.5,
-     "homeMoneyline": 154.0,
-     "awayMoneyline": -185.0,
+     "homeMoneyline": 154,
+     "awayMoneyline": -185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14792,8 +14799,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 9.5,
-     "homeMoneyline": 245.0,
-     "awayMoneyline": -305.0,
+     "homeMoneyline": 245,
+     "awayMoneyline": -305,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14818,10 +14825,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -6.5,
-     "homeMoneyline": -166.0,
-     "awayMoneyline": 140.0,
+     "homeMoneyline": -166,
+     "awayMoneyline": 140,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14848,8 +14855,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -298.0,
-     "awayMoneyline": 240.0,
+     "homeMoneyline": -298,
+     "awayMoneyline": 240,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -14922,8 +14929,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15094,8 +15101,8 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "homeMoneyline": -375,
+     "awayMoneyline": 295,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15212,8 +15219,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 110.0,
-     "awayMoneyline": -130.0,
+     "homeMoneyline": 110,
+     "awayMoneyline": -130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15365,9 +15372,9 @@
    "books": {
     "DraftKings": {
      "spread": 8.5,
-     "spreadOpen": 6.0,
-     "homeMoneyline": 260.0,
-     "awayMoneyline": -325.0,
+     "spreadOpen": 6,
+     "homeMoneyline": 260,
+     "awayMoneyline": -325,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15392,10 +15399,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 10.0,
+     "spread": 10,
      "spreadOpen": 10.5,
-     "homeMoneyline": 285.0,
-     "awayMoneyline": -360.0,
+     "homeMoneyline": 285,
+     "awayMoneyline": -360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15422,8 +15429,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15448,10 +15455,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 6.5,
-     "homeMoneyline": 220.0,
-     "awayMoneyline": -270.0,
+     "homeMoneyline": 220,
+     "awayMoneyline": -270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15506,8 +15513,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 280.0,
-     "awayMoneyline": -355.0,
+     "homeMoneyline": 280,
+     "awayMoneyline": -355,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15533,9 +15540,9 @@
    "books": {
     "DraftKings": {
      "spread": 2.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15562,8 +15569,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -455.0,
-     "awayMoneyline": 350.0,
+     "homeMoneyline": -455,
+     "awayMoneyline": 350,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15590,8 +15597,8 @@
     "DraftKings": {
      "spread": -28.5,
      "spreadOpen": -23.5,
-     "homeMoneyline": -4500.0,
-     "awayMoneyline": 1700.0,
+     "homeMoneyline": -4500,
+     "awayMoneyline": 1700,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15617,9 +15624,9 @@
    "books": {
     "DraftKings": {
      "spread": -2.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -130.0,
-     "awayMoneyline": 110.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -130,
+     "awayMoneyline": 110,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15644,10 +15651,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 3.5,
-     "homeMoneyline": 225.0,
-     "awayMoneyline": -278.0,
+     "homeMoneyline": 225,
+     "awayMoneyline": -278,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15674,8 +15681,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -19.5,
-     "homeMoneyline": -1600.0,
-     "awayMoneyline": 900.0,
+     "homeMoneyline": -1600,
+     "awayMoneyline": 900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15700,10 +15707,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -3.5,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15730,8 +15737,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -575.0,
-     "awayMoneyline": 425.0,
+     "homeMoneyline": -575,
+     "awayMoneyline": 425,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15757,9 +15764,9 @@
    "books": {
     "DraftKings": {
      "spread": -3.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -185.0,
-     "awayMoneyline": 154.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -185,
+     "awayMoneyline": 154,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15856,10 +15863,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
+     "spread": -10,
      "spreadOpen": -9.5,
-     "homeMoneyline": -380.0,
-     "awayMoneyline": 300.0,
+     "homeMoneyline": -380,
+     "awayMoneyline": 300,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -15885,9 +15892,9 @@
    "books": {
     "DraftKings": {
      "spread": 13.5,
-     "spreadOpen": 14.0,
-     "homeMoneyline": 410.0,
-     "awayMoneyline": -550.0,
+     "spreadOpen": 14,
+     "homeMoneyline": 410,
+     "awayMoneyline": -550,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16032,8 +16039,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -13.5,
-     "homeMoneyline": -625.0,
-     "awayMoneyline": 455.0,
+     "homeMoneyline": -625,
+     "awayMoneyline": 455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16096,8 +16103,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 275.0,
-     "awayMoneyline": -345.0,
+     "homeMoneyline": 275,
+     "awayMoneyline": -345,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16122,10 +16129,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
-     "spreadOpen": -14.0,
-     "homeMoneyline": -600.0,
-     "awayMoneyline": 440.0,
+     "spread": -14,
+     "spreadOpen": -14,
+     "homeMoneyline": -600,
+     "awayMoneyline": 440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16152,8 +16159,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 9.5,
-     "homeMoneyline": 280.0,
-     "awayMoneyline": -355.0,
+     "homeMoneyline": 280,
+     "awayMoneyline": -355,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16178,10 +16185,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 4.0,
-     "homeMoneyline": 136.0,
-     "awayMoneyline": -162.0,
+     "spread": 3,
+     "spreadOpen": 4,
+     "homeMoneyline": 136,
+     "awayMoneyline": -162,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16206,10 +16213,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -2.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16235,9 +16242,9 @@
    "books": {
     "DraftKings": {
      "spread": -1.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": -122.0,
-     "awayMoneyline": 102.0,
+     "spreadOpen": 3,
+     "homeMoneyline": -122,
+     "awayMoneyline": 102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16264,8 +16271,8 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -345.0,
-     "awayMoneyline": 275.0,
+     "homeMoneyline": -345,
+     "awayMoneyline": 275,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16292,8 +16299,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -122.0,
-     "awayMoneyline": 102.0,
+     "homeMoneyline": -122,
+     "awayMoneyline": 102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16320,8 +16327,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 260.0,
-     "awayMoneyline": -325.0,
+     "homeMoneyline": 260,
+     "awayMoneyline": -325,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16347,9 +16354,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 10.0,
-     "homeMoneyline": 270.0,
-     "awayMoneyline": -340.0,
+     "spreadOpen": 10,
+     "homeMoneyline": 270,
+     "awayMoneyline": -340,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16374,10 +16381,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -2.5,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16440,8 +16447,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 4.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16468,8 +16475,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -20.5,
-     "homeMoneyline": -1600.0,
-     "awayMoneyline": 900.0,
+     "homeMoneyline": -1600,
+     "awayMoneyline": 900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16496,8 +16503,8 @@
     "DraftKings": {
      "spread": null,
      "spreadOpen": null,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16524,8 +16531,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 7.5,
-     "homeMoneyline": 205.0,
-     "awayMoneyline": -250.0,
+     "homeMoneyline": 205,
+     "awayMoneyline": -250,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-06T15:37:56Z"
     }
@@ -16552,8 +16559,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 102.0,
-     "awayMoneyline": -122.0,
+     "homeMoneyline": 102,
+     "awayMoneyline": -122,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16578,10 +16585,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "spread": -3,
+     "spreadOpen": -3,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16606,10 +16613,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 136.0,
-     "awayMoneyline": -162.0,
+     "spread": 3,
+     "spreadOpen": 3,
+     "homeMoneyline": 136,
+     "awayMoneyline": -162,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16636,8 +16643,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16664,8 +16671,8 @@
     "DraftKings": {
      "spread": 4.5,
      "spreadOpen": 6.5,
-     "homeMoneyline": 160.0,
-     "awayMoneyline": -192.0,
+     "homeMoneyline": 160,
+     "awayMoneyline": -192,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16690,10 +16697,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 2.5,
-     "homeMoneyline": 150.0,
-     "awayMoneyline": -180.0,
+     "homeMoneyline": 150,
+     "awayMoneyline": -180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16718,10 +16725,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -12.5,
-     "homeMoneyline": -575.0,
-     "awayMoneyline": 425.0,
+     "homeMoneyline": -575,
+     "awayMoneyline": 425,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16764,10 +16771,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
-     "spreadOpen": 7.0,
-     "homeMoneyline": 215.0,
-     "awayMoneyline": -265.0,
+     "spread": 7,
+     "spreadOpen": 7,
+     "homeMoneyline": 215,
+     "awayMoneyline": -265,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16794,8 +16801,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -170.0,
-     "awayMoneyline": 142.0,
+     "homeMoneyline": -170,
+     "awayMoneyline": 142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16822,8 +16829,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -102.0,
-     "awayMoneyline": -118.0,
+     "homeMoneyline": -102,
+     "awayMoneyline": -118,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -16994,8 +17001,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17022,8 +17029,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -425.0,
-     "awayMoneyline": 330.0,
+     "homeMoneyline": -425,
+     "awayMoneyline": 330,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17050,8 +17057,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -125.0,
-     "awayMoneyline": 105.0,
+     "homeMoneyline": -125,
+     "awayMoneyline": 105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17078,8 +17085,8 @@
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17105,9 +17112,9 @@
    "books": {
     "DraftKings": {
      "spread": 6.5,
-     "spreadOpen": 7.0,
-     "homeMoneyline": 195.0,
-     "awayMoneyline": -238.0,
+     "spreadOpen": 7,
+     "homeMoneyline": 195,
+     "awayMoneyline": -238,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17134,8 +17141,8 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -325.0,
-     "awayMoneyline": 260.0,
+     "homeMoneyline": -325,
+     "awayMoneyline": 260,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17161,9 +17168,9 @@
    "books": {
     "DraftKings": {
      "spread": 3.5,
-     "spreadOpen": 0.0,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "spreadOpen": 0,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17190,8 +17197,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17217,9 +17224,9 @@
    "books": {
     "DraftKings": {
      "spread": -2.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17246,8 +17253,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -258.0,
-     "awayMoneyline": 210.0,
+     "homeMoneyline": -258,
+     "awayMoneyline": 210,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17274,8 +17281,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17300,10 +17307,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": -4.5,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17510,8 +17517,8 @@
     "DraftKings": {
      "spread": -21.5,
      "spreadOpen": -23.5,
-     "homeMoneyline": -2100.0,
-     "awayMoneyline": 1100.0,
+     "homeMoneyline": -2100,
+     "awayMoneyline": 1100,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17538,8 +17545,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -245.0,
-     "awayMoneyline": 200.0,
+     "homeMoneyline": -245,
+     "awayMoneyline": 200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17582,10 +17589,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
-     "spreadOpen": 7.0,
-     "homeMoneyline": 210.0,
-     "awayMoneyline": -258.0,
+     "spread": 7,
+     "spreadOpen": 7,
+     "homeMoneyline": 210,
+     "awayMoneyline": -258,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17954,8 +17961,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -1450.0,
-     "awayMoneyline": 850.0,
+     "homeMoneyline": -1450,
+     "awayMoneyline": 850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -17980,10 +17987,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "spread": -6,
+     "spreadOpen": -6,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18010,8 +18017,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 260.0,
-     "awayMoneyline": -325.0,
+     "homeMoneyline": 260,
+     "awayMoneyline": -325,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18038,8 +18045,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18064,10 +18071,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "spread": -10,
+     "spreadOpen": -10,
+     "homeMoneyline": -375,
+     "awayMoneyline": 295,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18092,10 +18099,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -4.5,
-     "homeMoneyline": -162.0,
-     "awayMoneyline": 136.0,
+     "homeMoneyline": -162,
+     "awayMoneyline": 136,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18122,8 +18129,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -245.0,
-     "awayMoneyline": 200.0,
+     "homeMoneyline": -245,
+     "awayMoneyline": 200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18150,8 +18157,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18177,9 +18184,9 @@
    "books": {
     "DraftKings": {
      "spread": -1.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": -112.0,
-     "awayMoneyline": -108.0,
+     "spreadOpen": 3,
+     "homeMoneyline": -112,
+     "awayMoneyline": -108,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18206,8 +18213,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 6.5,
-     "homeMoneyline": 195.0,
-     "awayMoneyline": -238.0,
+     "homeMoneyline": 195,
+     "awayMoneyline": -238,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18234,8 +18241,8 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -360.0,
-     "awayMoneyline": 285.0,
+     "homeMoneyline": -360,
+     "awayMoneyline": 285,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18314,10 +18321,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 2.5,
-     "homeMoneyline": 160.0,
-     "awayMoneyline": -192.0,
+     "homeMoneyline": 160,
+     "awayMoneyline": -192,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18398,8 +18405,8 @@
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -180.0,
-     "awayMoneyline": 150.0,
+     "homeMoneyline": -180,
+     "awayMoneyline": 150,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18444,8 +18451,8 @@
     "DraftKings": {
      "spread": -17.5,
      "spreadOpen": -17.5,
-     "homeMoneyline": -1000.0,
-     "awayMoneyline": 650.0,
+     "homeMoneyline": -1000,
+     "awayMoneyline": 650,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18614,10 +18621,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": -6.5,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18644,8 +18651,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18670,10 +18677,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -21.0,
+     "spread": -21,
      "spreadOpen": -16.5,
-     "homeMoneyline": -1650.0,
-     "awayMoneyline": 950.0,
+     "homeMoneyline": -1650,
+     "awayMoneyline": 950,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18700,8 +18707,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -18.5,
-     "homeMoneyline": -1450.0,
-     "awayMoneyline": 850.0,
+     "homeMoneyline": -1450,
+     "awayMoneyline": 850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18728,8 +18735,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18754,10 +18761,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 6.5,
-     "homeMoneyline": 220.0,
-     "awayMoneyline": -270.0,
+     "homeMoneyline": 220,
+     "awayMoneyline": -270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18800,10 +18807,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
+     "spread": -7,
      "spreadOpen": -6.5,
-     "homeMoneyline": -250.0,
-     "awayMoneyline": 205.0,
+     "homeMoneyline": -250,
+     "awayMoneyline": 205,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18828,10 +18835,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 10.0,
+     "spread": 10,
      "spreadOpen": 11.5,
-     "homeMoneyline": 300.0,
-     "awayMoneyline": -380.0,
+     "homeMoneyline": 300,
+     "awayMoneyline": -380,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18858,8 +18865,8 @@
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -192.0,
-     "awayMoneyline": 160.0,
+     "homeMoneyline": -192,
+     "awayMoneyline": 160,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18886,8 +18893,8 @@
     "DraftKings": {
      "spread": 14.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 500.0,
-     "awayMoneyline": -700.0,
+     "homeMoneyline": 500,
+     "awayMoneyline": -700,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18913,9 +18920,9 @@
    "books": {
     "DraftKings": {
      "spread": -2.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -135.0,
-     "awayMoneyline": 114.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -135,
+     "awayMoneyline": 114,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -18977,9 +18984,9 @@
    "books": {
     "DraftKings": {
      "spread": -6.5,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -258.0,
-     "awayMoneyline": 210.0,
+     "spreadOpen": -7,
+     "homeMoneyline": -258,
+     "awayMoneyline": 210,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19006,8 +19013,8 @@
     "DraftKings": {
      "spread": 15.5,
      "spreadOpen": 14.5,
-     "homeMoneyline": 500.0,
-     "awayMoneyline": -700.0,
+     "homeMoneyline": 500,
+     "awayMoneyline": -700,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19028,14 +19035,14 @@
    "week": 7,
    "start": "2026-10-18T01:00Z",
    "home": "UTEP",
-   "away": "San Jos\u00e9 State",
+   "away": "San José State",
    "neutral": false,
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 10.0,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "spreadOpen": 10,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19060,10 +19067,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 14.0,
+     "spread": 14,
      "spreadOpen": 13.5,
-     "homeMoneyline": 455.0,
-     "awayMoneyline": -625.0,
+     "homeMoneyline": 455,
+     "awayMoneyline": -625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19090,8 +19097,8 @@
     "DraftKings": {
      "spread": 15.5,
      "spreadOpen": 16.5,
-     "homeMoneyline": 525.0,
-     "awayMoneyline": -750.0,
+     "homeMoneyline": 525,
+     "awayMoneyline": -750,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19118,8 +19125,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 285.0,
-     "awayMoneyline": -360.0,
+     "homeMoneyline": 285,
+     "awayMoneyline": -360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19146,8 +19153,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19172,10 +19179,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 14.0,
+     "spread": 14,
      "spreadOpen": 15.5,
-     "homeMoneyline": 455.0,
-     "awayMoneyline": -625.0,
+     "homeMoneyline": 455,
+     "awayMoneyline": -625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19202,8 +19209,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -21.5,
-     "homeMoneyline": -298.0,
-     "awayMoneyline": 240.0,
+     "homeMoneyline": -298,
+     "awayMoneyline": 240,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-12T23:08:10Z"
     }
@@ -19228,10 +19235,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -380.0,
-     "awayMoneyline": 300.0,
+     "spread": -10,
+     "spreadOpen": -10,
+     "homeMoneyline": -380,
+     "awayMoneyline": 300,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19256,10 +19263,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "spread": -3,
+     "spreadOpen": -3,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19284,10 +19291,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 130.0,
-     "awayMoneyline": -155.0,
+     "spread": 3,
+     "spreadOpen": 3,
+     "homeMoneyline": 130,
+     "awayMoneyline": -155,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19312,10 +19319,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 2.5,
-     "homeMoneyline": 124.0,
-     "awayMoneyline": -148.0,
+     "homeMoneyline": 124,
+     "awayMoneyline": -148,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19342,8 +19349,8 @@
     "DraftKings": {
      "spread": 10.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 330.0,
-     "awayMoneyline": -425.0,
+     "homeMoneyline": 330,
+     "awayMoneyline": -425,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19370,8 +19377,8 @@
     "DraftKings": {
      "spread": 10.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 330.0,
-     "awayMoneyline": -425.0,
+     "homeMoneyline": 330,
+     "awayMoneyline": -425,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19398,8 +19405,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -410.0,
-     "awayMoneyline": 320.0,
+     "homeMoneyline": -410,
+     "awayMoneyline": 320,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19462,8 +19469,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -122.0,
-     "awayMoneyline": 102.0,
+     "homeMoneyline": -122,
+     "awayMoneyline": 102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19490,8 +19497,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19518,8 +19525,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -120.0,
-     "awayMoneyline": 100.0,
+     "homeMoneyline": -120,
+     "awayMoneyline": 100,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19546,8 +19553,8 @@
     "DraftKings": {
      "spread": 4.5,
      "spreadOpen": 6.5,
-     "homeMoneyline": 170.0,
-     "awayMoneyline": -205.0,
+     "homeMoneyline": 170,
+     "awayMoneyline": -205,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19572,10 +19579,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 7.5,
-     "homeMoneyline": 225.0,
-     "awayMoneyline": -278.0,
+     "homeMoneyline": 225,
+     "awayMoneyline": -278,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19746,8 +19753,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 6.5,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19774,8 +19781,8 @@
     "DraftKings": {
      "spread": 10.5,
      "spreadOpen": 11.5,
-     "homeMoneyline": 340.0,
-     "awayMoneyline": -440.0,
+     "homeMoneyline": 340,
+     "awayMoneyline": -440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19801,9 +19808,9 @@
    "books": {
     "DraftKings": {
      "spread": -8.5,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -310.0,
-     "awayMoneyline": 250.0,
+     "spreadOpen": -7,
+     "homeMoneyline": -310,
+     "awayMoneyline": 250,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19830,8 +19837,8 @@
     "DraftKings": {
      "spread": -19.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -1100.0,
-     "awayMoneyline": 700.0,
+     "homeMoneyline": -1100,
+     "awayMoneyline": 700,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19858,8 +19865,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -23.5,
-     "homeMoneyline": -1650.0,
-     "awayMoneyline": 950.0,
+     "homeMoneyline": -1650,
+     "awayMoneyline": 950,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19884,10 +19891,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 6.5,
-     "homeMoneyline": 230.0,
-     "awayMoneyline": -285.0,
+     "homeMoneyline": 230,
+     "awayMoneyline": -285,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19914,8 +19921,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -800.0,
-     "awayMoneyline": 550.0,
+     "homeMoneyline": -800,
+     "awayMoneyline": 550,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19942,8 +19949,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -340.0,
-     "awayMoneyline": 270.0,
+     "homeMoneyline": -340,
+     "awayMoneyline": 270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -19968,10 +19975,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -1.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20104,10 +20111,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 1.5,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20132,10 +20139,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -3.5,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20162,8 +20169,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": 110.0,
-     "awayMoneyline": -130.0,
+     "homeMoneyline": 110,
+     "awayMoneyline": -130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20640,8 +20647,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 285.0,
-     "awayMoneyline": -360.0,
+     "homeMoneyline": 285,
+     "awayMoneyline": -360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20720,10 +20727,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -2.5,
-     "homeMoneyline": -650.0,
-     "awayMoneyline": 470.0,
+     "homeMoneyline": -650,
+     "awayMoneyline": 470,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20750,8 +20757,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 154.0,
-     "awayMoneyline": -185.0,
+     "homeMoneyline": 154,
+     "awayMoneyline": -185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20778,8 +20785,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": -135.0,
-     "awayMoneyline": 114.0,
+     "homeMoneyline": -135,
+     "awayMoneyline": 114,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20806,8 +20813,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 9.5,
-     "homeMoneyline": 205.0,
-     "awayMoneyline": -250.0,
+     "homeMoneyline": 205,
+     "awayMoneyline": -250,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20832,10 +20839,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -4.0,
+     "spread": -4,
      "spreadOpen": -4.5,
-     "homeMoneyline": -185.0,
-     "awayMoneyline": 154.0,
+     "homeMoneyline": -185,
+     "awayMoneyline": 154,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20860,10 +20867,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 4.5,
-     "homeMoneyline": 225.0,
-     "awayMoneyline": -278.0,
+     "homeMoneyline": 225,
+     "awayMoneyline": -278,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20888,10 +20895,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -13.5,
-     "homeMoneyline": -625.0,
-     "awayMoneyline": 455.0,
+     "homeMoneyline": -625,
+     "awayMoneyline": 455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20918,8 +20925,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 110.0,
-     "awayMoneyline": -130.0,
+     "homeMoneyline": 110,
+     "awayMoneyline": -130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20946,8 +20953,8 @@
     "DraftKings": {
      "spread": 4.5,
      "spreadOpen": 7.5,
-     "homeMoneyline": 164.0,
-     "awayMoneyline": -198.0,
+     "homeMoneyline": 164,
+     "awayMoneyline": -198,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -20974,8 +20981,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -575.0,
-     "awayMoneyline": 425.0,
+     "homeMoneyline": -575,
+     "awayMoneyline": 425,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21002,8 +21009,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -185.0,
-     "awayMoneyline": 154.0,
+     "homeMoneyline": -185,
+     "awayMoneyline": 154,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21029,9 +21036,9 @@
    "books": {
     "DraftKings": {
      "spread": 3.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 140.0,
-     "awayMoneyline": -166.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 140,
+     "awayMoneyline": -166,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21094,8 +21101,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21122,8 +21129,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -17.5,
-     "homeMoneyline": -750.0,
-     "awayMoneyline": 525.0,
+     "homeMoneyline": -750,
+     "awayMoneyline": 525,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21216,14 +21223,14 @@
    "week": 8,
    "start": "2026-10-24T21:00Z",
    "home": "Nevada",
-   "away": "San Jos\u00e9 State",
+   "away": "San José State",
    "neutral": false,
    "books": {
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21248,10 +21255,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 10.0,
+     "spread": 10,
      "spreadOpen": 10.5,
-     "homeMoneyline": 320.0,
-     "awayMoneyline": -410.0,
+     "homeMoneyline": 320,
+     "awayMoneyline": -410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21278,8 +21285,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21341,9 +21348,9 @@
    "books": {
     "DraftKings": {
      "spread": 13.5,
-     "spreadOpen": 14.0,
-     "homeMoneyline": 390.0,
-     "awayMoneyline": -520.0,
+     "spreadOpen": 14,
+     "homeMoneyline": 390,
+     "awayMoneyline": -520,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21369,9 +21376,9 @@
    "books": {
     "DraftKings": {
      "spread": 1.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "spreadOpen": 3,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21452,8 +21459,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21480,8 +21487,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21508,8 +21515,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 105.0,
-     "awayMoneyline": -125.0,
+     "homeMoneyline": 105,
+     "awayMoneyline": -125,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21536,8 +21543,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21564,8 +21571,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -162.0,
-     "awayMoneyline": 136.0,
+     "homeMoneyline": -162,
+     "awayMoneyline": 136,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21590,10 +21597,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -325.0,
-     "awayMoneyline": 260.0,
+     "spread": -10,
+     "spreadOpen": -10,
+     "homeMoneyline": -325,
+     "awayMoneyline": 260,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21620,8 +21627,8 @@
     "DraftKings": {
      "spread": -8.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -345.0,
-     "awayMoneyline": 275.0,
+     "homeMoneyline": -345,
+     "awayMoneyline": 275,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21646,10 +21653,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 1.5,
-     "homeMoneyline": 130.0,
-     "awayMoneyline": -155.0,
+     "homeMoneyline": 130,
+     "awayMoneyline": -155,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21676,8 +21683,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -485.0,
-     "awayMoneyline": 370.0,
+     "homeMoneyline": -485,
+     "awayMoneyline": 370,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21703,9 +21710,9 @@
    "books": {
     "DraftKings": {
      "spread": 2.5,
-     "spreadOpen": 4.0,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "spreadOpen": 4,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21732,8 +21739,8 @@
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21760,8 +21767,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-19T21:11:18Z"
     }
@@ -21788,8 +21795,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -115.0,
-     "awayMoneyline": -105.0,
+     "homeMoneyline": -115,
+     "awayMoneyline": -105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -21815,9 +21822,9 @@
    "books": {
     "DraftKings": {
      "spread": -5.5,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "spreadOpen": -6,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -21844,8 +21851,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -21870,10 +21877,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 136.0,
-     "awayMoneyline": -162.0,
+     "spread": 3,
+     "spreadOpen": 3,
+     "homeMoneyline": 136,
+     "awayMoneyline": -162,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -21918,8 +21925,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -520.0,
-     "awayMoneyline": 390.0,
+     "homeMoneyline": -520,
+     "awayMoneyline": 390,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -21944,10 +21951,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -21.0,
+     "spread": -21,
      "spreadOpen": -17.5,
-     "homeMoneyline": -1600.0,
-     "awayMoneyline": 900.0,
+     "homeMoneyline": -1600,
+     "awayMoneyline": 900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -21990,10 +21997,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 10.0,
+     "spread": 10,
      "spreadOpen": 13.5,
-     "homeMoneyline": 310.0,
-     "awayMoneyline": -395.0,
+     "homeMoneyline": 310,
+     "awayMoneyline": -395,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22020,8 +22027,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -118.0,
-     "awayMoneyline": -102.0,
+     "homeMoneyline": -118,
+     "awayMoneyline": -102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22046,10 +22053,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 10.0,
+     "spread": 10,
      "spreadOpen": 9.5,
-     "homeMoneyline": 310.0,
-     "awayMoneyline": -395.0,
+     "homeMoneyline": 310,
+     "awayMoneyline": -395,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22290,10 +22297,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -7.5,
-     "homeMoneyline": -162.0,
-     "awayMoneyline": 136.0,
+     "homeMoneyline": -162,
+     "awayMoneyline": 136,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22318,10 +22325,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
+     "spread": -7,
      "spreadOpen": -8.5,
-     "homeMoneyline": -278.0,
-     "awayMoneyline": 225.0,
+     "homeMoneyline": -278,
+     "awayMoneyline": 225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22348,8 +22355,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 270.0,
-     "awayMoneyline": -340.0,
+     "homeMoneyline": 270,
+     "awayMoneyline": -340,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22374,10 +22381,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -278.0,
-     "awayMoneyline": 225.0,
+     "spread": -7,
+     "spreadOpen": -7,
+     "homeMoneyline": -278,
+     "awayMoneyline": 225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22404,8 +22411,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -170.0,
-     "awayMoneyline": 142.0,
+     "homeMoneyline": -170,
+     "awayMoneyline": 142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22431,9 +22438,9 @@
    "books": {
     "DraftKings": {
      "spread": 2.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22460,8 +22467,8 @@
     "DraftKings": {
      "spread": 30.5,
      "spreadOpen": 28.5,
-     "homeMoneyline": 2000.0,
-     "awayMoneyline": -6500.0,
+     "homeMoneyline": 2000,
+     "awayMoneyline": -6500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22488,8 +22495,8 @@
     "DraftKings": {
      "spread": -8.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22516,8 +22523,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22560,10 +22567,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 14.0,
-     "spreadOpen": 14.0,
-     "homeMoneyline": 440.0,
-     "awayMoneyline": -600.0,
+     "spread": 14,
+     "spreadOpen": 14,
+     "homeMoneyline": 440,
+     "awayMoneyline": -600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22590,8 +22597,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -535.0,
-     "awayMoneyline": 400.0,
+     "homeMoneyline": -535,
+     "awayMoneyline": 400,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22780,8 +22787,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22970,8 +22977,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -22998,8 +23005,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -245.0,
-     "awayMoneyline": 200.0,
+     "homeMoneyline": -245,
+     "awayMoneyline": 200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23241,9 +23248,9 @@
    "books": {
     "DraftKings": {
      "spread": -2.5,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "spreadOpen": -4,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23268,10 +23275,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": -4.5,
-     "homeMoneyline": -230.0,
-     "awayMoneyline": 190.0,
+     "homeMoneyline": -230,
+     "awayMoneyline": 190,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23298,8 +23305,8 @@
     "DraftKings": {
      "spread": 5.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23325,9 +23332,9 @@
    "books": {
     "DraftKings": {
      "spread": -22.5,
-     "spreadOpen": -21.0,
-     "homeMoneyline": -1800.0,
-     "awayMoneyline": 1000.0,
+     "spreadOpen": -21,
+     "homeMoneyline": -1800,
+     "awayMoneyline": 1000,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23390,8 +23397,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -440.0,
-     "awayMoneyline": 340.0,
+     "homeMoneyline": -440,
+     "awayMoneyline": 340,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23418,8 +23425,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -17.5,
-     "homeMoneyline": -750.0,
-     "awayMoneyline": 525.0,
+     "homeMoneyline": -750,
+     "awayMoneyline": 525,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23444,10 +23451,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": -4.5,
-     "homeMoneyline": -230.0,
-     "awayMoneyline": 190.0,
+     "homeMoneyline": -230,
+     "awayMoneyline": 190,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23474,8 +23481,8 @@
     "DraftKings": {
      "spread": -19.5,
      "spreadOpen": -22.5,
-     "homeMoneyline": -1450.0,
-     "awayMoneyline": 850.0,
+     "homeMoneyline": -1450,
+     "awayMoneyline": 850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23502,8 +23509,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -175.0,
-     "awayMoneyline": 145.0,
+     "homeMoneyline": -175,
+     "awayMoneyline": 145,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23530,8 +23537,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -230.0,
-     "awayMoneyline": 190.0,
+     "homeMoneyline": -230,
+     "awayMoneyline": 190,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23558,8 +23565,8 @@
     "DraftKings": {
      "spread": -25.5,
      "spreadOpen": -27.5,
-     "homeMoneyline": -3200.0,
-     "awayMoneyline": 1400.0,
+     "homeMoneyline": -3200,
+     "awayMoneyline": 1400,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23584,10 +23591,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -11.5,
-     "homeMoneyline": -600.0,
-     "awayMoneyline": 440.0,
+     "homeMoneyline": -600,
+     "awayMoneyline": 440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23613,9 +23620,9 @@
    "books": {
     "DraftKings": {
      "spread": 3.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23642,8 +23649,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 9.5,
-     "homeMoneyline": 210.0,
-     "awayMoneyline": -258.0,
+     "homeMoneyline": 210,
+     "awayMoneyline": -258,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23668,10 +23675,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -13.5,
-     "homeMoneyline": -625.0,
-     "awayMoneyline": 455.0,
+     "homeMoneyline": -625,
+     "awayMoneyline": 455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23799,15 +23806,15 @@
    "id": 401864529,
    "week": 9,
    "start": "2026-10-31T20:00Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "New Mexico",
    "neutral": false,
    "books": {
     "DraftKings": {
      "spread": 14.5,
      "spreadOpen": 14.5,
-     "homeMoneyline": 490.0,
-     "awayMoneyline": -675.0,
+     "homeMoneyline": 490,
+     "awayMoneyline": -675,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23834,8 +23841,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -198.0,
-     "awayMoneyline": 164.0,
+     "homeMoneyline": -198,
+     "awayMoneyline": 164,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23862,8 +23869,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23890,8 +23897,8 @@
     "DraftKings": {
      "spread": -22.5,
      "spreadOpen": -23.5,
-     "homeMoneyline": -1800.0,
-     "awayMoneyline": 1000.0,
+     "homeMoneyline": -1800,
+     "awayMoneyline": 1000,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -23936,8 +23943,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24000,8 +24007,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 9.5,
-     "homeMoneyline": 270.0,
-     "awayMoneyline": -340.0,
+     "homeMoneyline": 270,
+     "awayMoneyline": -340,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24026,10 +24033,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": 1.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24056,8 +24063,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -135.0,
-     "awayMoneyline": 114.0,
+     "homeMoneyline": -135,
+     "awayMoneyline": 114,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24082,10 +24089,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -21.0,
+     "spread": -21,
      "spreadOpen": -18.5,
-     "homeMoneyline": -1450.0,
-     "awayMoneyline": 850.0,
+     "homeMoneyline": -1450,
+     "awayMoneyline": 850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24111,9 +24118,9 @@
    "books": {
     "DraftKings": {
      "spread": -7.5,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "spreadOpen": -7,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24140,8 +24147,8 @@
     "DraftKings": {
      "spread": 14.5,
      "spreadOpen": 14.5,
-     "homeMoneyline": 490.0,
-     "awayMoneyline": -675.0,
+     "homeMoneyline": 490,
+     "awayMoneyline": -675,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24166,10 +24173,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 7.5,
-     "homeMoneyline": 215.0,
-     "awayMoneyline": -265.0,
+     "homeMoneyline": 215,
+     "awayMoneyline": -265,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24194,10 +24201,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 10.0,
+     "spread": 10,
      "spreadOpen": 10.5,
-     "homeMoneyline": 300.0,
-     "awayMoneyline": -380.0,
+     "homeMoneyline": 300,
+     "awayMoneyline": -380,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24242,8 +24249,8 @@
     "DraftKings": {
      "spread": -8.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -325.0,
-     "awayMoneyline": 260.0,
+     "homeMoneyline": -325,
+     "awayMoneyline": 260,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24268,10 +24275,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "spread": -6,
+     "spreadOpen": -6,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24316,8 +24323,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -425.0,
-     "awayMoneyline": 330.0,
+     "homeMoneyline": -425,
+     "awayMoneyline": 330,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24344,8 +24351,8 @@
     "DraftKings": {
      "spread": -24.5,
      "spreadOpen": -24.5,
-     "homeMoneyline": -2400.0,
-     "awayMoneyline": 1200.0,
+     "homeMoneyline": -2400,
+     "awayMoneyline": 1200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24371,9 +24378,9 @@
    "books": {
     "DraftKings": {
      "spread": 5.5,
-     "spreadOpen": 7.0,
-     "homeMoneyline": 185.0,
-     "awayMoneyline": -225.0,
+     "spreadOpen": 7,
+     "homeMoneyline": 185,
+     "awayMoneyline": -225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-10-26T21:07:40Z"
     }
@@ -24398,10 +24405,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 14.0,
+     "spread": 14,
      "spreadOpen": 12.5,
-     "homeMoneyline": 400.0,
-     "awayMoneyline": -535.0,
+     "homeMoneyline": 400,
+     "awayMoneyline": -535,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24428,8 +24435,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24454,10 +24461,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -4.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24484,8 +24491,8 @@
     "DraftKings": {
      "spread": 25.5,
      "spreadOpen": 26.5,
-     "homeMoneyline": 1300.0,
-     "awayMoneyline": -2800.0,
+     "homeMoneyline": 1300,
+     "awayMoneyline": -2800,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24512,8 +24519,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -120.0,
-     "awayMoneyline": 100.0,
+     "homeMoneyline": -120,
+     "awayMoneyline": 100,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24556,10 +24563,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 6.5,
-     "homeMoneyline": 215.0,
-     "awayMoneyline": -265.0,
+     "homeMoneyline": 215,
+     "awayMoneyline": -265,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24586,8 +24593,8 @@
     "DraftKings": {
      "spread": 14.5,
      "spreadOpen": 15.5,
-     "homeMoneyline": 470.0,
-     "awayMoneyline": -650.0,
+     "homeMoneyline": 470,
+     "awayMoneyline": -650,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24612,10 +24619,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": -7.5,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24642,8 +24649,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -125.0,
-     "awayMoneyline": 105.0,
+     "homeMoneyline": -125,
+     "awayMoneyline": 105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24669,9 +24676,9 @@
    "books": {
     "DraftKings": {
      "spread": 4.5,
-     "spreadOpen": 6.0,
-     "homeMoneyline": 164.0,
-     "awayMoneyline": -198.0,
+     "spreadOpen": 6,
+     "homeMoneyline": 164,
+     "awayMoneyline": -198,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24698,8 +24705,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 310.0,
-     "awayMoneyline": -395.0,
+     "homeMoneyline": 310,
+     "awayMoneyline": -395,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24726,8 +24733,8 @@
     "DraftKings": {
      "spread": -8.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -340.0,
-     "awayMoneyline": 270.0,
+     "homeMoneyline": -340,
+     "awayMoneyline": 270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24952,8 +24959,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": 124.0,
-     "awayMoneyline": -148.0,
+     "homeMoneyline": 124,
+     "awayMoneyline": -148,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -24979,9 +24986,9 @@
    "books": {
     "DraftKings": {
      "spread": -5.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25006,10 +25013,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
+     "spread": -10,
      "spreadOpen": -9.5,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "homeMoneyline": -375,
+     "awayMoneyline": 295,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25036,8 +25043,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25062,10 +25069,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 6.5,
-     "homeMoneyline": 220.0,
-     "awayMoneyline": -270.0,
+     "homeMoneyline": 220,
+     "awayMoneyline": -270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25090,10 +25097,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 8.5,
-     "homeMoneyline": 220.0,
-     "awayMoneyline": -270.0,
+     "homeMoneyline": 220,
+     "awayMoneyline": -270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25120,8 +25127,8 @@
     "DraftKings": {
      "spread": 5.5,
      "spreadOpen": 6.5,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25147,9 +25154,9 @@
    "books": {
     "DraftKings": {
      "spread": 1.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 102.0,
-     "awayMoneyline": -122.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 102,
+     "awayMoneyline": -122,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25194,8 +25201,8 @@
     "DraftKings": {
      "spread": 4.5,
      "spreadOpen": 5.5,
-     "homeMoneyline": 164.0,
-     "awayMoneyline": -198.0,
+     "homeMoneyline": 164,
+     "awayMoneyline": -198,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25221,9 +25228,9 @@
    "books": {
     "DraftKings": {
      "spread": -6.5,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -245.0,
-     "awayMoneyline": 200.0,
+     "spreadOpen": -7,
+     "homeMoneyline": -245,
+     "awayMoneyline": 200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25250,8 +25257,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -410.0,
-     "awayMoneyline": 320.0,
+     "homeMoneyline": -410,
+     "awayMoneyline": 320,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25564,10 +25571,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 6.5,
-     "homeMoneyline": 160.0,
-     "awayMoneyline": -192.0,
+     "homeMoneyline": 160,
+     "awayMoneyline": -192,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25592,10 +25599,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -278.0,
-     "awayMoneyline": 225.0,
+     "spread": -7,
+     "spreadOpen": -7,
+     "homeMoneyline": -278,
+     "awayMoneyline": 225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25784,8 +25791,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -198.0,
-     "awayMoneyline": 164.0,
+     "homeMoneyline": -198,
+     "awayMoneyline": 164,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -25972,10 +25979,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
+     "spread": -7,
      "spreadOpen": -6.5,
-     "homeMoneyline": -290.0,
-     "awayMoneyline": 235.0,
+     "homeMoneyline": -290,
+     "awayMoneyline": 235,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26002,8 +26009,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -675.0,
-     "awayMoneyline": 490.0,
+     "homeMoneyline": -675,
+     "awayMoneyline": 490,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26029,9 +26036,9 @@
    "books": {
     "DraftKings": {
      "spread": 2.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 110.0,
-     "awayMoneyline": -130.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 110,
+     "awayMoneyline": -130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26093,9 +26100,9 @@
    "books": {
     "DraftKings": {
      "spread": -5.5,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "spreadOpen": -4,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26122,8 +26129,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -440.0,
-     "awayMoneyline": 340.0,
+     "homeMoneyline": -440,
+     "awayMoneyline": 340,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26148,10 +26155,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -278.0,
-     "awayMoneyline": 225.0,
+     "spread": -7,
+     "spreadOpen": -6,
+     "homeMoneyline": -278,
+     "awayMoneyline": 225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26178,8 +26185,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -122.0,
-     "awayMoneyline": 102.0,
+     "homeMoneyline": -122,
+     "awayMoneyline": 102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26204,10 +26211,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -380.0,
-     "awayMoneyline": 300.0,
+     "spread": -10,
+     "spreadOpen": -10,
+     "homeMoneyline": -380,
+     "awayMoneyline": 300,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26234,8 +26241,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26262,8 +26269,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -395.0,
-     "awayMoneyline": 310.0,
+     "homeMoneyline": -395,
+     "awayMoneyline": 310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26290,8 +26297,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -112.0,
-     "awayMoneyline": -108.0,
+     "homeMoneyline": -112,
+     "awayMoneyline": -108,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26318,8 +26325,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26400,8 +26407,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -900.0,
-     "awayMoneyline": 600.0,
+     "homeMoneyline": -900,
+     "awayMoneyline": 600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26421,15 +26428,15 @@
    "id": 401864534,
    "week": 10,
    "start": "2026-11-07T21:00Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "Northern Illinois",
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
+     "spread": -10,
      "spreadOpen": -11.5,
-     "homeMoneyline": -395.0,
-     "awayMoneyline": 310.0,
+     "homeMoneyline": -395,
+     "awayMoneyline": 310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26456,8 +26463,8 @@
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26484,8 +26491,8 @@
     "DraftKings": {
      "spread": 4.5,
      "spreadOpen": 6.5,
-     "homeMoneyline": 164.0,
-     "awayMoneyline": -198.0,
+     "homeMoneyline": 164,
+     "awayMoneyline": -198,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26510,10 +26517,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "spread": -3,
+     "spreadOpen": -3,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26540,8 +26547,8 @@
     "DraftKings": {
      "spread": -17.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -900.0,
-     "awayMoneyline": 600.0,
+     "homeMoneyline": -900,
+     "awayMoneyline": 600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26640,8 +26647,8 @@
     "DraftKings": {
      "spread": -8.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -325.0,
-     "awayMoneyline": 260.0,
+     "homeMoneyline": -325,
+     "awayMoneyline": 260,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26704,8 +26711,8 @@
     "DraftKings": {
      "spread": 17.5,
      "spreadOpen": 19.5,
-     "homeMoneyline": 625.0,
-     "awayMoneyline": -950.0,
+     "homeMoneyline": 625,
+     "awayMoneyline": -950,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26731,9 +26738,9 @@
    "books": {
     "DraftKings": {
      "spread": -6.5,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -245.0,
-     "awayMoneyline": 200.0,
+     "spreadOpen": -6,
+     "homeMoneyline": -245,
+     "awayMoneyline": 200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26831,9 +26838,9 @@
    "books": {
     "DraftKings": {
      "spread": -16.5,
-     "spreadOpen": -14.0,
-     "homeMoneyline": -850.0,
-     "awayMoneyline": 575.0,
+     "spreadOpen": -14,
+     "homeMoneyline": -850,
+     "awayMoneyline": 575,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26860,8 +26867,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 5.5,
-     "homeMoneyline": 145.0,
-     "awayMoneyline": -175.0,
+     "homeMoneyline": 145,
+     "awayMoneyline": -175,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26886,10 +26893,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -162.0,
-     "awayMoneyline": 136.0,
+     "spread": -3,
+     "spreadOpen": -4,
+     "homeMoneyline": -162,
+     "awayMoneyline": 136,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26916,8 +26923,8 @@
     "DraftKings": {
      "spread": 14.5,
      "spreadOpen": 13.5,
-     "homeMoneyline": 490.0,
-     "awayMoneyline": -675.0,
+     "homeMoneyline": 490,
+     "awayMoneyline": -675,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26944,8 +26951,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -26972,8 +26979,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -18.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27000,8 +27007,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -135.0,
-     "awayMoneyline": 114.0,
+     "homeMoneyline": -135,
+     "awayMoneyline": 114,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27027,9 +27034,9 @@
    "books": {
     "DraftKings": {
      "spread": -3.5,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -166.0,
-     "awayMoneyline": 140.0,
+     "spreadOpen": -6,
+     "homeMoneyline": -166,
+     "awayMoneyline": 140,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27054,10 +27061,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "spread": -6,
+     "spreadOpen": -4,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27084,8 +27091,8 @@
     "DraftKings": {
      "spread": 16.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 600.0,
-     "awayMoneyline": -900.0,
+     "homeMoneyline": 600,
+     "awayMoneyline": -900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27112,8 +27119,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -17.5,
-     "homeMoneyline": -900.0,
-     "awayMoneyline": 600.0,
+     "homeMoneyline": -900,
+     "awayMoneyline": 600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27140,8 +27147,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27168,8 +27175,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 11.5,
-     "homeMoneyline": 275.0,
-     "awayMoneyline": -345.0,
+     "homeMoneyline": 275,
+     "awayMoneyline": -345,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27196,8 +27203,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -250.0,
-     "awayMoneyline": 205.0,
+     "homeMoneyline": -250,
+     "awayMoneyline": 205,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27222,10 +27229,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -6.0,
+     "spread": -6,
      "spreadOpen": -8.5,
-     "homeMoneyline": -230.0,
-     "awayMoneyline": 190.0,
+     "homeMoneyline": -230,
+     "awayMoneyline": 190,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-02T23:57:16Z"
     }
@@ -27250,10 +27257,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 14.0,
+     "spread": 14,
      "spreadOpen": 13.5,
-     "homeMoneyline": 455.0,
-     "awayMoneyline": -625.0,
+     "homeMoneyline": 455,
+     "awayMoneyline": -625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27280,8 +27287,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27308,8 +27315,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -102.0,
-     "awayMoneyline": -118.0,
+     "homeMoneyline": -102,
+     "awayMoneyline": -118,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27335,9 +27342,9 @@
    "books": {
     "DraftKings": {
      "spread": 2.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27364,8 +27371,8 @@
     "DraftKings": {
      "spread": -18.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -1050.0,
-     "awayMoneyline": 675.0,
+     "homeMoneyline": -1050,
+     "awayMoneyline": 675,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27391,9 +27398,9 @@
    "books": {
     "DraftKings": {
      "spread": -14.5,
-     "spreadOpen": -14.0,
-     "homeMoneyline": -625.0,
-     "awayMoneyline": 455.0,
+     "spreadOpen": -14,
+     "homeMoneyline": -625,
+     "awayMoneyline": 455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27418,10 +27425,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
-     "spreadOpen": 6.0,
-     "homeMoneyline": 160.0,
-     "awayMoneyline": -192.0,
+     "spread": 4,
+     "spreadOpen": 6,
+     "homeMoneyline": 160,
+     "awayMoneyline": -192,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27448,8 +27455,8 @@
     "DraftKings": {
      "spread": 11.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 320.0,
-     "awayMoneyline": -410.0,
+     "homeMoneyline": 320,
+     "awayMoneyline": -410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27475,9 +27482,9 @@
    "books": {
     "DraftKings": {
      "spread": -3.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -170.0,
-     "awayMoneyline": 142.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -170,
+     "awayMoneyline": 142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27502,10 +27509,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
+     "spread": -10,
      "spreadOpen": -12.5,
-     "homeMoneyline": -380.0,
-     "awayMoneyline": 300.0,
+     "homeMoneyline": -380,
+     "awayMoneyline": 300,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27550,8 +27557,8 @@
     "DraftKings": {
      "spread": 10.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 310.0,
-     "awayMoneyline": -395.0,
+     "homeMoneyline": 310,
+     "awayMoneyline": -395,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27864,10 +27871,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -1.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27894,8 +27901,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -20.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27920,10 +27927,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 1.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27950,8 +27957,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -27978,8 +27985,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 7.5,
-     "homeMoneyline": 260.0,
-     "awayMoneyline": -325.0,
+     "homeMoneyline": 260,
+     "awayMoneyline": -325,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28006,8 +28013,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28032,10 +28039,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 1.5,
-     "homeMoneyline": 160.0,
-     "awayMoneyline": -192.0,
+     "homeMoneyline": 160,
+     "awayMoneyline": -192,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28062,8 +28069,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": 124.0,
-     "awayMoneyline": -148.0,
+     "homeMoneyline": 124,
+     "awayMoneyline": -148,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28108,8 +28115,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -13.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28136,8 +28143,8 @@
     "DraftKings": {
      "spread": 13.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 410.0,
-     "awayMoneyline": -550.0,
+     "homeMoneyline": 410,
+     "awayMoneyline": -550,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28164,8 +28171,8 @@
     "DraftKings": {
      "spread": 15.5,
      "spreadOpen": 19.5,
-     "homeMoneyline": 575.0,
-     "awayMoneyline": -850.0,
+     "homeMoneyline": 575,
+     "awayMoneyline": -850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28372,8 +28379,8 @@
     "DraftKings": {
      "spread": 11.5,
      "spreadOpen": 13.5,
-     "homeMoneyline": 360.0,
-     "awayMoneyline": -470.0,
+     "homeMoneyline": 360,
+     "awayMoneyline": -470,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28400,8 +28407,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -130.0,
-     "awayMoneyline": 110.0,
+     "homeMoneyline": -130,
+     "awayMoneyline": 110,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28428,8 +28435,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -118.0,
-     "awayMoneyline": -102.0,
+     "homeMoneyline": -118,
+     "awayMoneyline": -102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28688,10 +28695,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
+     "spread": -10,
      "spreadOpen": -9.5,
-     "homeMoneyline": -395.0,
-     "awayMoneyline": 310.0,
+     "homeMoneyline": -395,
+     "awayMoneyline": 310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28718,8 +28725,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 7.5,
-     "homeMoneyline": 245.0,
-     "awayMoneyline": -305.0,
+     "homeMoneyline": 245,
+     "awayMoneyline": -305,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28746,8 +28753,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -130.0,
-     "awayMoneyline": 110.0,
+     "homeMoneyline": -130,
+     "awayMoneyline": 110,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28936,8 +28943,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28964,8 +28971,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -125.0,
-     "awayMoneyline": 105.0,
+     "homeMoneyline": -125,
+     "awayMoneyline": 105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -28992,8 +28999,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29074,8 +29081,8 @@
     "DraftKings": {
      "spread": -15.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29102,8 +29109,8 @@
     "DraftKings": {
      "spread": -29.5,
      "spreadOpen": -31.5,
-     "homeMoneyline": -5000.0,
-     "awayMoneyline": 1800.0,
+     "homeMoneyline": -5000,
+     "awayMoneyline": 1800,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29128,10 +29135,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
+     "spread": -10,
      "spreadOpen": -12.5,
-     "homeMoneyline": -410.0,
-     "awayMoneyline": 320.0,
+     "homeMoneyline": -410,
+     "awayMoneyline": 320,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29158,8 +29165,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -285.0,
-     "awayMoneyline": 230.0,
+     "homeMoneyline": -285,
+     "awayMoneyline": 230,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29186,8 +29193,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -13.5,
-     "homeMoneyline": -440.0,
-     "awayMoneyline": 340.0,
+     "homeMoneyline": -440,
+     "awayMoneyline": 340,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29212,10 +29219,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 10.5,
-     "homeMoneyline": 230.0,
-     "awayMoneyline": -285.0,
+     "homeMoneyline": 230,
+     "awayMoneyline": -285,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29242,8 +29249,8 @@
     "DraftKings": {
      "spread": 5.5,
      "spreadOpen": 5.5,
-     "homeMoneyline": 170.0,
-     "awayMoneyline": -205.0,
+     "homeMoneyline": 170,
+     "awayMoneyline": -205,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29269,9 +29276,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 6.0,
-     "homeMoneyline": 230.0,
-     "awayMoneyline": -285.0,
+     "spreadOpen": 6,
+     "homeMoneyline": 230,
+     "awayMoneyline": -285,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29298,8 +29305,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -20.5,
-     "homeMoneyline": -1600.0,
-     "awayMoneyline": 900.0,
+     "homeMoneyline": -1600,
+     "awayMoneyline": 900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29326,8 +29333,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -170.0,
-     "awayMoneyline": 142.0,
+     "homeMoneyline": -170,
+     "awayMoneyline": 142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29354,8 +29361,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -298.0,
-     "awayMoneyline": 240.0,
+     "homeMoneyline": -298,
+     "awayMoneyline": 240,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29382,8 +29389,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29426,10 +29433,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "spread": -10,
+     "spreadOpen": -7,
+     "homeMoneyline": -375,
+     "awayMoneyline": 295,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29454,10 +29461,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 3.5,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29483,9 +29490,9 @@
    "books": {
     "DraftKings": {
      "spread": 1.5,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "spreadOpen": -4,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29530,8 +29537,8 @@
     "DraftKings": {
      "spread": -17.5,
      "spreadOpen": -18.5,
-     "homeMoneyline": -950.0,
-     "awayMoneyline": 625.0,
+     "homeMoneyline": -950,
+     "awayMoneyline": 625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29556,10 +29563,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -2.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29622,8 +29629,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -520.0,
-     "awayMoneyline": 390.0,
+     "homeMoneyline": -520,
+     "awayMoneyline": 390,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29650,8 +29657,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 100.0,
-     "awayMoneyline": -120.0,
+     "homeMoneyline": 100,
+     "awayMoneyline": -120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29678,8 +29685,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -166.0,
-     "awayMoneyline": 140.0,
+     "homeMoneyline": -166,
+     "awayMoneyline": 140,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29724,8 +29731,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29751,9 +29758,9 @@
    "books": {
     "DraftKings": {
      "spread": -9.5,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -340.0,
-     "awayMoneyline": 270.0,
+     "spreadOpen": -7,
+     "homeMoneyline": -340,
+     "awayMoneyline": 270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29774,14 +29781,14 @@
    "week": 11,
    "start": "2026-11-15T00:00Z",
    "home": "Air Force",
-   "away": "San Jos\u00e9 State",
+   "away": "San José State",
    "neutral": false,
    "books": {
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -470.0,
-     "awayMoneyline": 360.0,
+     "homeMoneyline": -470,
+     "awayMoneyline": 360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29806,10 +29813,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -2.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29853,9 +29860,9 @@
    "books": {
     "DraftKings": {
      "spread": -3.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": -180.0,
-     "awayMoneyline": 150.0,
+     "spreadOpen": 3,
+     "homeMoneyline": -180,
+     "awayMoneyline": 150,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29882,8 +29889,8 @@
     "DraftKings": {
      "spread": -15.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29910,8 +29917,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -950.0,
-     "awayMoneyline": 625.0,
+     "homeMoneyline": -950,
+     "awayMoneyline": 625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29936,10 +29943,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -13.5,
-     "homeMoneyline": -600.0,
-     "awayMoneyline": 440.0,
+     "homeMoneyline": -600,
+     "awayMoneyline": 440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29966,8 +29973,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -29994,8 +30001,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30058,8 +30065,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 105.0,
-     "awayMoneyline": -125.0,
+     "homeMoneyline": 105,
+     "awayMoneyline": -125,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30086,8 +30093,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": 15.5,
-     "homeMoneyline": -170.0,
-     "awayMoneyline": 142.0,
+     "homeMoneyline": -170,
+     "awayMoneyline": 142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30114,8 +30121,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30141,9 +30148,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 10.0,
-     "homeMoneyline": 245.0,
-     "awayMoneyline": -305.0,
+     "spreadOpen": 10,
+     "homeMoneyline": 245,
+     "awayMoneyline": -305,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30188,8 +30195,8 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -360.0,
-     "awayMoneyline": 285.0,
+     "homeMoneyline": -360,
+     "awayMoneyline": 285,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30216,8 +30223,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 9.5,
-     "homeMoneyline": 200.0,
-     "awayMoneyline": -245.0,
+     "homeMoneyline": 200,
+     "awayMoneyline": -245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-10T00:47:02Z"
     }
@@ -30244,8 +30251,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -675.0,
-     "awayMoneyline": 490.0,
+     "homeMoneyline": -675,
+     "awayMoneyline": 490,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30272,8 +30279,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -455.0,
-     "awayMoneyline": 350.0,
+     "homeMoneyline": -455,
+     "awayMoneyline": 350,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30300,8 +30307,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 280.0,
-     "awayMoneyline": -355.0,
+     "homeMoneyline": 280,
+     "awayMoneyline": -355,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30326,10 +30333,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -3.5,
-     "homeMoneyline": -162.0,
-     "awayMoneyline": 136.0,
+     "homeMoneyline": -162,
+     "awayMoneyline": 136,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30356,8 +30363,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -125.0,
-     "awayMoneyline": 105.0,
+     "homeMoneyline": -125,
+     "awayMoneyline": 105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30418,10 +30425,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "spread": -3,
+     "spreadOpen": -4,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30448,8 +30455,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -125.0,
-     "awayMoneyline": 105.0,
+     "homeMoneyline": -125,
+     "awayMoneyline": 105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30476,8 +30483,8 @@
     "DraftKings": {
      "spread": -12.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -485.0,
-     "awayMoneyline": 370.0,
+     "homeMoneyline": -485,
+     "awayMoneyline": 370,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30504,8 +30511,8 @@
     "DraftKings": {
      "spread": -15.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -750.0,
-     "awayMoneyline": 525.0,
+     "homeMoneyline": -750,
+     "awayMoneyline": 525,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30532,8 +30539,8 @@
     "DraftKings": {
      "spread": 16.5,
      "spreadOpen": 12.5,
-     "homeMoneyline": 525.0,
-     "awayMoneyline": -750.0,
+     "homeMoneyline": 525,
+     "awayMoneyline": -750,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30560,8 +30567,8 @@
     "DraftKings": {
      "spread": -22.5,
      "spreadOpen": -21.5,
-     "homeMoneyline": -2100.0,
-     "awayMoneyline": 1100.0,
+     "homeMoneyline": -2100,
+     "awayMoneyline": 1100,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30588,8 +30595,8 @@
     "DraftKings": {
      "spread": 7.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 245.0,
-     "awayMoneyline": -305.0,
+     "homeMoneyline": 245,
+     "awayMoneyline": -305,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30886,8 +30893,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -13.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30913,9 +30920,9 @@
    "books": {
     "DraftKings": {
      "spread": 5.5,
-     "spreadOpen": 7.0,
-     "homeMoneyline": 185.0,
-     "awayMoneyline": -225.0,
+     "spreadOpen": 7,
+     "homeMoneyline": 185,
+     "awayMoneyline": -225,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30940,10 +30947,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -2.5,
-     "homeMoneyline": -162.0,
-     "awayMoneyline": 136.0,
+     "homeMoneyline": -162,
+     "awayMoneyline": 136,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30970,8 +30977,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": 114.0,
-     "awayMoneyline": -135.0,
+     "homeMoneyline": 114,
+     "awayMoneyline": -135,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -30996,10 +31003,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 21.0,
+     "spread": 21,
      "spreadOpen": 20.5,
-     "homeMoneyline": 900.0,
-     "awayMoneyline": -1600.0,
+     "homeMoneyline": 900,
+     "awayMoneyline": -1600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31024,10 +31031,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 130.0,
-     "awayMoneyline": -155.0,
+     "spread": 3,
+     "spreadOpen": 3,
+     "homeMoneyline": 130,
+     "awayMoneyline": -155,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31052,10 +31059,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 5.5,
-     "homeMoneyline": 136.0,
-     "awayMoneyline": -162.0,
+     "homeMoneyline": 136,
+     "awayMoneyline": -162,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31080,10 +31087,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 6.0,
-     "spreadOpen": 6.0,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "spread": 6,
+     "spreadOpen": 6,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31110,8 +31117,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31137,9 +31144,9 @@
    "books": {
     "DraftKings": {
      "spread": 3.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31166,8 +31173,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 13.5,
-     "homeMoneyline": 205.0,
-     "awayMoneyline": -250.0,
+     "homeMoneyline": 205,
+     "awayMoneyline": -250,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31212,8 +31219,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -118.0,
-     "awayMoneyline": -102.0,
+     "homeMoneyline": -118,
+     "awayMoneyline": -102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31473,9 +31480,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 7.0,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "spreadOpen": 7,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31502,8 +31509,8 @@
     "DraftKings": {
      "spread": -17.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -850.0,
-     "awayMoneyline": 575.0,
+     "homeMoneyline": -850,
+     "awayMoneyline": 575,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31764,8 +31771,8 @@
     "DraftKings": {
      "spread": -22.5,
      "spreadOpen": -20.5,
-     "homeMoneyline": -2100.0,
-     "awayMoneyline": 1100.0,
+     "homeMoneyline": -2100,
+     "awayMoneyline": 1100,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31792,8 +31799,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -410.0,
-     "awayMoneyline": 320.0,
+     "homeMoneyline": -410,
+     "awayMoneyline": 320,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31820,8 +31827,8 @@
     "DraftKings": {
      "spread": 5.5,
      "spreadOpen": 5.5,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31848,8 +31855,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 5.5,
-     "homeMoneyline": 260.0,
-     "awayMoneyline": -325.0,
+     "homeMoneyline": 260,
+     "awayMoneyline": -325,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31876,8 +31883,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -31902,10 +31909,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -13.5,
-     "homeMoneyline": -625.0,
-     "awayMoneyline": 455.0,
+     "homeMoneyline": -625,
+     "awayMoneyline": 455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32058,8 +32065,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -410.0,
-     "awayMoneyline": 320.0,
+     "homeMoneyline": -410,
+     "awayMoneyline": 320,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32086,8 +32093,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 4.5,
-     "homeMoneyline": 140.0,
-     "awayMoneyline": -166.0,
+     "homeMoneyline": 140,
+     "awayMoneyline": -166,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32113,9 +32120,9 @@
    "books": {
     "DraftKings": {
      "spread": -3.5,
-     "spreadOpen": -4.0,
-     "homeMoneyline": -170.0,
-     "awayMoneyline": 142.0,
+     "spreadOpen": -4,
+     "homeMoneyline": -170,
+     "awayMoneyline": 142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32196,8 +32203,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32223,9 +32230,9 @@
    "books": {
     "DraftKings": {
      "spread": -20.5,
-     "spreadOpen": -21.0,
-     "homeMoneyline": -1600.0,
-     "awayMoneyline": 900.0,
+     "spreadOpen": -21,
+     "homeMoneyline": -1600,
+     "awayMoneyline": 900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32252,8 +32259,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32279,9 +32286,9 @@
    "books": {
     "DraftKings": {
      "spread": -9.5,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "spreadOpen": -10,
+     "homeMoneyline": -375,
+     "awayMoneyline": 295,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32306,10 +32313,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 5.5,
-     "homeMoneyline": 154.0,
-     "awayMoneyline": -185.0,
+     "homeMoneyline": 154,
+     "awayMoneyline": -185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32336,8 +32343,8 @@
     "DraftKings": {
      "spread": -24.5,
      "spreadOpen": -20.5,
-     "homeMoneyline": -2400.0,
-     "awayMoneyline": 1200.0,
+     "homeMoneyline": -2400,
+     "awayMoneyline": 1200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32364,8 +32371,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 7.5,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32392,8 +32399,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -535.0,
-     "awayMoneyline": 400.0,
+     "homeMoneyline": -535,
+     "awayMoneyline": 400,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32420,8 +32427,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32538,8 +32545,8 @@
     "DraftKings": {
      "spread": -25.5,
      "spreadOpen": -25.5,
-     "homeMoneyline": -3200.0,
-     "awayMoneyline": 1400.0,
+     "homeMoneyline": -3200,
+     "awayMoneyline": 1400,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32566,8 +32573,8 @@
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 8.5,
-     "homeMoneyline": 260.0,
-     "awayMoneyline": -325.0,
+     "homeMoneyline": 260,
+     "awayMoneyline": -325,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32594,8 +32601,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -105.0,
-     "awayMoneyline": -115.0,
+     "homeMoneyline": -105,
+     "awayMoneyline": -115,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32620,10 +32627,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 5.5,
-     "homeMoneyline": 154.0,
-     "awayMoneyline": -185.0,
+     "homeMoneyline": 154,
+     "awayMoneyline": -185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32704,8 +32711,8 @@
     "DraftKings": {
      "spread": -10.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -425.0,
-     "awayMoneyline": 330.0,
+     "homeMoneyline": -425,
+     "awayMoneyline": 330,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32732,8 +32739,8 @@
     "DraftKings": {
      "spread": -17.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -900.0,
-     "awayMoneyline": 600.0,
+     "homeMoneyline": -900,
+     "awayMoneyline": 600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32776,10 +32783,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 10.5,
-     "homeMoneyline": 235.0,
-     "awayMoneyline": -290.0,
+     "homeMoneyline": 235,
+     "awayMoneyline": -290,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32806,8 +32813,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -1600.0,
-     "awayMoneyline": 900.0,
+     "homeMoneyline": -1600,
+     "awayMoneyline": 900,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32827,15 +32834,15 @@
    "id": 401864544,
    "week": 12,
    "start": "2026-11-22T00:00Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "UNLV",
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 210.0,
-     "awayMoneyline": -258.0,
+     "spread": 7,
+     "spreadOpen": 3,
+     "homeMoneyline": 210,
+     "awayMoneyline": -258,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32862,8 +32869,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -575.0,
-     "awayMoneyline": 425.0,
+     "homeMoneyline": -575,
+     "awayMoneyline": 425,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32890,8 +32897,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32918,8 +32925,8 @@
     "DraftKings": {
      "spread": 16.5,
      "spreadOpen": 10.5,
-     "homeMoneyline": 575.0,
-     "awayMoneyline": -850.0,
+     "homeMoneyline": 575,
+     "awayMoneyline": -850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32946,8 +32953,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -32974,8 +32981,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -17.5,
-     "homeMoneyline": -1650.0,
-     "awayMoneyline": 950.0,
+     "homeMoneyline": -1650,
+     "awayMoneyline": 950,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33002,8 +33009,8 @@
     "DraftKings": {
      "spread": 2.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 110.0,
-     "awayMoneyline": -130.0,
+     "homeMoneyline": 110,
+     "awayMoneyline": -130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33030,8 +33037,8 @@
     "DraftKings": {
      "spread": -20.5,
      "spreadOpen": -19.5,
-     "homeMoneyline": -1450.0,
-     "awayMoneyline": 850.0,
+     "homeMoneyline": -1450,
+     "awayMoneyline": 850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33076,8 +33083,8 @@
     "DraftKings": {
      "spread": 6.5,
      "spreadOpen": 7.5,
-     "homeMoneyline": 195.0,
-     "awayMoneyline": -238.0,
+     "homeMoneyline": 195,
+     "awayMoneyline": -238,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33102,10 +33109,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 5.5,
-     "homeMoneyline": 220.0,
-     "awayMoneyline": -270.0,
+     "homeMoneyline": 220,
+     "awayMoneyline": -270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33132,8 +33139,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -18.5,
-     "homeMoneyline": -900.0,
-     "awayMoneyline": 600.0,
+     "homeMoneyline": -900,
+     "awayMoneyline": 600,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33158,10 +33165,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
-     "spreadOpen": 4.0,
-     "homeMoneyline": 136.0,
-     "awayMoneyline": -162.0,
+     "spread": 3,
+     "spreadOpen": 4,
+     "homeMoneyline": 136,
+     "awayMoneyline": -162,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33187,9 +33194,9 @@
    "books": {
     "DraftKings": {
      "spread": -9.5,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -355.0,
-     "awayMoneyline": 280.0,
+     "spreadOpen": -10,
+     "homeMoneyline": -355,
+     "awayMoneyline": 280,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33214,10 +33221,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -4.0,
+     "spread": -4,
      "spreadOpen": -2.5,
-     "homeMoneyline": -192.0,
-     "awayMoneyline": 160.0,
+     "homeMoneyline": -192,
+     "awayMoneyline": 160,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-17T00:55:48Z"
     }
@@ -33244,8 +33251,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33272,8 +33279,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -270.0,
-     "awayMoneyline": 220.0,
+     "homeMoneyline": -270,
+     "awayMoneyline": 220,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33300,8 +33307,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -16.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33328,8 +33335,8 @@
     "DraftKings": {
      "spread": -18.5,
      "spreadOpen": -14.5,
-     "homeMoneyline": -1100.0,
-     "awayMoneyline": 700.0,
+     "homeMoneyline": -1100,
+     "awayMoneyline": 700,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33356,8 +33363,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -115.0,
-     "awayMoneyline": -105.0,
+     "homeMoneyline": -115,
+     "awayMoneyline": -105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33383,9 +33390,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 10.0,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "spreadOpen": 10,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33410,10 +33417,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 4.5,
-     "homeMoneyline": 130.0,
-     "awayMoneyline": -155.0,
+     "homeMoneyline": 130,
+     "awayMoneyline": -155,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33440,8 +33447,8 @@
     "DraftKings": {
      "spread": -4.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -205.0,
-     "awayMoneyline": 170.0,
+     "homeMoneyline": -205,
+     "awayMoneyline": 170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33468,8 +33475,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -166.0,
-     "awayMoneyline": 140.0,
+     "homeMoneyline": -166,
+     "awayMoneyline": 140,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33494,10 +33501,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 6.0,
+     "spread": 6,
      "spreadOpen": 4.5,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33524,8 +33531,8 @@
     "DraftKings": {
      "spread": -17.5,
      "spreadOpen": -17.5,
-     "homeMoneyline": -950.0,
-     "awayMoneyline": 625.0,
+     "homeMoneyline": -950,
+     "awayMoneyline": 625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33545,15 +33552,15 @@
    "id": 401864549,
    "week": 13,
    "start": "2026-11-27T20:30Z",
-   "home": "San Jos\u00e9 State",
+   "home": "San José State",
    "away": "North Dakota State",
    "neutral": false,
    "books": {
     "DraftKings": {
      "spread": 8.5,
      "spreadOpen": 11.5,
-     "homeMoneyline": 285.0,
-     "awayMoneyline": -360.0,
+     "homeMoneyline": 285,
+     "awayMoneyline": -360,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33579,9 +33586,9 @@
    "books": {
     "DraftKings": {
      "spread": -6.5,
-     "spreadOpen": -7.0,
-     "homeMoneyline": -258.0,
-     "awayMoneyline": 210.0,
+     "spreadOpen": -7,
+     "homeMoneyline": -258,
+     "awayMoneyline": 210,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33608,8 +33615,8 @@
     "DraftKings": {
      "spread": 10.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 350.0,
-     "awayMoneyline": -455.0,
+     "homeMoneyline": 350,
+     "awayMoneyline": -455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33635,9 +33642,9 @@
    "books": {
     "DraftKings": {
      "spread": -7.5,
-     "spreadOpen": -6.0,
-     "homeMoneyline": -290.0,
-     "awayMoneyline": 235.0,
+     "spreadOpen": -6,
+     "homeMoneyline": -290,
+     "awayMoneyline": 235,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33664,8 +33671,8 @@
     "DraftKings": {
      "spread": -22.5,
      "spreadOpen": -20.5,
-     "homeMoneyline": -1800.0,
-     "awayMoneyline": 1000.0,
+     "homeMoneyline": -1800,
+     "awayMoneyline": 1000,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33726,10 +33733,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": -1.5,
-     "homeMoneyline": 120.0,
-     "awayMoneyline": -142.0,
+     "homeMoneyline": 120,
+     "awayMoneyline": -142,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33756,8 +33763,8 @@
     "DraftKings": {
      "spread": -25.5,
      "spreadOpen": -26.5,
-     "homeMoneyline": -2800.0,
-     "awayMoneyline": 1300.0,
+     "homeMoneyline": -2800,
+     "awayMoneyline": 1300,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33784,8 +33791,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": -218.0,
-     "awayMoneyline": 180.0,
+     "homeMoneyline": -218,
+     "awayMoneyline": 180,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33811,9 +33818,9 @@
    "books": {
     "DraftKings": {
      "spread": 24.5,
-     "spreadOpen": 21.0,
-     "homeMoneyline": 1300.0,
-     "awayMoneyline": -2800.0,
+     "spreadOpen": 21,
+     "homeMoneyline": 1300,
+     "awayMoneyline": -2800,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33838,10 +33845,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -10.0,
-     "spreadOpen": -14.0,
-     "homeMoneyline": -395.0,
-     "awayMoneyline": 310.0,
+     "spread": -10,
+     "spreadOpen": -14,
+     "homeMoneyline": -395,
+     "awayMoneyline": 310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33866,10 +33873,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 3.0,
+     "spread": 3,
      "spreadOpen": 2.5,
-     "homeMoneyline": 130.0,
-     "awayMoneyline": -155.0,
+     "homeMoneyline": 130,
+     "awayMoneyline": -155,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33896,8 +33903,8 @@
     "DraftKings": {
      "spread": 16.5,
      "spreadOpen": 16.5,
-     "homeMoneyline": 575.0,
-     "awayMoneyline": -850.0,
+     "homeMoneyline": 575,
+     "awayMoneyline": -850,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33922,10 +33929,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 4.0,
+     "spread": 4,
      "spreadOpen": 6.5,
-     "homeMoneyline": 160.0,
-     "awayMoneyline": -192.0,
+     "homeMoneyline": 160,
+     "awayMoneyline": -192,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33952,8 +33959,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -135.0,
-     "awayMoneyline": 114.0,
+     "homeMoneyline": -135,
+     "awayMoneyline": 114,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -33978,10 +33985,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": 3.5,
-     "homeMoneyline": -148.0,
-     "awayMoneyline": 124.0,
+     "homeMoneyline": -148,
+     "awayMoneyline": 124,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34008,8 +34015,8 @@
     "DraftKings": {
      "spread": 14.5,
      "spreadOpen": 13.5,
-     "homeMoneyline": 455.0,
-     "awayMoneyline": -625.0,
+     "homeMoneyline": 455,
+     "awayMoneyline": -625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34054,8 +34061,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -115.0,
-     "awayMoneyline": -105.0,
+     "homeMoneyline": -115,
+     "awayMoneyline": -105,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34082,8 +34089,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 1.5,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34109,9 +34116,9 @@
    "books": {
     "DraftKings": {
      "spread": 4.5,
-     "spreadOpen": 4.0,
-     "homeMoneyline": 164.0,
-     "awayMoneyline": -198.0,
+     "spreadOpen": 4,
+     "homeMoneyline": 164,
+     "awayMoneyline": -198,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34138,8 +34145,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -230.0,
-     "awayMoneyline": 190.0,
+     "homeMoneyline": -230,
+     "awayMoneyline": 190,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34202,8 +34209,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -122.0,
-     "awayMoneyline": 102.0,
+     "homeMoneyline": -122,
+     "awayMoneyline": 102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34230,8 +34237,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -5.5,
-     "homeMoneyline": -180.0,
-     "awayMoneyline": 150.0,
+     "homeMoneyline": -180,
+     "awayMoneyline": 150,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34256,10 +34263,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 6.0,
+     "spread": 6,
      "spreadOpen": 7.5,
-     "homeMoneyline": 190.0,
-     "awayMoneyline": -230.0,
+     "homeMoneyline": 190,
+     "awayMoneyline": -230,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34286,8 +34293,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -13.5,
-     "homeMoneyline": -850.0,
-     "awayMoneyline": 575.0,
+     "homeMoneyline": -850,
+     "awayMoneyline": 575,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34313,9 +34320,9 @@
    "books": {
     "DraftKings": {
      "spread": 5.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34342,8 +34349,8 @@
     "DraftKings": {
      "spread": 16.5,
      "spreadOpen": 14.5,
-     "homeMoneyline": 525.0,
-     "awayMoneyline": -750.0,
+     "homeMoneyline": 525,
+     "awayMoneyline": -750,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34370,8 +34377,8 @@
     "DraftKings": {
      "spread": -11.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -455.0,
-     "awayMoneyline": 350.0,
+     "homeMoneyline": -455,
+     "awayMoneyline": 350,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34396,10 +34403,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -3.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34443,9 +34450,9 @@
    "books": {
     "DraftKings": {
      "spread": 5.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": 180.0,
-     "awayMoneyline": -218.0,
+     "spreadOpen": -3,
+     "homeMoneyline": 180,
+     "awayMoneyline": -218,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34470,10 +34477,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -1.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34500,8 +34507,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -185.0,
-     "awayMoneyline": 154.0,
+     "homeMoneyline": -185,
+     "awayMoneyline": 154,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34528,8 +34535,8 @@
     "DraftKings": {
      "spread": -35.5,
      "spreadOpen": -35.5,
-     "homeMoneyline": -8000.0,
-     "awayMoneyline": 2200.0,
+     "homeMoneyline": -8000,
+     "awayMoneyline": 2200,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34556,8 +34563,8 @@
     "DraftKings": {
      "spread": -15.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -700.0,
-     "awayMoneyline": 500.0,
+     "homeMoneyline": -700,
+     "awayMoneyline": 500,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34584,8 +34591,8 @@
     "DraftKings": {
      "spread": -14.5,
      "spreadOpen": -10.5,
-     "homeMoneyline": -625.0,
-     "awayMoneyline": 455.0,
+     "homeMoneyline": -625,
+     "awayMoneyline": 455,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34611,9 +34618,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 10.0,
-     "homeMoneyline": 250.0,
-     "awayMoneyline": -310.0,
+     "spreadOpen": 10,
+     "homeMoneyline": 250,
+     "awayMoneyline": -310,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34638,10 +34645,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 7.5,
-     "homeMoneyline": 225.0,
-     "awayMoneyline": -278.0,
+     "homeMoneyline": 225,
+     "awayMoneyline": -278,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34666,10 +34673,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": 7.0,
+     "spread": 7,
      "spreadOpen": 11.5,
-     "homeMoneyline": 215.0,
-     "awayMoneyline": -265.0,
+     "homeMoneyline": 215,
+     "awayMoneyline": -265,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34696,8 +34703,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -8.5,
-     "homeMoneyline": -238.0,
-     "awayMoneyline": 195.0,
+     "homeMoneyline": -238,
+     "awayMoneyline": 195,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34722,10 +34729,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -4.0,
+     "spread": -4,
      "spreadOpen": -4.5,
-     "homeMoneyline": -192.0,
-     "awayMoneyline": 160.0,
+     "homeMoneyline": -192,
+     "awayMoneyline": 160,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34750,10 +34757,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -3.0,
+     "spread": -3,
      "spreadOpen": -1.5,
-     "homeMoneyline": -155.0,
-     "awayMoneyline": 130.0,
+     "homeMoneyline": -155,
+     "awayMoneyline": 130,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34780,8 +34787,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34844,8 +34851,8 @@
     "DraftKings": {
      "spread": -3.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -180.0,
-     "awayMoneyline": 150.0,
+     "homeMoneyline": -180,
+     "awayMoneyline": 150,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34872,8 +34879,8 @@
     "DraftKings": {
      "spread": -1.5,
      "spreadOpen": -1.5,
-     "homeMoneyline": -122.0,
-     "awayMoneyline": 102.0,
+     "homeMoneyline": -122,
+     "awayMoneyline": 102,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34900,8 +34907,8 @@
     "DraftKings": {
      "spread": 3.5,
      "spreadOpen": 3.5,
-     "homeMoneyline": 142.0,
-     "awayMoneyline": -170.0,
+     "homeMoneyline": 142,
+     "awayMoneyline": -170,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -34956,8 +34963,8 @@
     "DraftKings": {
      "spread": -6.5,
      "spreadOpen": -6.5,
-     "homeMoneyline": -250.0,
-     "awayMoneyline": 205.0,
+     "homeMoneyline": -250,
+     "awayMoneyline": 205,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35011,9 +35018,9 @@
    "books": {
     "DraftKings": {
      "spread": 13.5,
-     "spreadOpen": 3.0,
-     "homeMoneyline": 410.0,
-     "awayMoneyline": -550.0,
+     "spreadOpen": 3,
+     "homeMoneyline": 410,
+     "awayMoneyline": -550,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35040,8 +35047,8 @@
     "DraftKings": {
      "spread": -22.5,
      "spreadOpen": -22.5,
-     "homeMoneyline": -2100.0,
-     "awayMoneyline": 1100.0,
+     "homeMoneyline": -2100,
+     "awayMoneyline": 1100,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35067,9 +35074,9 @@
    "books": {
     "DraftKings": {
      "spread": -16.5,
-     "spreadOpen": -10.0,
-     "homeMoneyline": -750.0,
-     "awayMoneyline": 525.0,
+     "spreadOpen": -10,
+     "homeMoneyline": -750,
+     "awayMoneyline": 525,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35096,8 +35103,8 @@
     "DraftKings": {
      "spread": 9.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": 280.0,
-     "awayMoneyline": -355.0,
+     "homeMoneyline": 280,
+     "awayMoneyline": -355,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35122,10 +35129,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -15.5,
-     "homeMoneyline": -600.0,
-     "awayMoneyline": 440.0,
+     "homeMoneyline": -600,
+     "awayMoneyline": 440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35170,8 +35177,8 @@
     "DraftKings": {
      "spread": -8.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -340.0,
-     "awayMoneyline": 270.0,
+     "homeMoneyline": -340,
+     "awayMoneyline": 270,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35198,8 +35205,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -225.0,
-     "awayMoneyline": 185.0,
+     "homeMoneyline": -225,
+     "awayMoneyline": 185,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35254,8 +35261,8 @@
     "DraftKings": {
      "spread": -5.5,
      "spreadOpen": -4.5,
-     "homeMoneyline": -198.0,
-     "awayMoneyline": 164.0,
+     "homeMoneyline": -198,
+     "awayMoneyline": 164,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35308,10 +35315,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -14.0,
+     "spread": -14,
      "spreadOpen": -14.5,
-     "homeMoneyline": -600.0,
-     "awayMoneyline": 440.0,
+     "homeMoneyline": -600,
+     "awayMoneyline": 440,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-11-24T03:23:57Z"
     }
@@ -35338,8 +35345,8 @@
     "DraftKings": {
      "spread": -13.5,
      "spreadOpen": -12.5,
-     "homeMoneyline": -550.0,
-     "awayMoneyline": 410.0,
+     "homeMoneyline": -550,
+     "awayMoneyline": 410,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35366,8 +35373,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -3.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35394,8 +35401,8 @@
     "DraftKings": {
      "spread": -2.5,
      "spreadOpen": -2.5,
-     "homeMoneyline": -142.0,
-     "awayMoneyline": 120.0,
+     "homeMoneyline": -142,
+     "awayMoneyline": 120,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35422,8 +35429,8 @@
     "DraftKings": {
      "spread": -16.5,
      "spreadOpen": -15.5,
-     "homeMoneyline": -800.0,
-     "awayMoneyline": 550.0,
+     "homeMoneyline": -800,
+     "awayMoneyline": 550,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35448,10 +35455,10 @@
    "neutral": false,
    "books": {
     "DraftKings": {
-     "spread": -7.0,
+     "spread": -7,
      "spreadOpen": -7.5,
-     "homeMoneyline": -270.0,
-     "awayMoneyline": 220.0,
+     "homeMoneyline": -270,
+     "awayMoneyline": 220,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35513,9 +35520,9 @@
    "books": {
     "DraftKings": {
      "spread": -3.5,
-     "spreadOpen": -3.0,
-     "homeMoneyline": -166.0,
-     "awayMoneyline": 140.0,
+     "spreadOpen": -3,
+     "homeMoneyline": -166,
+     "awayMoneyline": 140,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35541,9 +35548,9 @@
    "books": {
     "DraftKings": {
      "spread": 7.5,
-     "spreadOpen": 6.0,
-     "homeMoneyline": 235.0,
-     "awayMoneyline": -290.0,
+     "spreadOpen": 6,
+     "homeMoneyline": 235,
+     "awayMoneyline": -290,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35678,8 +35685,8 @@
     "DraftKings": {
      "spread": -9.5,
      "spreadOpen": -9.5,
-     "homeMoneyline": -375.0,
-     "awayMoneyline": 295.0,
+     "homeMoneyline": -375,
+     "awayMoneyline": 295,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35706,8 +35713,8 @@
     "DraftKings": {
      "spread": -7.5,
      "spreadOpen": -7.5,
-     "homeMoneyline": -305.0,
-     "awayMoneyline": 245.0,
+     "homeMoneyline": -305,
+     "awayMoneyline": 245,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35732,10 +35739,10 @@
    "neutral": true,
    "books": {
     "DraftKings": {
-     "spread": 14.0,
+     "spread": 14,
      "spreadOpen": 11.5,
-     "homeMoneyline": 455.0,
-     "awayMoneyline": -625.0,
+     "homeMoneyline": 455,
+     "awayMoneyline": -625,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-01T07:49:40Z"
     }
@@ -35780,8 +35787,8 @@
     "DraftKings": {
      "spread": 1.5,
      "spreadOpen": 2.5,
-     "homeMoneyline": 102.0,
-     "awayMoneyline": -122.0,
+     "homeMoneyline": 102,
+     "awayMoneyline": -122,
      "source": "ESPN scoreboard",
      "retrieved_at": "2026-12-08T05:44:18Z"
     }
@@ -35795,6 +35802,78 @@
     "homeMargin": 1.60446711,
     "homePower": 0.512843,
     "awayPower": 0.485208
+   }
+  },
+  {
+   "id": "cfp-2026-r1-byu-indiana",
+   "week": 15,
+   "start": "2026-12-19T01:00:00.000Z",
+   "home": "BYU",
+   "away": "Indiana",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -1.5,
+     "spreadOpen": null,
+     "homeMoneyline": -125,
+     "awayMoneyline": 105,
+     "source": "DraftKings Sportsbook",
+     "retrieved_at": "2026-12-13"
+    }
+   }
+  },
+  {
+   "id": "cfp-2026-r1-tennessee-iowa",
+   "week": 15,
+   "start": "2026-12-19T17:00:00.000Z",
+   "home": "Tennessee",
+   "away": "Iowa",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -4,
+     "spreadOpen": null,
+     "homeMoneyline": -198,
+     "awayMoneyline": 164,
+     "source": "DraftKings Sportsbook",
+     "retrieved_at": "2026-12-13"
+    }
+   }
+  },
+  {
+   "id": "cfp-2026-r1-texas-boise-state",
+   "week": 15,
+   "start": "2026-12-19T20:30:00.000Z",
+   "home": "Texas",
+   "away": "Boise State",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -20.5,
+     "spreadOpen": null,
+     "homeMoneyline": -1450,
+     "awayMoneyline": 850,
+     "source": "DraftKings Sportsbook",
+     "retrieved_at": "2026-12-13"
+    }
+   }
+  },
+  {
+   "id": "cfp-2026-r1-miami-texas-tech",
+   "week": 15,
+   "start": "2026-12-20T00:30:00.000Z",
+   "home": "Miami",
+   "away": "Texas Tech",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -7,
+     "spreadOpen": null,
+     "homeMoneyline": -265,
+     "awayMoneyline": 215,
+     "source": "DraftKings Sportsbook",
+     "retrieved_at": "2026-12-13"
+    }
    }
   }
  ],
