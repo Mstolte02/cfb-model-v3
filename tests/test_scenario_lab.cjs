@@ -1,8 +1,14 @@
 const assert=require('node:assert/strict');
 const L=require('../viz/scenario-lab.js');
-const schedule=require('../viz/data/schedule.json'),meta=require('../viz/data/teams.json');
+const liveSchedule=require('../viz/data/schedule.json'),meta=require('../viz/data/teams.json');
+// Reopen the latest non-conference final in a copy, so the open-game checks run after the regular season ends.
+// A non-conference game cannot change a title-game matchup.
+const reopen=liveSchedule.filter(g=>g.f&&!g.c).sort((x,y)=>y.d.localeCompare(x.d))[0].id;
+const schedule=liveSchedule.map(g=>g.id===reopen?{...g,f:0,hp:null,ap:null}:g);
 const ratings=require('../viz/data/ratings.json').teams,committee=require('../viz/data/cfp_rankings.json'),playoff=require('../viz/data/playoff_current.json');
 const cfg={schedule,meta,ratings,committee,playoff};
+const live=L.evaluate({...cfg,schedule:liveSchedule});
+if(!live.remaining)assert(live.titleGames.length>=4);
 const blank=L.evaluate(cfg);
 assert(blank.remaining>0);assert.equal(blank.field.length,0);assert.equal(blank.titleGames.length,0);
 assert(blank.rows.filter(r=>!r.locked).every(r=>r.winner===null));
