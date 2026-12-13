@@ -47,7 +47,7 @@ def fixtures(events, meta):
 
 def main():
     meta = json.loads((DATA / 'teams.json').read_text())
-    events = fetch('dates=20261204&groups=80&limit=1000') + fetch('dates=20261205&groups=80&limit=1000')
+    events = fetch('dates=20261204&seasontype=2&groups=80&limit=1000') + fetch('dates=20261205&seasontype=2&groups=80&limit=1000')
     games, unresolved = fixtures(events, meta)
     payload = {'season': 2026, 'scope': 'championship-weekend-only', 'simulations': 20000,
                'generated_at': datetime.now(timezone.utc).isoformat(), 'games': games, 'unresolved': unresolved}
