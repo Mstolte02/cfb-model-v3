@@ -5,8 +5,8 @@
    "rank": 1,
    "team": "Georgia",
    "conference": "SEC",
-   "power": 0.961313,
-   "vs_average": 0.981526,
+   "power": 0.961355,
+   "vs_average": 0.981523,
    "O": 1.64,
    "D": 0.514,
    "talent": 2.272,
@@ -26,8 +26,8 @@
    "rank": 2,
    "team": "Notre Dame",
    "conference": "FBS Independents",
-   "power": 0.94341,
-   "vs_average": 0.972009,
+   "power": 0.943453,
+   "vs_average": 0.972005,
    "O": 1.7,
    "D": 1.479,
    "talent": 1.683,
@@ -47,8 +47,8 @@
    "rank": 3,
    "team": "Wake Forest",
    "conference": "ACC",
-   "power": 0.894313,
-   "vs_average": 0.940935,
+   "power": 0.894331,
+   "vs_average": 0.940927,
    "O": -0.422,
    "D": 1.896,
    "talent": -0.164,
@@ -66,31 +66,10 @@
   },
   {
    "rank": 4,
-   "team": "Miami",
-   "conference": "ACC",
-   "power": 0.890652,
-   "vs_average": 0.938097,
-   "O": 1.789,
-   "D": 1.708,
-   "talent": 1.44,
-   "returning": -0.177,
-   "sos": 0.018,
-   "games": 12,
-   "avg_wins": 11.11,
-   "avg_losses": 1.83,
-   "conf_champ": 0.7733,
-   "playoff": 0.8831,
-   "bye": 0.4455,
-   "sf": 0.4431,
-   "final": 0.239,
-   "champ": 0.1258
-  },
-  {
-   "rank": 5,
    "team": "LSU",
    "conference": "SEC",
-   "power": 0.887483,
-   "vs_average": 0.935851,
+   "power": 0.887506,
+   "vs_average": 0.93585,
    "O": -0.003,
    "D": 1.266,
    "talent": 1.734,
@@ -107,11 +86,32 @@
    "champ": 0.039
   },
   {
+   "rank": 5,
+   "team": "Miami",
+   "conference": "ACC",
+   "power": 0.887398,
+   "vs_average": 0.935726,
+   "O": 1.789,
+   "D": 1.708,
+   "talent": 1.44,
+   "returning": -0.177,
+   "sos": 0.018,
+   "games": 12,
+   "avg_wins": 11.11,
+   "avg_losses": 1.83,
+   "conf_champ": 0.7733,
+   "playoff": 0.8831,
+   "bye": 0.4455,
+   "sf": 0.4431,
+   "final": 0.239,
+   "champ": 0.1258
+  },
+  {
    "rank": 6,
    "team": "Texas",
    "conference": "SEC",
-   "power": 0.872395,
-   "vs_average": 0.924339,
+   "power": 0.873133,
+   "vs_average": 0.924931,
    "O": 0.06,
    "D": 0.958,
    "talent": 2.081,
@@ -129,31 +129,10 @@
   },
   {
    "rank": 7,
-   "team": "Tennessee",
-   "conference": "SEC",
-   "power": 0.871479,
-   "vs_average": 0.923835,
-   "O": 1.651,
-   "D": 0.347,
-   "talent": 1.388,
-   "returning": -0.235,
-   "sos": 0.566,
-   "games": 12,
-   "avg_wins": 7.43,
-   "avg_losses": 4.64,
-   "conf_champ": 0.0271,
-   "playoff": 0.2334,
-   "bye": 0.0515,
-   "sf": 0.0527,
-   "final": 0.0188,
-   "champ": 0.0067
-  },
-  {
-   "rank": 8,
    "team": "Ohio State",
    "conference": "Big Ten",
-   "power": 0.870258,
-   "vs_average": 0.922611,
+   "power": 0.870266,
+   "vs_average": 0.922605,
    "O": 1.493,
    "D": 2.176,
    "talent": 2.082,
@@ -170,11 +149,32 @@
    "champ": 0.1782
   },
   {
+   "rank": 8,
+   "team": "Tennessee",
+   "conference": "SEC",
+   "power": 0.864187,
+   "vs_average": 0.918115,
+   "O": 1.651,
+   "D": 0.347,
+   "talent": 1.388,
+   "returning": -0.235,
+   "sos": 0.566,
+   "games": 12,
+   "avg_wins": 7.43,
+   "avg_losses": 4.64,
+   "conf_champ": 0.0271,
+   "playoff": 0.2334,
+   "bye": 0.0515,
+   "sf": 0.0527,
+   "final": 0.0188,
+   "champ": 0.0067
+  },
+  {
    "rank": 9,
    "team": "Alabama",
    "conference": "SEC",
-   "power": 0.863496,
-   "vs_average": 0.917499,
+   "power": 0.863503,
+   "vs_average": 0.917496,
    "O": 1.026,
    "D": 1.157,
    "talent": 2.211,
@@ -194,8 +194,8 @@
    "rank": 10,
    "team": "Utah",
    "conference": "Big 12",
-   "power": 0.834393,
-   "vs_average": 0.893243,
+   "power": 0.834376,
+   "vs_average": 0.893237,
    "O": 2.26,
    "D": 1.261,
    "talent": 0.359,
@@ -215,8 +215,8 @@
    "rank": 11,
    "team": "USC",
    "conference": "Big Ten",
-   "power": 0.833961,
-   "vs_average": 0.892855,
+   "power": 0.833942,
+   "vs_average": 0.892847,
    "O": 0.865,
    "D": -0.238,
    "talent": 1.264,
@@ -234,31 +234,10 @@
   },
   {
    "rank": 12,
-   "team": "Indiana",
-   "conference": "Big Ten",
-   "power": 0.83073,
-   "vs_average": 0.889935,
-   "O": 1.755,
-   "D": 2.785,
-   "talent": -0.046,
-   "returning": -0.907,
-   "sos": 0.265,
-   "games": 12,
-   "avg_wins": 9.04,
-   "avg_losses": 3.19,
-   "conf_champ": 0.0709,
-   "playoff": 0.436,
-   "bye": 0.0974,
-   "sf": 0.1103,
-   "final": 0.0402,
-   "champ": 0.0141
-  },
-  {
-   "rank": 13,
    "team": "Iowa",
    "conference": "Big Ten",
-   "power": 0.818163,
-   "vs_average": 0.878699,
+   "power": 0.827135,
+   "vs_average": 0.886873,
    "O": 1.097,
    "D": 0.873,
    "talent": 0.373,
@@ -275,11 +254,32 @@
    "champ": 0.0001
   },
   {
+   "rank": 13,
+   "team": "Indiana",
+   "conference": "Big Ten",
+   "power": 0.821646,
+   "vs_average": 0.88178,
+   "O": 1.755,
+   "D": 2.785,
+   "talent": -0.046,
+   "returning": -0.907,
+   "sos": 0.265,
+   "games": 12,
+   "avg_wins": 9.04,
+   "avg_losses": 3.19,
+   "conf_champ": 0.0709,
+   "playoff": 0.436,
+   "bye": 0.0974,
+   "sf": 0.1103,
+   "final": 0.0402,
+   "champ": 0.0141
+  },
+  {
    "rank": 14,
    "team": "Texas Tech",
    "conference": "Big 12",
-   "power": 0.811868,
-   "vs_average": 0.872625,
+   "power": 0.816563,
+   "vs_average": 0.877015,
    "O": 0.725,
    "D": 2.761,
    "talent": 0.681,
@@ -297,52 +297,10 @@
   },
   {
    "rank": 15,
-   "team": "Ole Miss",
-   "conference": "SEC",
-   "power": 0.804413,
-   "vs_average": 0.865539,
-   "O": 1.518,
-   "D": 0.472,
-   "talent": 1.041,
-   "returning": 0.305,
-   "sos": 0.516,
-   "games": 12,
-   "avg_wins": 7.85,
-   "avg_losses": 4.28,
-   "conf_champ": 0.0572,
-   "playoff": 0.3576,
-   "bye": 0.1027,
-   "sf": 0.1085,
-   "final": 0.0453,
-   "champ": 0.0187
-  },
-  {
-   "rank": 16,
-   "team": "Oregon",
-   "conference": "Big Ten",
-   "power": 0.804118,
-   "vs_average": 0.865088,
-   "O": 1.826,
-   "D": 0.864,
-   "talent": 1.872,
-   "returning": 1.203,
-   "sos": 0.036,
-   "games": 12,
-   "avg_wins": 10.63,
-   "avg_losses": 2.11,
-   "conf_champ": 0.4204,
-   "playoff": 0.8525,
-   "bye": 0.4608,
-   "sf": 0.4759,
-   "final": 0.2897,
-   "champ": 0.168
-  },
-  {
-   "rank": 17,
    "team": "BYU",
    "conference": "Big 12",
-   "power": 0.802864,
-   "vs_average": 0.864201,
+   "power": 0.812545,
+   "vs_average": 0.873412,
    "O": 1.211,
    "D": 1.219,
    "talent": -0.02,
@@ -359,11 +317,53 @@
    "champ": 0.0056
   },
   {
+   "rank": 16,
+   "team": "Ole Miss",
+   "conference": "SEC",
+   "power": 0.804384,
+   "vs_average": 0.865534,
+   "O": 1.518,
+   "D": 0.472,
+   "talent": 1.041,
+   "returning": 0.305,
+   "sos": 0.516,
+   "games": 12,
+   "avg_wins": 7.85,
+   "avg_losses": 4.28,
+   "conf_champ": 0.0572,
+   "playoff": 0.3576,
+   "bye": 0.1027,
+   "sf": 0.1085,
+   "final": 0.0453,
+   "champ": 0.0187
+  },
+  {
+   "rank": 17,
+   "team": "Oregon",
+   "conference": "Big Ten",
+   "power": 0.804098,
+   "vs_average": 0.865091,
+   "O": 1.826,
+   "D": 0.864,
+   "talent": 1.872,
+   "returning": 1.203,
+   "sos": 0.036,
+   "games": 12,
+   "avg_wins": 10.63,
+   "avg_losses": 2.11,
+   "conf_champ": 0.4204,
+   "playoff": 0.8525,
+   "bye": 0.4608,
+   "sf": 0.4759,
+   "final": 0.2897,
+   "champ": 0.168
+  },
+  {
    "rank": 18,
    "team": "Oklahoma",
    "conference": "SEC",
-   "power": 0.791986,
-   "vs_average": 0.853417,
+   "power": 0.791968,
+   "vs_average": 0.853428,
    "O": 0.352,
    "D": 2.797,
    "talent": 1.492,
@@ -383,8 +383,8 @@
    "rank": 19,
    "team": "Louisville",
    "conference": "ACC",
-   "power": 0.791015,
-   "vs_average": 0.852667,
+   "power": 0.790977,
+   "vs_average": 0.85266,
    "O": 0.787,
    "D": 1.231,
    "talent": 0.313,
@@ -404,8 +404,8 @@
    "rank": 20,
    "team": "Auburn",
    "conference": "SEC",
-   "power": 0.778953,
-   "vs_average": 0.84044,
+   "power": 0.778923,
+   "vs_average": 0.840446,
    "O": 0.184,
    "D": 1.663,
    "talent": 1.552,
@@ -425,7 +425,7 @@
    "rank": 21,
    "team": "Florida",
    "conference": "SEC",
-   "power": 0.746921,
+   "power": 0.746877,
    "vs_average": 0.806477,
    "O": 0.742,
    "D": 0.645,
@@ -446,8 +446,8 @@
    "rank": 22,
    "team": "Wisconsin",
    "conference": "Big Ten",
-   "power": 0.723377,
-   "vs_average": 0.780195,
+   "power": 0.723334,
+   "vs_average": 0.780203,
    "O": -0.862,
    "D": 0.524,
    "talent": 0.718,
@@ -467,8 +467,8 @@
    "rank": 23,
    "team": "Nebraska",
    "conference": "Big Ten",
-   "power": 0.71786,
-   "vs_average": 0.77386,
+   "power": 0.717811,
+   "vs_average": 0.773861,
    "O": 0.492,
    "D": -0.927,
    "talent": 1.095,
@@ -488,8 +488,8 @@
    "rank": 24,
    "team": "Missouri",
    "conference": "SEC",
-   "power": 0.70445,
-   "vs_average": 0.758118,
+   "power": 0.704409,
+   "vs_average": 0.758129,
    "O": 1.131,
    "D": 1.669,
    "talent": 0.987,
@@ -509,8 +509,8 @@
    "rank": 25,
    "team": "Arizona",
    "conference": "Big 12",
-   "power": 0.703726,
-   "vs_average": 0.757263,
+   "power": 0.703672,
+   "vs_average": 0.75726,
    "O": -0.023,
    "D": 0.651,
    "talent": -0.005,
@@ -530,8 +530,8 @@
    "rank": 26,
    "team": "Liberty",
    "conference": "Conference USA",
-   "power": 0.697545,
-   "vs_average": 0.749619,
+   "power": 0.697477,
+   "vs_average": 0.7496,
    "O": -0.04,
    "D": -1.614,
    "talent": -0.345,
@@ -549,31 +549,10 @@
   },
   {
    "rank": 27,
-   "team": "Boise State",
-   "conference": "Pac-12",
-   "power": 0.695748,
-   "vs_average": 0.747629,
-   "O": 0.128,
-   "D": -0.047,
-   "talent": -0.271,
-   "returning": 0.88,
-   "sos": -0.158,
-   "games": 11,
-   "avg_wins": 6.41,
-   "avg_losses": 4.99,
-   "conf_champ": 0.1972,
-   "playoff": 0.0488,
-   "bye": 0.0,
-   "sf": 0.0002,
-   "final": 0.0001,
-   "champ": 0.0
-  },
-  {
-   "rank": 28,
    "team": "Texas A&M",
    "conference": "SEC",
-   "power": 0.695099,
-   "vs_average": 0.746847,
+   "power": 0.695067,
+   "vs_average": 0.746869,
    "O": 1.412,
    "D": 1.407,
    "talent": 1.716,
@@ -590,11 +569,32 @@
    "champ": 0.0425
   },
   {
+   "rank": 28,
+   "team": "Boise State",
+   "conference": "Pac-12",
+   "power": 0.694525,
+   "vs_average": 0.746254,
+   "O": 0.128,
+   "D": -0.047,
+   "talent": -0.271,
+   "returning": 0.88,
+   "sos": -0.158,
+   "games": 11,
+   "avg_wins": 6.41,
+   "avg_losses": 4.99,
+   "conf_champ": 0.1972,
+   "playoff": 0.0488,
+   "bye": 0.0,
+   "sf": 0.0002,
+   "final": 0.0001,
+   "champ": 0.0
+  },
+  {
    "rank": 29,
    "team": "Houston",
    "conference": "Big 12",
-   "power": 0.686855,
-   "vs_average": 0.737004,
+   "power": 0.686784,
+   "vs_average": 0.736981,
    "O": -0.026,
    "D": 0.378,
    "talent": 0.028,
@@ -614,8 +614,8 @@
    "rank": 30,
    "team": "Georgia Southern",
    "conference": "Sun Belt",
-   "power": 0.684799,
-   "vs_average": 0.734167,
+   "power": 0.684745,
+   "vs_average": 0.734164,
    "O": 0.501,
    "D": -1.469,
    "talent": -0.505,
@@ -635,8 +635,8 @@
    "rank": 31,
    "team": "Oregon State",
    "conference": "Pac-12",
-   "power": 0.682271,
-   "vs_average": 0.73124,
+   "power": 0.682203,
+   "vs_average": 0.731221,
    "O": -0.021,
    "D": 0.039,
    "talent": 0.101,
@@ -656,8 +656,8 @@
    "rank": 32,
    "team": "Kansas",
    "conference": "Big 12",
-   "power": 0.671322,
-   "vs_average": 0.71797,
+   "power": 0.671273,
+   "vs_average": 0.717975,
    "O": 1.164,
    "D": 0.11,
    "talent": 0.343,
@@ -677,8 +677,8 @@
    "rank": 33,
    "team": "Penn State",
    "conference": "Big Ten",
-   "power": 0.670873,
-   "vs_average": 0.717472,
+   "power": 0.670825,
+   "vs_average": 0.717478,
    "O": 0.985,
    "D": 0.777,
    "talent": 1.672,
@@ -698,8 +698,8 @@
    "rank": 34,
    "team": "Washington",
    "conference": "Big Ten",
-   "power": 0.667998,
-   "vs_average": 0.71391,
+   "power": 0.667954,
+   "vs_average": 0.713921,
    "O": 1.03,
    "D": 0.609,
    "talent": 0.442,
@@ -719,8 +719,8 @@
    "rank": 35,
    "team": "Texas State",
    "conference": "Pac-12",
-   "power": 0.666884,
-   "vs_average": 0.712365,
+   "power": 0.666821,
+   "vs_average": 0.712351,
    "O": 1.103,
    "D": -0.379,
    "talent": -0.261,
@@ -740,8 +740,8 @@
    "rank": 36,
    "team": "James Madison",
    "conference": "Sun Belt",
-   "power": 0.663986,
-   "vs_average": 0.708576,
+   "power": 0.663924,
+   "vs_average": 0.708564,
    "O": 0.585,
    "D": 1.433,
    "talent": -1.25,
@@ -761,8 +761,8 @@
    "rank": 37,
    "team": "North Carolina",
    "conference": "ACC",
-   "power": 0.662129,
-   "vs_average": 0.706481,
+   "power": 0.662071,
+   "vs_average": 0.706473,
    "O": -0.148,
    "D": -0.384,
    "talent": 0.653,
@@ -782,8 +782,8 @@
    "rank": 38,
    "team": "South Carolina",
    "conference": "SEC",
-   "power": 0.655478,
-   "vs_average": 0.69824,
+   "power": 0.655431,
+   "vs_average": 0.698247,
    "O": -0.53,
    "D": 1.318,
    "talent": 1.172,
@@ -803,7 +803,7 @@
    "rank": 39,
    "team": "Kentucky",
    "conference": "SEC",
-   "power": 0.654612,
+   "power": 0.654559,
    "vs_average": 0.697132,
    "O": 0.312,
    "D": 0.52,
@@ -824,8 +824,8 @@
    "rank": 40,
    "team": "Duke",
    "conference": "ACC",
-   "power": 0.645565,
-   "vs_average": 0.685559,
+   "power": 0.645522,
+   "vs_average": 0.68557,
    "O": 0.438,
    "D": 0.123,
    "talent": 0.109,
@@ -845,8 +845,8 @@
    "rank": 41,
    "team": "Northwestern",
    "conference": "Big Ten",
-   "power": 0.643008,
-   "vs_average": 0.682325,
+   "power": 0.642951,
+   "vs_average": 0.682318,
    "O": -0.224,
    "D": 0.175,
    "talent": 0.166,
@@ -866,8 +866,8 @@
    "rank": 42,
    "team": "Baylor",
    "conference": "Big 12",
-   "power": 0.641797,
-   "vs_average": 0.680745,
+   "power": 0.641761,
+   "vs_average": 0.680764,
    "O": 1.003,
    "D": -0.637,
    "talent": 0.479,
@@ -887,8 +887,8 @@
    "rank": 43,
    "team": "New Mexico",
    "conference": "Mountain West",
-   "power": 0.626312,
-   "vs_average": 0.660436,
+   "power": 0.626267,
+   "vs_average": 0.660444,
    "O": -0.947,
    "D": 0.281,
    "talent": -1.773,
@@ -908,8 +908,8 @@
    "rank": 44,
    "team": "Virginia",
    "conference": "ACC",
-   "power": 0.613607,
-   "vs_average": 0.644173,
+   "power": 0.613564,
+   "vs_average": 0.644182,
    "O": 0.369,
    "D": 0.824,
    "talent": 0.093,
@@ -929,8 +929,8 @@
    "rank": 45,
    "team": "Oklahoma State",
    "conference": "Big 12",
-   "power": 0.610216,
-   "vs_average": 0.639631,
+   "power": 0.610151,
+   "vs_average": 0.63961,
    "O": -1.286,
    "D": -0.482,
    "talent": 0.326,
@@ -950,8 +950,8 @@
    "rank": 46,
    "team": "SMU",
    "conference": "ACC",
-   "power": 0.608324,
-   "vs_average": 0.63731,
+   "power": 0.608268,
+   "vs_average": 0.637303,
    "O": 0.691,
    "D": 1.08,
    "talent": 0.74,
@@ -971,8 +971,8 @@
    "rank": 47,
    "team": "UCLA",
    "conference": "Big Ten",
-   "power": 0.604677,
-   "vs_average": 0.632434,
+   "power": 0.604638,
+   "vs_average": 0.632448,
    "O": 0.2,
    "D": -1.32,
    "talent": 0.74,
@@ -992,8 +992,8 @@
    "rank": 48,
    "team": "TCU",
    "conference": "Big 12",
-   "power": 0.599909,
-   "vs_average": 0.626074,
+   "power": 0.599874,
+   "vs_average": 0.626093,
    "O": 0.53,
    "D": 0.273,
    "talent": 0.6,
@@ -1013,8 +1013,8 @@
    "rank": 49,
    "team": "Louisiana Tech",
    "conference": "Sun Belt",
-   "power": 0.591175,
-   "vs_average": 0.61413,
+   "power": 0.591132,
+   "vs_average": 0.614137,
    "O": -0.331,
    "D": 0.166,
    "talent": -1.03,
@@ -1034,8 +1034,8 @@
    "rank": 50,
    "team": "Clemson",
    "conference": "ACC",
-   "power": 0.583919,
-   "vs_average": 0.604919,
+   "power": 0.583899,
+   "vs_average": 0.604957,
    "O": 0.065,
    "D": 0.67,
    "talent": 1.724,
@@ -1055,8 +1055,8 @@
    "rank": 51,
    "team": "Toledo",
    "conference": "Mid-American",
-   "power": 0.575987,
-   "vs_average": 0.593691,
+   "power": 0.575944,
+   "vs_average": 0.593695,
    "O": 0.102,
    "D": 1.317,
    "talent": -0.209,
@@ -1076,8 +1076,8 @@
    "rank": 52,
    "team": "Tulsa",
    "conference": "American Athletic",
-   "power": 0.567471,
-   "vs_average": 0.582356,
+   "power": 0.567424,
+   "vs_average": 0.582355,
    "O": -1.101,
    "D": -0.864,
    "talent": -0.373,
@@ -1097,8 +1097,8 @@
    "rank": 53,
    "team": "Jacksonville State",
    "conference": "Conference USA",
-   "power": 0.552042,
-   "vs_average": 0.561411,
+   "power": 0.551994,
+   "vs_average": 0.561405,
    "O": -0.271,
    "D": -0.071,
    "talent": -0.859,
@@ -1118,8 +1118,8 @@
    "rank": 54,
    "team": "Memphis",
    "conference": "American Athletic",
-   "power": 0.549137,
-   "vs_average": 0.557705,
+   "power": 0.54908,
+   "vs_average": 0.557688,
    "O": 0.674,
    "D": 0.097,
    "talent": 0.105,
@@ -1139,8 +1139,8 @@
    "rank": 55,
    "team": "Arizona State",
    "conference": "Big 12",
-   "power": 0.549042,
-   "vs_average": 0.557841,
+   "power": 0.549008,
+   "vs_average": 0.557855,
    "O": -0.109,
    "D": 0.869,
    "talent": 0.558,
@@ -1160,8 +1160,8 @@
    "rank": 56,
    "team": "Vanderbilt",
    "conference": "SEC",
-   "power": 0.541387,
-   "vs_average": 0.547767,
+   "power": 0.541366,
+   "vs_average": 0.547798,
    "O": 2.089,
    "D": 0.554,
    "talent": 0.214,
@@ -1181,8 +1181,8 @@
    "rank": 57,
    "team": "North Texas",
    "conference": "American Athletic",
-   "power": 0.535911,
-   "vs_average": 0.539674,
+   "power": 0.535855,
+   "vs_average": 0.539655,
    "O": 1.75,
    "D": -0.826,
    "talent": -0.54,
@@ -1202,8 +1202,8 @@
    "rank": 58,
    "team": "UTSA",
    "conference": "American Athletic",
-   "power": 0.531911,
-   "vs_average": 0.534394,
+   "power": 0.531873,
+   "vs_average": 0.534399,
    "O": 0.279,
    "D": 0.204,
    "talent": 0.063,
@@ -1223,8 +1223,8 @@
    "rank": 59,
    "team": "Air Force",
    "conference": "Mountain West",
-   "power": 0.531868,
-   "vs_average": 0.534086,
+   "power": 0.531811,
+   "vs_average": 0.534065,
    "O": 0.47,
    "D": -1.86,
    "talent": -1.11,
@@ -1244,8 +1244,8 @@
    "rank": 60,
    "team": "Maryland",
    "conference": "Big Ten",
-   "power": 0.529256,
-   "vs_average": 0.531051,
+   "power": 0.529226,
+   "vs_average": 0.531067,
    "O": -0.842,
    "D": 0.166,
    "talent": 0.304,
@@ -1265,8 +1265,8 @@
    "rank": 61,
    "team": "Florida State",
    "conference": "ACC",
-   "power": 0.525424,
-   "vs_average": 0.526016,
+   "power": 0.525392,
+   "vs_average": 0.526029,
    "O": 1.192,
    "D": -0.251,
    "talent": 1.141,
@@ -1286,8 +1286,8 @@
    "rank": 62,
    "team": "Colorado",
    "conference": "Big 12",
-   "power": 0.52422,
-   "vs_average": 0.524165,
+   "power": 0.524191,
+   "vs_average": 0.524182,
    "O": -0.798,
    "D": -0.207,
    "talent": 0.666,
@@ -1307,8 +1307,8 @@
    "rank": 63,
    "team": "Michigan",
    "conference": "Big Ten",
-   "power": 0.52333,
-   "vs_average": 0.523332,
+   "power": 0.523315,
+   "vs_average": 0.523368,
    "O": 1.055,
    "D": 0.634,
    "talent": 1.651,
@@ -1328,8 +1328,8 @@
    "rank": 64,
    "team": "Louisiana",
    "conference": "Sun Belt",
-   "power": 0.52165,
-   "vs_average": 0.52024,
+   "power": 0.521608,
+   "vs_average": 0.520237,
    "O": -0.833,
    "D": -1.121,
    "talent": -0.432,
@@ -1349,8 +1349,8 @@
    "rank": 65,
    "team": "Army",
    "conference": "American Athletic",
-   "power": 0.519977,
-   "vs_average": 0.518184,
+   "power": 0.519981,
+   "vs_average": 0.518244,
    "O": -0.27,
    "D": -0.598,
    "talent": -4.074,
@@ -1370,8 +1370,8 @@
    "rank": 66,
    "team": "Arkansas",
    "conference": "SEC",
-   "power": 0.515288,
-   "vs_average": 0.512318,
+   "power": 0.515267,
+   "vs_average": 0.512345,
    "O": 1.541,
    "D": -0.089,
    "talent": 0.779,
@@ -1391,8 +1391,8 @@
    "rank": 67,
    "team": "UConn",
    "conference": "FBS Independents",
-   "power": 0.507503,
-   "vs_average": 0.501083,
+   "power": 0.507459,
+   "vs_average": 0.501078,
    "O": 0.433,
    "D": -1.374,
    "talent": -0.546,
@@ -1412,8 +1412,8 @@
    "rank": 68,
    "team": "Iowa State",
    "conference": "Big 12",
-   "power": 0.503115,
-   "vs_average": 0.495479,
+   "power": 0.503086,
+   "vs_average": 0.495491,
    "O": 0.837,
    "D": 0.113,
    "talent": -0.023,
@@ -1433,8 +1433,8 @@
    "rank": 69,
    "team": "South Florida",
    "conference": "American Athletic",
-   "power": 0.501954,
-   "vs_average": 0.493752,
+   "power": 0.501923,
+   "vs_average": 0.493762,
    "O": 0.726,
    "D": 0.894,
    "talent": 0.094,
@@ -1454,8 +1454,8 @@
    "rank": 70,
    "team": "UCF",
    "conference": "Big 12",
-   "power": 0.498947,
-   "vs_average": 0.489902,
+   "power": 0.498919,
+   "vs_average": 0.489916,
    "O": -0.157,
    "D": -0.008,
    "talent": 0.373,
@@ -1475,8 +1475,8 @@
    "rank": 71,
    "team": "Virginia Tech",
    "conference": "ACC",
-   "power": 0.496452,
-   "vs_average": 0.486595,
+   "power": 0.496419,
+   "vs_average": 0.486602,
    "O": 0.334,
    "D": -0.476,
    "talent": 0.387,
@@ -1496,8 +1496,8 @@
    "rank": 72,
    "team": "Illinois",
    "conference": "Big Ten",
-   "power": 0.488355,
-   "vs_average": 0.475708,
+   "power": 0.488319,
+   "vs_average": 0.47571,
    "O": 0.475,
    "D": -0.119,
    "talent": 0.063,
@@ -1517,8 +1517,8 @@
    "rank": 73,
    "team": "Florida Atlantic",
    "conference": "American Athletic",
-   "power": 0.487052,
-   "vs_average": 0.473619,
+   "power": 0.487011,
+   "vs_average": 0.473613,
    "O": -0.769,
    "D": -1.138,
    "talent": -0.306,
@@ -1538,8 +1538,8 @@
    "rank": 74,
    "team": "Navy",
    "conference": "American Athletic",
-   "power": 0.485201,
-   "vs_average": 0.471081,
+   "power": 0.485155,
+   "vs_average": 0.471068,
    "O": 0.93,
    "D": -0.297,
    "talent": -1.11,
@@ -1559,8 +1559,8 @@
    "rank": 75,
    "team": "Cincinnati",
    "conference": "Big 12",
-   "power": 0.479182,
-   "vs_average": 0.463196,
+   "power": 0.479139,
+   "vs_average": 0.463187,
    "O": 1.32,
    "D": -0.829,
    "talent": -0.054,
@@ -1580,8 +1580,8 @@
    "rank": 76,
    "team": "West Virginia",
    "conference": "Big 12",
-   "power": 0.476111,
-   "vs_average": 0.459031,
+   "power": 0.476078,
+   "vs_average": 0.459034,
    "O": -0.321,
    "D": 0.873,
    "talent": 0.064,
@@ -1601,8 +1601,8 @@
    "rank": 77,
    "team": "North Dakota State",
    "conference": "Mountain West",
-   "power": 0.464687,
-   "vs_average": 0.443345,
+   "power": 0.464668,
+   "vs_average": 0.443365,
    "O": -1.578,
    "D": -1.489,
    "talent": -1.255,
@@ -1622,8 +1622,8 @@
    "rank": 78,
    "team": "Western Michigan",
    "conference": "Mid-American",
-   "power": 0.458938,
-   "vs_average": 0.435903,
+   "power": 0.458907,
+   "vs_average": 0.435906,
    "O": -0.121,
    "D": 0.352,
    "talent": -0.765,
@@ -1643,8 +1643,8 @@
    "rank": 79,
    "team": "NC State",
    "conference": "ACC",
-   "power": 0.455008,
-   "vs_average": 0.430973,
+   "power": 0.454981,
+   "vs_average": 0.430981,
    "O": 0.77,
    "D": 0.245,
    "talent": 0.357,
@@ -1665,7 +1665,7 @@
    "team": "Minnesota",
    "conference": "Big Ten",
    "power": 0.444801,
-   "vs_average": 0.417518,
+   "vs_average": 0.41756,
    "O": -0.134,
    "D": 0.306,
    "talent": 0.38,
@@ -1685,8 +1685,8 @@
    "rank": 81,
    "team": "Mississippi State",
    "conference": "SEC",
-   "power": 0.436375,
-   "vs_average": 0.406468,
+   "power": 0.436357,
+   "vs_average": 0.406486,
    "O": 0.011,
    "D": -0.402,
    "talent": 0.765,
@@ -1706,8 +1706,8 @@
    "rank": 82,
    "team": "Pittsburgh",
    "conference": "ACC",
-   "power": 0.434643,
-   "vs_average": 0.404043,
+   "power": 0.43463,
+   "vs_average": 0.404067,
    "O": -0.661,
    "D": 1.374,
    "talent": 0.187,
@@ -1727,8 +1727,8 @@
    "rank": 83,
    "team": "Miami (OH)",
    "conference": "Mid-American",
-   "power": 0.421326,
-   "vs_average": 0.386294,
+   "power": 0.421304,
+   "vs_average": 0.386303,
    "O": -0.835,
    "D": 0.494,
    "talent": -0.391,
@@ -1748,8 +1748,8 @@
    "rank": 84,
    "team": "UNLV",
    "conference": "Mountain West",
-   "power": 0.413763,
-   "vs_average": 0.376538,
+   "power": 0.413745,
+   "vs_average": 0.376551,
    "O": 0.234,
    "D": -1.254,
    "talent": 0.312,
@@ -1769,8 +1769,8 @@
    "rank": 85,
    "team": "Delaware",
    "conference": "Conference USA",
-   "power": 0.403618,
-   "vs_average": 0.363577,
+   "power": 0.403592,
+   "vs_average": 0.363579,
    "O": -0.147,
    "D": -0.485,
    "talent": -2.654,
@@ -1790,8 +1790,8 @@
    "rank": 86,
    "team": "Kansas State",
    "conference": "Big 12",
-   "power": 0.399901,
-   "vs_average": 0.359092,
+   "power": 0.399884,
+   "vs_average": 0.359104,
    "O": 0.406,
    "D": 0.61,
    "talent": 0.346,
@@ -1811,8 +1811,8 @@
    "rank": 87,
    "team": "Kennesaw State",
    "conference": "Conference USA",
-   "power": 0.397669,
-   "vs_average": 0.355986,
+   "power": 0.39765,
+   "vs_average": 0.355997,
    "O": -0.372,
    "D": -0.476,
    "talent": -2.032,
@@ -1832,8 +1832,8 @@
    "rank": 88,
    "team": "Fresno State",
    "conference": "Pac-12",
-   "power": 0.394289,
-   "vs_average": 0.351669,
+   "power": 0.394274,
+   "vs_average": 0.351683,
    "O": -1.153,
    "D": -0.299,
    "talent": -0.425,
@@ -1853,8 +1853,8 @@
    "rank": 89,
    "team": "Utah State",
    "conference": "Pac-12",
-   "power": 0.393916,
-   "vs_average": 0.351223,
+   "power": 0.393912,
+   "vs_average": 0.35125,
    "O": -0.657,
    "D": -0.755,
    "talent": -0.964,
@@ -1874,8 +1874,8 @@
    "rank": 90,
    "team": "Washington State",
    "conference": "Pac-12",
-   "power": 0.39104,
-   "vs_average": 0.347679,
+   "power": 0.391026,
+   "vs_average": 0.347693,
    "O": -0.292,
    "D": 0.673,
    "talent": -0.538,
@@ -1895,8 +1895,8 @@
    "rank": 91,
    "team": "San Diego State",
    "conference": "Pac-12",
-   "power": 0.389826,
-   "vs_average": 0.346155,
+   "power": 0.389824,
+   "vs_average": 0.346186,
    "O": 0.08,
    "D": 0.13,
    "talent": -0.377,
@@ -1916,8 +1916,8 @@
    "rank": 92,
    "team": "Ohio",
    "conference": "Mid-American",
-   "power": 0.388129,
-   "vs_average": 0.343857,
+   "power": 0.388109,
+   "vs_average": 0.343863,
    "O": 0.375,
    "D": -0.361,
    "talent": -1.182,
@@ -1937,8 +1937,8 @@
    "rank": 93,
    "team": "Syracuse",
    "conference": "ACC",
-   "power": 0.387664,
-   "vs_average": 0.343461,
+   "power": 0.387645,
+   "vs_average": 0.343469,
    "O": -0.948,
    "D": -0.292,
    "talent": 0.489,
@@ -1958,8 +1958,8 @@
    "rank": 94,
    "team": "Georgia State",
    "conference": "Sun Belt",
-   "power": 0.381741,
-   "vs_average": 0.335845,
+   "power": 0.381718,
+   "vs_average": 0.335847,
    "O": -0.335,
    "D": -1.342,
    "talent": -0.262,
@@ -1980,7 +1980,7 @@
    "team": "East Carolina",
    "conference": "American Athletic",
    "power": 0.364648,
-   "vs_average": 0.314739,
+   "vs_average": 0.314766,
    "O": 0.38,
    "D": 1.157,
    "talent": -0.265,
@@ -2000,8 +2000,8 @@
    "rank": 96,
    "team": "Michigan State",
    "conference": "Big Ten",
-   "power": 0.364221,
-   "vs_average": 0.314343,
+   "power": 0.364214,
+   "vs_average": 0.314363,
    "O": -0.55,
    "D": -0.374,
    "talent": 0.421,
@@ -2021,8 +2021,8 @@
    "rank": 97,
    "team": "Purdue",
    "conference": "Big Ten",
-   "power": 0.358985,
-   "vs_average": 0.307933,
+   "power": 0.358971,
+   "vs_average": 0.307944,
    "O": 0.01,
    "D": 0.042,
    "talent": 0.229,
@@ -2042,8 +2042,8 @@
    "rank": 98,
    "team": "UAB",
    "conference": "American Athletic",
-   "power": 0.343782,
-   "vs_average": 0.289501,
+   "power": 0.343783,
+   "vs_average": 0.289527,
    "O": -0.14,
    "D": -1.576,
    "talent": -0.722,
@@ -2063,8 +2063,8 @@
    "rank": 99,
    "team": "South Alabama",
    "conference": "Sun Belt",
-   "power": 0.341597,
-   "vs_average": 0.286907,
+   "power": 0.341579,
+   "vs_average": 0.28691,
    "O": 0.464,
    "D": -1.349,
    "talent": -0.697,
@@ -2084,8 +2084,8 @@
    "rank": 100,
    "team": "Stanford",
    "conference": "ACC",
-   "power": 0.341224,
-   "vs_average": 0.286539,
+   "power": 0.341214,
+   "vs_average": 0.286552,
    "O": -1.267,
    "D": 0.286,
    "talent": 0.355,
@@ -2105,8 +2105,8 @@
    "rank": 101,
    "team": "Rutgers",
    "conference": "Big Ten",
-   "power": 0.340082,
-   "vs_average": 0.285253,
+   "power": 0.340077,
+   "vs_average": 0.285272,
    "O": 0.747,
    "D": -0.756,
    "talent": 0.239,
@@ -2126,8 +2126,8 @@
    "rank": 102,
    "team": "Wyoming",
    "conference": "Mountain West",
-   "power": 0.33989,
-   "vs_average": 0.284888,
+   "power": 0.339879,
+   "vs_average": 0.284899,
    "O": -1.531,
    "D": -0.358,
    "talent": -1.057,
@@ -2147,8 +2147,8 @@
    "rank": 103,
    "team": "App State",
    "conference": "Sun Belt",
-   "power": 0.336336,
-   "vs_average": 0.280654,
+   "power": 0.33633,
+   "vs_average": 0.280671,
    "O": -0.574,
    "D": -0.337,
    "talent": -0.266,
@@ -2168,8 +2168,8 @@
    "rank": 104,
    "team": "Boston College",
    "conference": "ACC",
-   "power": 0.331652,
-   "vs_average": 0.275206,
+   "power": 0.331651,
+   "vs_average": 0.275229,
    "O": 0.008,
    "D": -0.989,
    "talent": -0.015,
@@ -2190,7 +2190,7 @@
    "team": "Tulane",
    "conference": "American Athletic",
    "power": 0.32348,
-   "vs_average": 0.265623,
+   "vs_average": 0.265646,
    "O": -0.055,
    "D": 0.041,
    "talent": -0.01,
@@ -2210,8 +2210,8 @@
    "rank": 106,
    "team": "Florida International",
    "conference": "Conference USA",
-   "power": 0.319428,
-   "vs_average": 0.260978,
+   "power": 0.319417,
+   "vs_average": 0.260986,
    "O": -0.994,
    "D": -0.568,
    "talent": -0.582,
@@ -2231,8 +2231,8 @@
    "rank": 107,
    "team": "Buffalo",
    "conference": "Mid-American",
-   "power": 0.31831,
-   "vs_average": 0.259729,
+   "power": 0.318312,
+   "vs_average": 0.259752,
    "O": -1.349,
    "D": -0.634,
    "talent": -0.901,
@@ -2252,8 +2252,8 @@
    "rank": 108,
    "team": "Central Michigan",
    "conference": "Mid-American",
-   "power": 0.317941,
-   "vs_average": 0.259248,
+   "power": 0.317935,
+   "vs_average": 0.259262,
    "O": -1.273,
    "D": -0.321,
    "talent": -1.11,
@@ -2273,8 +2273,8 @@
    "rank": 109,
    "team": "Middle Tennessee",
    "conference": "Conference USA",
-   "power": 0.312917,
-   "vs_average": 0.253517,
+   "power": 0.312903,
+   "vs_average": 0.253521,
    "O": -0.423,
    "D": -1.059,
    "talent": -0.855,
@@ -2294,8 +2294,8 @@
    "rank": 110,
    "team": "Georgia Tech",
    "conference": "ACC",
-   "power": 0.30497,
-   "vs_average": 0.244654,
+   "power": 0.304968,
+   "vs_average": 0.244672,
    "O": 0.944,
    "D": -0.076,
    "talent": 0.409,
@@ -2315,8 +2315,8 @@
    "rank": 111,
    "team": "Southern Miss",
    "conference": "Sun Belt",
-   "power": 0.299764,
-   "vs_average": 0.238731,
+   "power": 0.299762,
+   "vs_average": 0.238747,
    "O": -0.547,
    "D": -0.172,
    "talent": -0.323,
@@ -2337,7 +2337,7 @@
    "team": "Marshall",
    "conference": "Sun Belt",
    "power": 0.297356,
-   "vs_average": 0.236032,
+   "vs_average": 0.236049,
    "O": -0.39,
    "D": -0.096,
    "talent": -0.4,
@@ -2357,8 +2357,8 @@
    "rank": 113,
    "team": "Arkansas State",
    "conference": "Sun Belt",
-   "power": 0.294037,
-   "vs_average": 0.232363,
+   "power": 0.294025,
+   "vs_average": 0.232366,
    "O": -1.002,
    "D": -0.364,
    "talent": -0.396,
@@ -2378,8 +2378,8 @@
    "rank": 114,
    "team": "Temple",
    "conference": "American Athletic",
-   "power": 0.293387,
-   "vs_average": 0.231616,
+   "power": 0.293377,
+   "vs_average": 0.231622,
    "O": 0.161,
    "D": -1.248,
    "talent": -0.936,
@@ -2399,8 +2399,8 @@
    "rank": 115,
    "team": "Nevada",
    "conference": "Mountain West",
-   "power": 0.292235,
-   "vs_average": 0.230383,
+   "power": 0.292242,
+   "vs_average": 0.230408,
    "O": -1.423,
    "D": -0.698,
    "talent": -1.061,
@@ -2420,8 +2420,8 @@
    "rank": 116,
    "team": "California",
    "conference": "ACC",
-   "power": 0.272718,
-   "vs_average": 0.209284,
+   "power": 0.272723,
+   "vs_average": 0.209304,
    "O": -0.384,
    "D": -0.634,
    "talent": 0.478,
@@ -2441,8 +2441,8 @@
    "rank": 117,
    "team": "Western Kentucky",
    "conference": "Conference USA",
-   "power": 0.266079,
-   "vs_average": 0.202257,
+   "power": 0.266077,
+   "vs_average": 0.202268,
    "O": 0.181,
    "D": 0.106,
    "talent": -0.59,
@@ -2462,8 +2462,8 @@
    "rank": 118,
    "team": "San Jos\u00e9 State",
    "conference": "Mountain West",
-   "power": 0.265502,
-   "vs_average": 0.201727,
+   "power": 0.265509,
+   "vs_average": 0.201748,
    "O": -0.31,
    "D": -1.379,
    "talent": -0.839,
@@ -2483,8 +2483,8 @@
    "rank": 119,
    "team": "Hawai'i",
    "conference": "Mountain West",
-   "power": 0.263321,
-   "vs_average": 0.199409,
+   "power": 0.263323,
+   "vs_average": 0.199424,
    "O": -0.49,
    "D": -0.622,
    "talent": -1.11,
@@ -2504,8 +2504,8 @@
    "rank": 120,
    "team": "Rice",
    "conference": "American Athletic",
-   "power": 0.245916,
-   "vs_average": 0.1816,
+   "power": 0.245912,
+   "vs_average": 0.181607,
    "O": -1.161,
    "D": -1.124,
    "talent": -0.793,
@@ -2525,8 +2525,8 @@
    "rank": 121,
    "team": "New Mexico State",
    "conference": "Conference USA",
-   "power": 0.243611,
-   "vs_average": 0.17932,
+   "power": 0.243615,
+   "vs_average": 0.179336,
    "O": -1.823,
    "D": -0.403,
    "talent": -1.617,
@@ -2546,8 +2546,8 @@
    "rank": 122,
    "team": "Coastal Carolina",
    "conference": "Sun Belt",
-   "power": 0.233105,
-   "vs_average": 0.16893,
+   "power": 0.233112,
+   "vs_average": 0.168946,
    "O": -0.824,
    "D": -0.334,
    "talent": -0.269,
@@ -2567,8 +2567,8 @@
    "rank": 123,
    "team": "Missouri State",
    "conference": "Conference USA",
-   "power": 0.221714,
-   "vs_average": 0.157886,
+   "power": 0.221717,
+   "vs_average": 0.157897,
    "O": -1.655,
    "D": -0.982,
    "talent": -1.467,
@@ -2588,8 +2588,8 @@
    "rank": 124,
    "team": "Old Dominion",
    "conference": "Sun Belt",
-   "power": 0.218197,
-   "vs_average": 0.154536,
+   "power": 0.218219,
+   "vs_average": 0.154564,
    "O": 0.302,
    "D": 0.657,
    "talent": -1.134,
@@ -2609,8 +2609,8 @@
    "rank": 125,
    "team": "UL Monroe",
    "conference": "Sun Belt",
-   "power": 0.213361,
-   "vs_average": 0.150028,
+   "power": 0.213365,
+   "vs_average": 0.150039,
    "O": -1.125,
    "D": -0.441,
    "talent": -1.16,
@@ -2630,8 +2630,8 @@
    "rank": 126,
    "team": "Eastern Michigan",
    "conference": "Mid-American",
-   "power": 0.193745,
-   "vs_average": 0.132107,
+   "power": 0.193755,
+   "vs_average": 0.132121,
    "O": 0.066,
    "D": -1.969,
    "talent": -0.515,
@@ -2651,8 +2651,8 @@
    "rank": 127,
    "team": "Troy",
    "conference": "Sun Belt",
-   "power": 0.185894,
-   "vs_average": 0.125114,
+   "power": 0.185909,
+   "vs_average": 0.125132,
    "O": -1.346,
    "D": 0.337,
    "talent": -0.587,
@@ -2672,8 +2672,8 @@
    "rank": 128,
    "team": "Ball State",
    "conference": "Mid-American",
-   "power": 0.181148,
-   "vs_average": 0.12118,
+   "power": 0.181154,
+   "vs_average": 0.12119,
    "O": -2.461,
    "D": -0.705,
    "talent": -1.018,
@@ -2693,8 +2693,8 @@
    "rank": 129,
    "team": "Massachusetts",
    "conference": "Mid-American",
-   "power": 0.170141,
-   "vs_average": 0.111905,
+   "power": 0.170147,
+   "vs_average": 0.111914,
    "O": -2.809,
    "D": -2.81,
    "talent": -1.061,
@@ -2714,8 +2714,8 @@
    "rank": 130,
    "team": "Charlotte",
    "conference": "American Athletic",
-   "power": 0.16901,
-   "vs_average": 0.11069,
+   "power": 0.169025,
+   "vs_average": 0.110706,
    "O": -2.338,
    "D": -1.729,
    "talent": -0.817,
@@ -2735,8 +2735,8 @@
    "rank": 131,
    "team": "Akron",
    "conference": "Mid-American",
-   "power": 0.165636,
-   "vs_average": 0.107911,
+   "power": 0.16564,
+   "vs_average": 0.107918,
    "O": -1.515,
    "D": -0.419,
    "talent": -0.747,
@@ -2756,8 +2756,8 @@
    "rank": 132,
    "team": "Colorado State",
    "conference": "Pac-12",
-   "power": 0.164909,
-   "vs_average": 0.107225,
+   "power": 0.164902,
+   "vs_average": 0.107223,
    "O": -0.804,
    "D": -1.35,
    "talent": -0.445,
@@ -2777,8 +2777,8 @@
    "rank": 133,
    "team": "Bowling Green",
    "conference": "Mid-American",
-   "power": 0.164628,
-   "vs_average": 0.107126,
+   "power": 0.164643,
+   "vs_average": 0.107142,
    "O": -1.283,
    "D": -0.399,
    "talent": -0.811,
@@ -2798,8 +2798,8 @@
    "rank": 134,
    "team": "Sam Houston",
    "conference": "Conference USA",
-   "power": 0.141312,
-   "vs_average": 0.088392,
+   "power": 0.140735,
+   "vs_average": 0.087947,
    "O": -1.679,
    "D": -1.143,
    "talent": -1.134,
@@ -2819,8 +2819,8 @@
    "rank": 135,
    "team": "Northern Illinois",
    "conference": "Mountain West",
-   "power": 0.128048,
-   "vs_average": 0.078351,
+   "power": 0.128055,
+   "vs_average": 0.078357,
    "O": -1.309,
    "D": -1.55,
    "talent": -1.176,
@@ -2840,8 +2840,8 @@
    "rank": 136,
    "team": "Sacramento State",
    "conference": "Mid-American",
-   "power": 0.119052,
-   "vs_average": 0.071817,
+   "power": 0.119068,
+   "vs_average": 0.071829,
    "O": -1.578,
    "D": -1.489,
    "talent": -1.255,
@@ -2861,8 +2861,8 @@
    "rank": 137,
    "team": "Kent State",
    "conference": "Mid-American",
-   "power": 0.106799,
-   "vs_average": 0.063034,
+   "power": 0.106818,
+   "vs_average": 0.063048,
    "O": -1.798,
    "D": -1.159,
    "talent": -1.271,
@@ -2882,8 +2882,8 @@
    "rank": 138,
    "team": "UTEP",
    "conference": "Mountain West",
-   "power": 0.077095,
-   "vs_average": 0.043386,
+   "power": 0.07711,
+   "vs_average": 0.043395,
    "O": -1.552,
    "D": -0.206,
    "talent": -0.651,
@@ -13763,62 +13763,62 @@
    "teams": [
     {
      "team": "Georgia",
-     "power": 0.962577,
-     "vs_average": 0.982246,
+     "power": 0.962573,
+     "vs_average": 0.982244,
      "rank": 1
     },
     {
      "team": "Notre Dame",
-     "power": 0.942941,
-     "vs_average": 0.971852,
+     "power": 0.942936,
+     "vs_average": 0.971848,
      "rank": 2
     },
     {
      "team": "Wake Forest",
-     "power": 0.893341,
-     "vs_average": 0.940392,
+     "power": 0.893332,
+     "vs_average": 0.940385,
      "rank": 3
     },
     {
      "team": "Miami",
-     "power": 0.891559,
-     "vs_average": 0.938899,
+     "power": 0.891548,
+     "vs_average": 0.938891,
      "rank": 4
     },
     {
      "team": "LSU",
-     "power": 0.887318,
-     "vs_average": 0.935883,
+     "power": 0.887317,
+     "vs_average": 0.935881,
      "rank": 5
     },
     {
      "team": "Texas",
-     "power": 0.874521,
-     "vs_average": 0.926134,
+     "power": 0.874525,
+     "vs_average": 0.926138,
      "rank": 6
     },
     {
      "team": "Tennessee",
-     "power": 0.87123,
-     "vs_average": 0.923798,
+     "power": 0.871232,
+     "vs_average": 0.9238,
      "rank": 7
     },
     {
      "team": "Ohio State",
-     "power": 0.869885,
-     "vs_average": 0.922476,
+     "power": 0.869877,
+     "vs_average": 0.92247,
      "rank": 8
     },
     {
      "team": "Alabama",
-     "power": 0.863052,
-     "vs_average": 0.917301,
+     "power": 0.863049,
+     "vs_average": 0.917299,
      "rank": 9
     },
     {
      "team": "Utah",
-     "power": 0.838368,
-     "vs_average": 0.89687,
+     "power": 0.838361,
+     "vs_average": 0.896864,
      "rank": 10
     },
     {
@@ -13829,764 +13829,764 @@
     },
     {
      "team": "USC",
-     "power": 0.83334,
-     "vs_average": 0.892461,
+     "power": 0.833331,
+     "vs_average": 0.892454,
      "rank": 12
     },
     {
      "team": "Iowa",
-     "power": 0.817562,
-     "vs_average": 0.87829,
+     "power": 0.817563,
+     "vs_average": 0.878291,
      "rank": 13
     },
     {
      "team": "Texas Tech",
-     "power": 0.813886,
-     "vs_average": 0.874659,
+     "power": 0.813888,
+     "vs_average": 0.874661,
      "rank": 14
     },
     {
      "team": "Ole Miss",
-     "power": 0.804256,
-     "vs_average": 0.865526,
+     "power": 0.80425,
+     "vs_average": 0.865522,
      "rank": 15
     },
     {
      "team": "Oregon",
-     "power": 0.803853,
-     "vs_average": 0.864971,
+     "power": 0.803856,
+     "vs_average": 0.864975,
      "rank": 16
     },
     {
      "team": "BYU",
-     "power": 0.802306,
-     "vs_average": 0.8638,
+     "power": 0.802301,
+     "vs_average": 0.863796,
      "rank": 17
     },
     {
      "team": "Oklahoma",
-     "power": 0.792476,
-     "vs_average": 0.85403,
+     "power": 0.792485,
+     "vs_average": 0.85404,
      "rank": 18
     },
     {
      "team": "Louisville",
-     "power": 0.790245,
-     "vs_average": 0.852028,
+     "power": 0.790238,
+     "vs_average": 0.852022,
      "rank": 19
     },
     {
      "team": "Auburn",
-     "power": 0.778752,
-     "vs_average": 0.840351,
+     "power": 0.778757,
+     "vs_average": 0.840357,
      "rank": 20
     },
     {
      "team": "Florida",
-     "power": 0.746982,
-     "vs_average": 0.806623,
+     "power": 0.746981,
+     "vs_average": 0.806624,
      "rank": 21
     },
     {
      "team": "Wisconsin",
-     "power": 0.722863,
-     "vs_average": 0.779652,
+     "power": 0.722868,
+     "vs_average": 0.77966,
      "rank": 22
     },
     {
      "team": "Nebraska",
-     "power": 0.717471,
-     "vs_average": 0.773448,
+     "power": 0.71747,
+     "vs_average": 0.77345,
      "rank": 23
     },
     {
      "team": "Missouri",
-     "power": 0.704766,
-     "vs_average": 0.75851,
+     "power": 0.704774,
+     "vs_average": 0.758522,
      "rank": 24
     },
     {
      "team": "Liberty",
-     "power": 0.70466,
-     "vs_average": 0.758109,
+     "power": 0.704642,
+     "vs_average": 0.75809,
      "rank": 25
     },
     {
      "team": "Arizona",
-     "power": 0.703074,
-     "vs_average": 0.756507,
+     "power": 0.70307,
+     "vs_average": 0.756504,
      "rank": 26
     },
     {
      "team": "Boise State",
-     "power": 0.696339,
-     "vs_average": 0.748343,
+     "power": 0.696319,
+     "vs_average": 0.748321,
      "rank": 27
     },
     {
      "team": "Texas A&M",
-     "power": 0.695306,
-     "vs_average": 0.747099,
+     "power": 0.695322,
+     "vs_average": 0.74712,
      "rank": 28
     },
     {
      "team": "Houston",
-     "power": 0.685211,
-     "vs_average": 0.734994,
+     "power": 0.685192,
+     "vs_average": 0.734974,
      "rank": 29
     },
     {
      "team": "Oregon State",
-     "power": 0.681509,
-     "vs_average": 0.73029,
+     "power": 0.681493,
+     "vs_average": 0.730273,
      "rank": 30
     },
     {
      "team": "Georgia Southern",
-     "power": 0.676968,
-     "vs_average": 0.724543,
+     "power": 0.676965,
+     "vs_average": 0.724544,
      "rank": 31
     },
     {
      "team": "Kansas",
-     "power": 0.671021,
-     "vs_average": 0.717563,
+     "power": 0.671023,
+     "vs_average": 0.717568,
      "rank": 32
     },
     {
      "team": "Penn State",
-     "power": 0.670582,
-     "vs_average": 0.717076,
+     "power": 0.670585,
+     "vs_average": 0.717083,
      "rank": 33
     },
     {
      "team": "Washington",
-     "power": 0.667802,
-     "vs_average": 0.713626,
+     "power": 0.667809,
+     "vs_average": 0.713638,
      "rank": 34
     },
     {
      "team": "Texas State",
-     "power": 0.66753,
-     "vs_average": 0.713129,
+     "power": 0.667518,
+     "vs_average": 0.713118,
      "rank": 35
     },
     {
      "team": "James Madison",
-     "power": 0.663033,
-     "vs_average": 0.707335,
+     "power": 0.663022,
+     "vs_average": 0.707325,
      "rank": 36
     },
     {
      "team": "North Carolina",
-     "power": 0.661658,
-     "vs_average": 0.70584,
+     "power": 0.66165,
+     "vs_average": 0.705833,
      "rank": 37
     },
     {
      "team": "South Carolina",
-     "power": 0.655284,
-     "vs_average": 0.697934,
+     "power": 0.655287,
+     "vs_average": 0.697942,
      "rank": 38
     },
     {
      "team": "Kentucky",
-     "power": 0.653871,
+     "power": 0.653868,
      "vs_average": 0.696134,
      "rank": 39
     },
     {
      "team": "Duke",
-     "power": 0.645486,
-     "vs_average": 0.685382,
+     "power": 0.645492,
+     "vs_average": 0.685394,
      "rank": 40
     },
     {
      "team": "Northwestern",
-     "power": 0.642552,
-     "vs_average": 0.681659,
+     "power": 0.642545,
+     "vs_average": 0.681654,
      "rank": 41
     },
     {
      "team": "Baylor",
-     "power": 0.641799,
-     "vs_average": 0.680664,
+     "power": 0.641811,
+     "vs_average": 0.680683,
      "rank": 42
     },
     {
      "team": "New Mexico",
      "power": 0.638765,
-     "vs_average": 0.676453,
+     "vs_average": 0.676457,
      "rank": 43
     },
     {
      "team": "Virginia",
-     "power": 0.613265,
-     "vs_average": 0.643596,
+     "power": 0.613269,
+     "vs_average": 0.643606,
      "rank": 44
     },
     {
      "team": "Oklahoma State",
-     "power": 0.608972,
-     "vs_average": 0.637858,
+     "power": 0.608955,
+     "vs_average": 0.63784,
      "rank": 45
     },
     {
      "team": "SMU",
-     "power": 0.607603,
-     "vs_average": 0.636223,
+     "power": 0.607595,
+     "vs_average": 0.636217,
      "rank": 46
     },
     {
      "team": "UCLA",
-     "power": 0.605888,
-     "vs_average": 0.633893,
+     "power": 0.605893,
+     "vs_average": 0.633905,
      "rank": 47
     },
     {
      "team": "TCU",
-     "power": 0.599845,
-     "vs_average": 0.625842,
+     "power": 0.599856,
+     "vs_average": 0.625861,
      "rank": 48
     },
     {
      "team": "Louisiana Tech",
-     "power": 0.598895,
-     "vs_average": 0.624242,
+     "power": 0.598896,
+     "vs_average": 0.624249,
      "rank": 49
     },
     {
      "team": "Clemson",
-     "power": 0.583603,
-     "vs_average": 0.604324,
+     "power": 0.583627,
+     "vs_average": 0.604362,
      "rank": 50
     },
     {
      "team": "Toledo",
-     "power": 0.574116,
-     "vs_average": 0.590995,
+     "power": 0.574115,
+     "vs_average": 0.591,
      "rank": 51
     },
     {
      "team": "Tulsa",
-     "power": 0.566623,
+     "power": 0.566619,
      "vs_average": 0.58102,
      "rank": 52
     },
     {
      "team": "Arizona State",
-     "power": 0.548583,
-     "vs_average": 0.557002,
+     "power": 0.548589,
+     "vs_average": 0.557016,
      "rank": 53
     },
     {
      "team": "Memphis",
-     "power": 0.547708,
-     "vs_average": 0.555554,
+     "power": 0.547693,
+     "vs_average": 0.555539,
      "rank": 54
     },
     {
      "team": "Jacksonville State",
-     "power": 0.543956,
-     "vs_average": 0.550253,
+     "power": 0.543949,
+     "vs_average": 0.550249,
      "rank": 55
     },
     {
      "team": "Vanderbilt",
-     "power": 0.541741,
-     "vs_average": 0.548021,
+     "power": 0.54176,
+     "vs_average": 0.548051,
      "rank": 56
     },
     {
      "team": "North Texas",
-     "power": 0.535694,
-     "vs_average": 0.539147,
+     "power": 0.535676,
+     "vs_average": 0.539129,
      "rank": 57
     },
     {
      "team": "UTSA",
-     "power": 0.531883,
-     "vs_average": 0.534119,
+     "power": 0.531882,
+     "vs_average": 0.534123,
      "rank": 58
     },
     {
      "team": "Air Force",
-     "power": 0.530442,
-     "vs_average": 0.531915,
+     "power": 0.530424,
+     "vs_average": 0.531897,
      "rank": 59
     },
     {
      "team": "Maryland",
-     "power": 0.528856,
-     "vs_average": 0.530269,
+     "power": 0.528864,
+     "vs_average": 0.530286,
      "rank": 60
     },
     {
      "team": "Florida State",
-     "power": 0.525283,
-     "vs_average": 0.525581,
+     "power": 0.525288,
+     "vs_average": 0.525594,
      "rank": 61
     },
     {
      "team": "Colorado",
-     "power": 0.524071,
-     "vs_average": 0.523718,
+     "power": 0.524079,
+     "vs_average": 0.523736,
      "rank": 62
     },
     {
      "team": "Michigan",
-     "power": 0.523683,
-     "vs_average": 0.523566,
+     "power": 0.523705,
+     "vs_average": 0.523601,
      "rank": 63
     },
     {
      "team": "Louisiana",
-     "power": 0.521475,
-     "vs_average": 0.519755,
+     "power": 0.521469,
+     "vs_average": 0.519754,
      "rank": 64
     },
     {
      "team": "Arkansas",
-     "power": 0.51638,
-     "vs_average": 0.513545,
+     "power": 0.516394,
+     "vs_average": 0.51357,
      "rank": 65
     },
     {
      "team": "Army",
-     "power": 0.512825,
-     "vs_average": 0.50824,
+     "power": 0.512812,
+     "vs_average": 0.508228,
      "rank": 66
     },
     {
      "team": "UConn",
-     "power": 0.506705,
-     "vs_average": 0.499744,
+     "power": 0.506698,
+     "vs_average": 0.49974,
      "rank": 67
     },
     {
      "team": "Iowa State",
-     "power": 0.502948,
-     "vs_average": 0.494989,
+     "power": 0.502954,
+     "vs_average": 0.495002,
      "rank": 68
     },
     {
      "team": "South Florida",
-     "power": 0.500887,
-     "vs_average": 0.492044,
+     "power": 0.50089,
+     "vs_average": 0.492054,
      "rank": 69
     },
     {
      "team": "UCF",
-     "power": 0.498663,
-     "vs_average": 0.489251,
+     "power": 0.498669,
+     "vs_average": 0.489265,
      "rank": 70
     },
     {
      "team": "Virginia Tech",
-     "power": 0.496239,
-     "vs_average": 0.486038,
+     "power": 0.496241,
+     "vs_average": 0.486046,
      "rank": 71
     },
     {
      "team": "Illinois",
-     "power": 0.487708,
-     "vs_average": 0.47456,
+     "power": 0.487706,
+     "vs_average": 0.474563,
      "rank": 72
     },
     {
      "team": "Florida Atlantic",
-     "power": 0.485947,
-     "vs_average": 0.471854,
+     "power": 0.48594,
+     "vs_average": 0.47185,
      "rank": 73
     },
     {
      "team": "Navy",
-     "power": 0.485196,
-     "vs_average": 0.470799,
+     "power": 0.485185,
+     "vs_average": 0.47079,
      "rank": 74
     },
     {
      "team": "Cincinnati",
-     "power": 0.478536,
-     "vs_average": 0.462047,
+     "power": 0.478526,
+     "vs_average": 0.462039,
      "rank": 75
     },
     {
      "team": "West Virginia",
-     "power": 0.475603,
-     "vs_average": 0.458066,
+     "power": 0.475602,
+     "vs_average": 0.45807,
      "rank": 76
     },
     {
      "team": "North Dakota State",
-     "power": 0.469389,
-     "vs_average": 0.449337,
+     "power": 0.469398,
+     "vs_average": 0.449354,
      "rank": 77
     },
     {
      "team": "Western Michigan",
-     "power": 0.459641,
-     "vs_average": 0.436549,
+     "power": 0.459639,
+     "vs_average": 0.436552,
      "rank": 78
     },
     {
      "team": "NC State",
-     "power": 0.454581,
-     "vs_average": 0.430114,
+     "power": 0.454584,
+     "vs_average": 0.430123,
      "rank": 79
     },
     {
      "team": "Minnesota",
-     "power": 0.44535,
-     "vs_average": 0.417948,
+     "power": 0.445377,
+     "vs_average": 0.41799,
      "rank": 80
     },
     {
      "team": "Mississippi State",
-     "power": 0.436595,
-     "vs_average": 0.40646,
+     "power": 0.436605,
+     "vs_average": 0.406478,
      "rank": 81
     },
     {
      "team": "Pittsburgh",
-     "power": 0.434722,
-     "vs_average": 0.403848,
+     "power": 0.434736,
+     "vs_average": 0.403872,
      "rank": 82
     },
     {
      "team": "Miami (OH)",
-     "power": 0.421214,
-     "vs_average": 0.38585,
+     "power": 0.421217,
+     "vs_average": 0.38586,
      "rank": 83
     },
     {
      "team": "UNLV",
-     "power": 0.414211,
-     "vs_average": 0.376817,
+     "power": 0.414218,
+     "vs_average": 0.376831,
      "rank": 84
     },
     {
      "team": "Delaware",
-     "power": 0.403155,
-     "vs_average": 0.362687,
+     "power": 0.403154,
+     "vs_average": 0.36269,
      "rank": 85
     },
     {
      "team": "Kansas State",
-     "power": 0.399488,
-     "vs_average": 0.358267,
+     "power": 0.399494,
+     "vs_average": 0.35828,
      "rank": 86
     },
     {
      "team": "Kennesaw State",
-     "power": 0.397471,
-     "vs_average": 0.355438,
+     "power": 0.397476,
+     "vs_average": 0.355449,
      "rank": 87
     },
     {
      "team": "Utah State",
-     "power": 0.39465,
-     "vs_average": 0.351856,
+     "power": 0.394668,
+     "vs_average": 0.351883,
      "rank": 88
     },
     {
      "team": "Fresno State",
-     "power": 0.394354,
-     "vs_average": 0.351454,
+     "power": 0.394362,
+     "vs_average": 0.351469,
      "rank": 89
     },
     {
      "team": "Washington State",
-     "power": 0.391283,
-     "vs_average": 0.347689,
+     "power": 0.391291,
+     "vs_average": 0.347704,
      "rank": 90
     },
     {
      "team": "Ohio",
-     "power": 0.387459,
-     "vs_average": 0.342719,
+     "power": 0.387461,
+     "vs_average": 0.342726,
      "rank": 91
     },
     {
      "team": "Syracuse",
-     "power": 0.387194,
-     "vs_average": 0.342573,
+     "power": 0.387197,
+     "vs_average": 0.342581,
      "rank": 92
     },
     {
      "team": "San Diego State",
-     "power": 0.386819,
-     "vs_average": 0.342075,
+     "power": 0.386839,
+     "vs_average": 0.342105,
      "rank": 93
     },
     {
      "team": "Georgia State",
-     "power": 0.3804,
-     "vs_average": 0.333878,
+     "power": 0.380399,
+     "vs_average": 0.333881,
      "rank": 94
     },
     {
      "team": "Michigan State",
-     "power": 0.3643,
-     "vs_average": 0.314151,
+     "power": 0.364312,
+     "vs_average": 0.31417,
      "rank": 95
     },
     {
      "team": "East Carolina",
-     "power": 0.363733,
-     "vs_average": 0.313329,
+     "power": 0.363752,
+     "vs_average": 0.313356,
      "rank": 96
     },
     {
      "team": "Purdue",
-     "power": 0.359025,
-     "vs_average": 0.307695,
+     "power": 0.359031,
+     "vs_average": 0.307707,
      "rank": 97
     },
     {
      "team": "UAB",
-     "power": 0.344508,
-     "vs_average": 0.290088,
+     "power": 0.344526,
+     "vs_average": 0.290114,
      "rank": 98
     },
     {
      "team": "South Alabama",
      "power": 0.341328,
-     "vs_average": 0.286311,
+     "vs_average": 0.286315,
      "rank": 99
     },
     {
      "team": "Stanford",
-     "power": 0.34122,
-     "vs_average": 0.286258,
+     "power": 0.341228,
+     "vs_average": 0.286271,
      "rank": 100
     },
     {
      "team": "Rutgers",
-     "power": 0.340155,
-     "vs_average": 0.285063,
+     "power": 0.340167,
+     "vs_average": 0.285081,
      "rank": 101
     },
     {
      "team": "Wyoming",
-     "power": 0.339961,
-     "vs_average": 0.284697,
+     "power": 0.339968,
+     "vs_average": 0.284708,
      "rank": 102
     },
     {
      "team": "App State",
-     "power": 0.335355,
-     "vs_average": 0.279225,
+     "power": 0.335366,
+     "vs_average": 0.279242,
      "rank": 103
     },
     {
      "team": "Boston College",
-     "power": 0.331892,
-     "vs_average": 0.275216,
+     "power": 0.331908,
+     "vs_average": 0.275238,
      "rank": 104
     },
     {
      "team": "Tulane",
-     "power": 0.323339,
-     "vs_average": 0.265195,
+     "power": 0.323355,
+     "vs_average": 0.265217,
      "rank": 105
     },
     {
      "team": "Florida International",
-     "power": 0.319709,
-     "vs_average": 0.261037,
+     "power": 0.319713,
+     "vs_average": 0.261046,
      "rank": 106
     },
     {
      "team": "Central Michigan",
-     "power": 0.318716,
-     "vs_average": 0.259876,
+     "power": 0.318726,
+     "vs_average": 0.25989,
      "rank": 107
     },
     {
      "team": "Buffalo",
-     "power": 0.317927,
-     "vs_average": 0.259029,
+     "power": 0.317943,
+     "vs_average": 0.25905,
      "rank": 108
     },
     {
      "team": "Middle Tennessee",
-     "power": 0.312622,
-     "vs_average": 0.252923,
+     "power": 0.312624,
+     "vs_average": 0.252928,
      "rank": 109
     },
     {
      "team": "Georgia Tech",
-     "power": 0.30543,
-     "vs_average": 0.24492,
+     "power": 0.305444,
+     "vs_average": 0.244938,
      "rank": 110
     },
     {
      "team": "Southern Miss",
-     "power": 0.299974,
-     "vs_average": 0.238717,
+     "power": 0.299986,
+     "vs_average": 0.238733,
      "rank": 111
     },
     {
      "team": "Marshall",
-     "power": 0.296528,
-     "vs_average": 0.234868,
+     "power": 0.296541,
+     "vs_average": 0.234885,
      "rank": 112
     },
     {
      "team": "Arkansas State",
-     "power": 0.294003,
-     "vs_average": 0.232083,
+     "power": 0.294005,
+     "vs_average": 0.232086,
      "rank": 113
     },
     {
      "team": "Nevada",
-     "power": 0.292707,
-     "vs_average": 0.23066,
+     "power": 0.292727,
+     "vs_average": 0.230685,
      "rank": 114
     },
     {
      "team": "Temple",
-     "power": 0.29242,
-     "vs_average": 0.230309,
+     "power": 0.292424,
+     "vs_average": 0.230316,
      "rank": 115
     },
     {
      "team": "California",
-     "power": 0.27273,
-     "vs_average": 0.209072,
+     "power": 0.272748,
+     "vs_average": 0.209092,
      "rank": 116
     },
     {
      "team": "Western Kentucky",
-     "power": 0.266801,
-     "vs_average": 0.202795,
+     "power": 0.266811,
+     "vs_average": 0.202807,
      "rank": 117
     },
     {
      "team": "San Jos\u00e9 State",
-     "power": 0.265817,
-     "vs_average": 0.201839,
+     "power": 0.265835,
+     "vs_average": 0.20186,
      "rank": 118
     },
     {
      "team": "Hawai'i",
-     "power": 0.263537,
-     "vs_average": 0.199418,
+     "power": 0.26355,
+     "vs_average": 0.199433,
      "rank": 119
     },
     {
      "team": "Rice",
-     "power": 0.245455,
-     "vs_average": 0.180938,
+     "power": 0.245462,
+     "vs_average": 0.180945,
      "rank": 120
     },
     {
      "team": "New Mexico State",
-     "power": 0.243954,
-     "vs_average": 0.179467,
+     "power": 0.243968,
+     "vs_average": 0.179482,
      "rank": 121
     },
     {
      "team": "Coastal Carolina",
-     "power": 0.233,
-     "vs_average": 0.16864,
+     "power": 0.233016,
+     "vs_average": 0.168657,
      "rank": 122
     },
     {
      "team": "Missouri State",
-     "power": 0.221611,
-     "vs_average": 0.157613,
+     "power": 0.221622,
+     "vs_average": 0.157624,
      "rank": 123
     },
     {
      "team": "Old Dominion",
-     "power": 0.218265,
-     "vs_average": 0.154427,
+     "power": 0.218294,
+     "vs_average": 0.154455,
      "rank": 124
     },
     {
      "team": "UL Monroe",
-     "power": 0.213526,
-     "vs_average": 0.150015,
+     "power": 0.213537,
+     "vs_average": 0.150026,
      "rank": 125
     },
     {
      "team": "Eastern Michigan",
-     "power": 0.193828,
-     "vs_average": 0.132033,
+     "power": 0.193844,
+     "vs_average": 0.132047,
      "rank": 126
     },
     {
      "team": "Troy",
-     "power": 0.185806,
-     "vs_average": 0.124898,
+     "power": 0.185827,
+     "vs_average": 0.124916,
      "rank": 127
     },
     {
      "team": "Ball State",
-     "power": 0.181885,
-     "vs_average": 0.121684,
+     "power": 0.181897,
+     "vs_average": 0.121694,
      "rank": 128
     },
     {
      "team": "Massachusetts",
-     "power": 0.170504,
-     "vs_average": 0.112087,
+     "power": 0.170516,
+     "vs_average": 0.112096,
      "rank": 129
     },
     {
      "team": "Charlotte",
-     "power": 0.169252,
-     "vs_average": 0.110771,
+     "power": 0.169273,
+     "vs_average": 0.110787,
      "rank": 130
     },
     {
      "team": "Akron",
-     "power": 0.165666,
-     "vs_average": 0.107817,
+     "power": 0.165676,
+     "vs_average": 0.107824,
      "rank": 131
     },
     {
      "team": "Colorado State",
-     "power": 0.165204,
-     "vs_average": 0.107351,
+     "power": 0.165203,
+     "vs_average": 0.107349,
      "rank": 132
     },
     {
      "team": "Bowling Green",
-     "power": 0.165094,
-     "vs_average": 0.107394,
+     "power": 0.165114,
+     "vs_average": 0.107409,
      "rank": 133
     },
     {
      "team": "Sam Houston",
-     "power": 0.141436,
-     "vs_average": 0.088393,
+     "power": 0.140867,
+     "vs_average": 0.087951,
      "rank": 134
     },
     {
      "team": "Northern Illinois",
-     "power": 0.127873,
-     "vs_average": 0.078138,
+     "power": 0.127884,
+     "vs_average": 0.078144,
      "rank": 135
     },
     {
      "team": "Sacramento State",
-     "power": 0.119231,
-     "vs_average": 0.071871,
+     "power": 0.11925,
+     "vs_average": 0.071883,
      "rank": 136
     },
     {
      "team": "Kent State",
-     "power": 0.106836,
-     "vs_average": 0.062995,
+     "power": 0.106857,
+     "vs_average": 0.063008,
      "rank": 137
     },
     {
      "team": "UTEP",
-     "power": 0.077308,
-     "vs_average": 0.043478,
+     "power": 0.077325,
+     "vs_average": 0.043487,
      "rank": 138
     }
    ]
@@ -14598,68 +14598,68 @@
    "teams": [
     {
      "team": "Georgia",
-     "power": 0.961313,
-     "vs_average": 0.981526,
+     "power": 0.96131,
+     "vs_average": 0.981523,
      "rank": 1
     },
     {
      "team": "Notre Dame",
-     "power": 0.94341,
-     "vs_average": 0.972009,
+     "power": 0.943404,
+     "vs_average": 0.972005,
      "rank": 2
     },
     {
      "team": "Wake Forest",
-     "power": 0.894313,
-     "vs_average": 0.940935,
+     "power": 0.894303,
+     "vs_average": 0.940927,
      "rank": 3
     },
     {
      "team": "Miami",
-     "power": 0.890652,
-     "vs_average": 0.938097,
+     "power": 0.890641,
+     "vs_average": 0.938089,
      "rank": 4
     },
     {
      "team": "LSU",
-     "power": 0.887483,
-     "vs_average": 0.935851,
+     "power": 0.887481,
+     "vs_average": 0.93585,
      "rank": 5
     },
     {
      "team": "Texas",
-     "power": 0.872395,
-     "vs_average": 0.924339,
+     "power": 0.872401,
+     "vs_average": 0.924343,
      "rank": 6
     },
     {
      "team": "Tennessee",
-     "power": 0.871479,
-     "vs_average": 0.923835,
+     "power": 0.871482,
+     "vs_average": 0.923837,
      "rank": 7
     },
     {
      "team": "Ohio State",
-     "power": 0.870258,
-     "vs_average": 0.922611,
+     "power": 0.87025,
+     "vs_average": 0.922605,
      "rank": 8
     },
     {
      "team": "Alabama",
-     "power": 0.863496,
-     "vs_average": 0.917499,
+     "power": 0.863493,
+     "vs_average": 0.917496,
      "rank": 9
     },
     {
      "team": "Utah",
-     "power": 0.834393,
-     "vs_average": 0.893243,
+     "power": 0.834386,
+     "vs_average": 0.893237,
      "rank": 10
     },
     {
      "team": "USC",
-     "power": 0.833961,
-     "vs_average": 0.892855,
+     "power": 0.833951,
+     "vs_average": 0.892847,
      "rank": 11
     },
     {
@@ -14676,759 +14676,1594 @@
     },
     {
      "team": "Texas Tech",
-     "power": 0.811868,
-     "vs_average": 0.872625,
+     "power": 0.81187,
+     "vs_average": 0.872628,
      "rank": 14
     },
     {
      "team": "Ole Miss",
-     "power": 0.804413,
-     "vs_average": 0.865539,
+     "power": 0.804407,
+     "vs_average": 0.865534,
      "rank": 15
     },
     {
      "team": "Oregon",
-     "power": 0.804118,
-     "vs_average": 0.865088,
+     "power": 0.80412,
+     "vs_average": 0.865091,
      "rank": 16
     },
     {
      "team": "BYU",
-     "power": 0.802864,
-     "vs_average": 0.864201,
+     "power": 0.802857,
+     "vs_average": 0.864196,
      "rank": 17
     },
     {
      "team": "Oklahoma",
-     "power": 0.791986,
-     "vs_average": 0.853417,
+     "power": 0.791996,
+     "vs_average": 0.853428,
      "rank": 18
     },
     {
      "team": "Louisville",
-     "power": 0.791015,
-     "vs_average": 0.852667,
+     "power": 0.791008,
+     "vs_average": 0.85266,
      "rank": 19
     },
     {
      "team": "Auburn",
-     "power": 0.778953,
-     "vs_average": 0.84044,
+     "power": 0.778957,
+     "vs_average": 0.840446,
      "rank": 20
     },
     {
      "team": "Florida",
-     "power": 0.746921,
+     "power": 0.746919,
      "vs_average": 0.806477,
      "rank": 21
     },
     {
      "team": "Wisconsin",
-     "power": 0.723377,
-     "vs_average": 0.780195,
+     "power": 0.723381,
+     "vs_average": 0.780203,
      "rank": 22
     },
     {
      "team": "Nebraska",
-     "power": 0.71786,
-     "vs_average": 0.77386,
+     "power": 0.717858,
+     "vs_average": 0.773861,
      "rank": 23
     },
     {
      "team": "Missouri",
-     "power": 0.70445,
-     "vs_average": 0.758118,
+     "power": 0.704457,
+     "vs_average": 0.758129,
      "rank": 24
     },
     {
      "team": "Arizona",
-     "power": 0.703726,
-     "vs_average": 0.757263,
+     "power": 0.703721,
+     "vs_average": 0.75726,
      "rank": 25
     },
     {
      "team": "Liberty",
-     "power": 0.697545,
-     "vs_average": 0.749619,
+     "power": 0.697526,
+     "vs_average": 0.7496,
      "rank": 26
     },
     {
      "team": "Boise State",
-     "power": 0.695748,
-     "vs_average": 0.747629,
+     "power": 0.695728,
+     "vs_average": 0.747607,
      "rank": 27
     },
     {
      "team": "Texas A&M",
-     "power": 0.695099,
-     "vs_average": 0.746847,
+     "power": 0.695115,
+     "vs_average": 0.746869,
      "rank": 28
     },
     {
      "team": "Houston",
-     "power": 0.686855,
-     "vs_average": 0.737004,
+     "power": 0.686833,
+     "vs_average": 0.736981,
      "rank": 29
     },
     {
      "team": "Georgia Southern",
-     "power": 0.684799,
-     "vs_average": 0.734167,
+     "power": 0.684795,
+     "vs_average": 0.734164,
      "rank": 30
     },
     {
      "team": "Oregon State",
-     "power": 0.682271,
-     "vs_average": 0.73124,
+     "power": 0.682252,
+     "vs_average": 0.731221,
      "rank": 31
     },
     {
      "team": "Kansas",
-     "power": 0.671322,
-     "vs_average": 0.71797,
+     "power": 0.671323,
+     "vs_average": 0.717975,
      "rank": 32
     },
     {
      "team": "Penn State",
-     "power": 0.670873,
-     "vs_average": 0.717472,
+     "power": 0.670875,
+     "vs_average": 0.717478,
      "rank": 33
     },
     {
      "team": "Washington",
-     "power": 0.667998,
-     "vs_average": 0.71391,
+     "power": 0.668004,
+     "vs_average": 0.713921,
      "rank": 34
     },
     {
      "team": "Texas State",
-     "power": 0.666884,
-     "vs_average": 0.712365,
+     "power": 0.66687,
+     "vs_average": 0.712351,
      "rank": 35
     },
     {
      "team": "James Madison",
-     "power": 0.663986,
-     "vs_average": 0.708576,
+     "power": 0.663973,
+     "vs_average": 0.708564,
      "rank": 36
     },
     {
      "team": "North Carolina",
-     "power": 0.662129,
-     "vs_average": 0.706481,
+     "power": 0.66212,
+     "vs_average": 0.706473,
      "rank": 37
     },
     {
      "team": "South Carolina",
-     "power": 0.655478,
-     "vs_average": 0.69824,
+     "power": 0.65548,
+     "vs_average": 0.698247,
      "rank": 38
     },
     {
      "team": "Kentucky",
-     "power": 0.654612,
+     "power": 0.654608,
      "vs_average": 0.697132,
      "rank": 39
     },
     {
      "team": "Duke",
-     "power": 0.645565,
-     "vs_average": 0.685559,
+     "power": 0.645571,
+     "vs_average": 0.68557,
      "rank": 40
     },
     {
      "team": "Northwestern",
-     "power": 0.643008,
-     "vs_average": 0.682325,
+     "power": 0.643,
+     "vs_average": 0.682318,
      "rank": 41
     },
     {
      "team": "Baylor",
-     "power": 0.641797,
-     "vs_average": 0.680745,
+     "power": 0.641809,
+     "vs_average": 0.680764,
      "rank": 42
     },
     {
      "team": "New Mexico",
-     "power": 0.626312,
-     "vs_average": 0.660436,
+     "power": 0.626315,
+     "vs_average": 0.660444,
      "rank": 43
     },
     {
      "team": "Virginia",
-     "power": 0.613607,
-     "vs_average": 0.644173,
+     "power": 0.61361,
+     "vs_average": 0.644182,
      "rank": 44
     },
     {
      "team": "Oklahoma State",
-     "power": 0.610216,
-     "vs_average": 0.639631,
+     "power": 0.610197,
+     "vs_average": 0.63961,
      "rank": 45
     },
     {
      "team": "SMU",
-     "power": 0.608324,
-     "vs_average": 0.63731,
+     "power": 0.608315,
+     "vs_average": 0.637303,
      "rank": 46
     },
     {
      "team": "UCLA",
-     "power": 0.604677,
-     "vs_average": 0.632434,
+     "power": 0.604684,
+     "vs_average": 0.632448,
      "rank": 47
     },
     {
      "team": "TCU",
-     "power": 0.599909,
-     "vs_average": 0.626074,
+     "power": 0.599919,
+     "vs_average": 0.626093,
      "rank": 48
     },
     {
      "team": "Louisiana Tech",
-     "power": 0.591175,
-     "vs_average": 0.61413,
+     "power": 0.591176,
+     "vs_average": 0.614137,
      "rank": 49
     },
     {
      "team": "Clemson",
-     "power": 0.583919,
-     "vs_average": 0.604919,
+     "power": 0.583943,
+     "vs_average": 0.604957,
      "rank": 50
     },
     {
      "team": "Toledo",
-     "power": 0.575987,
-     "vs_average": 0.593691,
+     "power": 0.575986,
+     "vs_average": 0.593695,
      "rank": 51
     },
     {
      "team": "Tulsa",
-     "power": 0.567471,
-     "vs_average": 0.582356,
+     "power": 0.567466,
+     "vs_average": 0.582355,
      "rank": 52
     },
     {
      "team": "Jacksonville State",
-     "power": 0.552042,
-     "vs_average": 0.561411,
+     "power": 0.552034,
+     "vs_average": 0.561405,
      "rank": 53
     },
     {
      "team": "Memphis",
-     "power": 0.549137,
-     "vs_average": 0.557705,
+     "power": 0.54912,
+     "vs_average": 0.557688,
      "rank": 54
     },
     {
      "team": "Arizona State",
-     "power": 0.549042,
-     "vs_average": 0.557841,
+     "power": 0.549048,
+     "vs_average": 0.557855,
      "rank": 55
     },
     {
      "team": "Vanderbilt",
-     "power": 0.541387,
-     "vs_average": 0.547767,
+     "power": 0.541406,
+     "vs_average": 0.547798,
      "rank": 56
     },
     {
      "team": "North Texas",
-     "power": 0.535911,
-     "vs_average": 0.539674,
+     "power": 0.535893,
+     "vs_average": 0.539655,
      "rank": 57
     },
     {
      "team": "UTSA",
-     "power": 0.531911,
-     "vs_average": 0.534394,
+     "power": 0.53191,
+     "vs_average": 0.534399,
      "rank": 58
     },
     {
      "team": "Air Force",
-     "power": 0.531868,
-     "vs_average": 0.534086,
+     "power": 0.531849,
+     "vs_average": 0.534065,
      "rank": 59
     },
     {
      "team": "Maryland",
-     "power": 0.529256,
-     "vs_average": 0.531051,
+     "power": 0.529263,
+     "vs_average": 0.531067,
      "rank": 60
     },
     {
      "team": "Florida State",
-     "power": 0.525424,
-     "vs_average": 0.526016,
+     "power": 0.525429,
+     "vs_average": 0.526029,
      "rank": 61
     },
     {
      "team": "Colorado",
-     "power": 0.52422,
-     "vs_average": 0.524165,
+     "power": 0.524228,
+     "vs_average": 0.524182,
      "rank": 62
     },
     {
      "team": "Michigan",
-     "power": 0.52333,
-     "vs_average": 0.523332,
+     "power": 0.523352,
+     "vs_average": 0.523368,
      "rank": 63
     },
     {
      "team": "Louisiana",
-     "power": 0.52165,
-     "vs_average": 0.52024,
+     "power": 0.521644,
+     "vs_average": 0.520237,
      "rank": 64
     },
     {
      "team": "Army",
-     "power": 0.519977,
-     "vs_average": 0.518184,
+     "power": 0.520017,
+     "vs_average": 0.518244,
      "rank": 65
     },
     {
      "team": "Arkansas",
-     "power": 0.515288,
-     "vs_average": 0.512318,
+     "power": 0.515303,
+     "vs_average": 0.512345,
      "rank": 66
     },
     {
      "team": "UConn",
-     "power": 0.507503,
-     "vs_average": 0.501083,
+     "power": 0.507494,
+     "vs_average": 0.501078,
      "rank": 67
     },
     {
      "team": "Iowa State",
-     "power": 0.503115,
-     "vs_average": 0.495479,
+     "power": 0.50312,
+     "vs_average": 0.495491,
      "rank": 68
     },
     {
      "team": "South Florida",
-     "power": 0.501954,
-     "vs_average": 0.493752,
+     "power": 0.501957,
+     "vs_average": 0.493762,
      "rank": 69
     },
     {
      "team": "UCF",
-     "power": 0.498947,
-     "vs_average": 0.489902,
+     "power": 0.498953,
+     "vs_average": 0.489916,
      "rank": 70
     },
     {
      "team": "Virginia Tech",
-     "power": 0.496452,
-     "vs_average": 0.486595,
+     "power": 0.496453,
+     "vs_average": 0.486602,
      "rank": 71
     },
     {
      "team": "Illinois",
-     "power": 0.488355,
-     "vs_average": 0.475708,
+     "power": 0.488352,
+     "vs_average": 0.47571,
      "rank": 72
     },
     {
      "team": "Florida Atlantic",
-     "power": 0.487052,
-     "vs_average": 0.473619,
+     "power": 0.487043,
+     "vs_average": 0.473613,
      "rank": 73
     },
     {
      "team": "Navy",
-     "power": 0.485201,
-     "vs_average": 0.471081,
+     "power": 0.485187,
+     "vs_average": 0.471068,
      "rank": 74
     },
     {
      "team": "Cincinnati",
-     "power": 0.479182,
-     "vs_average": 0.463196,
+     "power": 0.479171,
+     "vs_average": 0.463187,
      "rank": 75
     },
     {
      "team": "West Virginia",
-     "power": 0.476111,
-     "vs_average": 0.459031,
+     "power": 0.476109,
+     "vs_average": 0.459034,
      "rank": 76
     },
     {
      "team": "North Dakota State",
-     "power": 0.464687,
-     "vs_average": 0.443345,
+     "power": 0.464697,
+     "vs_average": 0.443365,
      "rank": 77
     },
     {
      "team": "Western Michigan",
-     "power": 0.458938,
-     "vs_average": 0.435903,
+     "power": 0.458936,
+     "vs_average": 0.435906,
      "rank": 78
     },
     {
      "team": "NC State",
-     "power": 0.455008,
-     "vs_average": 0.430973,
+     "power": 0.45501,
+     "vs_average": 0.430981,
+     "rank": 79
+    },
+    {
+     "team": "Minnesota",
+     "power": 0.444829,
+     "vs_average": 0.41756,
+     "rank": 80
+    },
+    {
+     "team": "Mississippi State",
+     "power": 0.436384,
+     "vs_average": 0.406486,
+     "rank": 81
+    },
+    {
+     "team": "Pittsburgh",
+     "power": 0.434657,
+     "vs_average": 0.404067,
+     "rank": 82
+    },
+    {
+     "team": "Miami (OH)",
+     "power": 0.421328,
+     "vs_average": 0.386303,
+     "rank": 83
+    },
+    {
+     "team": "UNLV",
+     "power": 0.413769,
+     "vs_average": 0.376551,
+     "rank": 84
+    },
+    {
+     "team": "Delaware",
+     "power": 0.403616,
+     "vs_average": 0.363579,
+     "rank": 85
+    },
+    {
+     "team": "Kansas State",
+     "power": 0.399907,
+     "vs_average": 0.359104,
+     "rank": 86
+    },
+    {
+     "team": "Kennesaw State",
+     "power": 0.397673,
+     "vs_average": 0.355997,
+     "rank": 87
+    },
+    {
+     "team": "Fresno State",
+     "power": 0.394296,
+     "vs_average": 0.351683,
+     "rank": 88
+    },
+    {
+     "team": "Utah State",
+     "power": 0.393934,
+     "vs_average": 0.35125,
+     "rank": 89
+    },
+    {
+     "team": "Washington State",
+     "power": 0.391048,
+     "vs_average": 0.347693,
+     "rank": 90
+    },
+    {
+     "team": "San Diego State",
+     "power": 0.389846,
+     "vs_average": 0.346186,
+     "rank": 91
+    },
+    {
+     "team": "Ohio",
+     "power": 0.38813,
+     "vs_average": 0.343863,
+     "rank": 92
+    },
+    {
+     "team": "Syracuse",
+     "power": 0.387667,
+     "vs_average": 0.343469,
+     "rank": 93
+    },
+    {
+     "team": "Georgia State",
+     "power": 0.381739,
+     "vs_average": 0.335847,
+     "rank": 94
+    },
+    {
+     "team": "East Carolina",
+     "power": 0.364667,
+     "vs_average": 0.314766,
+     "rank": 95
+    },
+    {
+     "team": "Michigan State",
+     "power": 0.364233,
+     "vs_average": 0.314363,
+     "rank": 96
+    },
+    {
+     "team": "Purdue",
+     "power": 0.35899,
+     "vs_average": 0.307944,
+     "rank": 97
+    },
+    {
+     "team": "UAB",
+     "power": 0.343801,
+     "vs_average": 0.289527,
+     "rank": 98
+    },
+    {
+     "team": "South Alabama",
+     "power": 0.341596,
+     "vs_average": 0.28691,
+     "rank": 99
+    },
+    {
+     "team": "Stanford",
+     "power": 0.341231,
+     "vs_average": 0.286552,
+     "rank": 100
+    },
+    {
+     "team": "Rutgers",
+     "power": 0.340095,
+     "vs_average": 0.285272,
+     "rank": 101
+    },
+    {
+     "team": "Wyoming",
+     "power": 0.339896,
+     "vs_average": 0.284899,
+     "rank": 102
+    },
+    {
+     "team": "App State",
+     "power": 0.336347,
+     "vs_average": 0.280671,
+     "rank": 103
+    },
+    {
+     "team": "Boston College",
+     "power": 0.331668,
+     "vs_average": 0.275229,
+     "rank": 104
+    },
+    {
+     "team": "Tulane",
+     "power": 0.323496,
+     "vs_average": 0.265646,
+     "rank": 105
+    },
+    {
+     "team": "Florida International",
+     "power": 0.319433,
+     "vs_average": 0.260986,
+     "rank": 106
+    },
+    {
+     "team": "Buffalo",
+     "power": 0.318327,
+     "vs_average": 0.259752,
+     "rank": 107
+    },
+    {
+     "team": "Central Michigan",
+     "power": 0.31795,
+     "vs_average": 0.259262,
+     "rank": 108
+    },
+    {
+     "team": "Middle Tennessee",
+     "power": 0.312918,
+     "vs_average": 0.253521,
+     "rank": 109
+    },
+    {
+     "team": "Georgia Tech",
+     "power": 0.304983,
+     "vs_average": 0.244672,
+     "rank": 110
+    },
+    {
+     "team": "Southern Miss",
+     "power": 0.299776,
+     "vs_average": 0.238747,
+     "rank": 111
+    },
+    {
+     "team": "Marshall",
+     "power": 0.29737,
+     "vs_average": 0.236049,
+     "rank": 112
+    },
+    {
+     "team": "Arkansas State",
+     "power": 0.294038,
+     "vs_average": 0.232366,
+     "rank": 113
+    },
+    {
+     "team": "Temple",
+     "power": 0.293391,
+     "vs_average": 0.231622,
+     "rank": 114
+    },
+    {
+     "team": "Nevada",
+     "power": 0.292255,
+     "vs_average": 0.230408,
+     "rank": 115
+    },
+    {
+     "team": "California",
+     "power": 0.272735,
+     "vs_average": 0.209304,
+     "rank": 116
+    },
+    {
+     "team": "Western Kentucky",
+     "power": 0.266089,
+     "vs_average": 0.202268,
+     "rank": 117
+    },
+    {
+     "team": "San Jos\u00e9 State",
+     "power": 0.265521,
+     "vs_average": 0.201748,
+     "rank": 118
+    },
+    {
+     "team": "Hawai'i",
+     "power": 0.263334,
+     "vs_average": 0.199424,
+     "rank": 119
+    },
+    {
+     "team": "Rice",
+     "power": 0.245922,
+     "vs_average": 0.181607,
+     "rank": 120
+    },
+    {
+     "team": "New Mexico State",
+     "power": 0.243625,
+     "vs_average": 0.179336,
+     "rank": 121
+    },
+    {
+     "team": "Coastal Carolina",
+     "power": 0.233121,
+     "vs_average": 0.168946,
+     "rank": 122
+    },
+    {
+     "team": "Missouri State",
+     "power": 0.221726,
+     "vs_average": 0.157897,
+     "rank": 123
+    },
+    {
+     "team": "Old Dominion",
+     "power": 0.218228,
+     "vs_average": 0.154564,
+     "rank": 124
+    },
+    {
+     "team": "UL Monroe",
+     "power": 0.213373,
+     "vs_average": 0.150039,
+     "rank": 125
+    },
+    {
+     "team": "Eastern Michigan",
+     "power": 0.193762,
+     "vs_average": 0.132121,
+     "rank": 126
+    },
+    {
+     "team": "Troy",
+     "power": 0.185915,
+     "vs_average": 0.125132,
+     "rank": 127
+    },
+    {
+     "team": "Ball State",
+     "power": 0.181161,
+     "vs_average": 0.12119,
+     "rank": 128
+    },
+    {
+     "team": "Massachusetts",
+     "power": 0.170153,
+     "vs_average": 0.111914,
+     "rank": 129
+    },
+    {
+     "team": "Charlotte",
+     "power": 0.169031,
+     "vs_average": 0.110706,
+     "rank": 130
+    },
+    {
+     "team": "Akron",
+     "power": 0.165646,
+     "vs_average": 0.107918,
+     "rank": 131
+    },
+    {
+     "team": "Colorado State",
+     "power": 0.164908,
+     "vs_average": 0.107223,
+     "rank": 132
+    },
+    {
+     "team": "Bowling Green",
+     "power": 0.164649,
+     "vs_average": 0.107142,
+     "rank": 133
+    },
+    {
+     "team": "Sam Houston",
+     "power": 0.14074,
+     "vs_average": 0.087947,
+     "rank": 134
+    },
+    {
+     "team": "Northern Illinois",
+     "power": 0.128059,
+     "vs_average": 0.078357,
+     "rank": 135
+    },
+    {
+     "team": "Sacramento State",
+     "power": 0.119071,
+     "vs_average": 0.071829,
+     "rank": 136
+    },
+    {
+     "team": "Kent State",
+     "power": 0.106821,
+     "vs_average": 0.063048,
+     "rank": 137
+    },
+    {
+     "team": "UTEP",
+     "power": 0.077112,
+     "vs_average": 0.043395,
+     "rank": 138
+    }
+   ]
+  },
+  {
+   "week": 116,
+   "label": "Postseason week 16",
+   "completed_games": 766,
+   "teams": [
+    {
+     "team": "Georgia",
+     "power": 0.961355,
+     "vs_average": 0.981523,
+     "rank": 1
+    },
+    {
+     "team": "Notre Dame",
+     "power": 0.943453,
+     "vs_average": 0.972005,
+     "rank": 2
+    },
+    {
+     "team": "Wake Forest",
+     "power": 0.894331,
+     "vs_average": 0.940927,
+     "rank": 3
+    },
+    {
+     "team": "LSU",
+     "power": 0.887506,
+     "vs_average": 0.93585,
+     "rank": 4
+    },
+    {
+     "team": "Miami",
+     "power": 0.887398,
+     "vs_average": 0.935726,
+     "rank": 5
+    },
+    {
+     "team": "Texas",
+     "power": 0.873133,
+     "vs_average": 0.924931,
+     "rank": 6
+    },
+    {
+     "team": "Ohio State",
+     "power": 0.870266,
+     "vs_average": 0.922605,
+     "rank": 7
+    },
+    {
+     "team": "Tennessee",
+     "power": 0.864187,
+     "vs_average": 0.918115,
+     "rank": 8
+    },
+    {
+     "team": "Alabama",
+     "power": 0.863503,
+     "vs_average": 0.917496,
+     "rank": 9
+    },
+    {
+     "team": "Utah",
+     "power": 0.834376,
+     "vs_average": 0.893237,
+     "rank": 10
+    },
+    {
+     "team": "USC",
+     "power": 0.833942,
+     "vs_average": 0.892847,
+     "rank": 11
+    },
+    {
+     "team": "Iowa",
+     "power": 0.827135,
+     "vs_average": 0.886873,
+     "rank": 12
+    },
+    {
+     "team": "Indiana",
+     "power": 0.821646,
+     "vs_average": 0.88178,
+     "rank": 13
+    },
+    {
+     "team": "Texas Tech",
+     "power": 0.816563,
+     "vs_average": 0.877015,
+     "rank": 14
+    },
+    {
+     "team": "BYU",
+     "power": 0.812545,
+     "vs_average": 0.873412,
+     "rank": 15
+    },
+    {
+     "team": "Ole Miss",
+     "power": 0.804384,
+     "vs_average": 0.865534,
+     "rank": 16
+    },
+    {
+     "team": "Oregon",
+     "power": 0.804098,
+     "vs_average": 0.865091,
+     "rank": 17
+    },
+    {
+     "team": "Oklahoma",
+     "power": 0.791968,
+     "vs_average": 0.853428,
+     "rank": 18
+    },
+    {
+     "team": "Louisville",
+     "power": 0.790977,
+     "vs_average": 0.85266,
+     "rank": 19
+    },
+    {
+     "team": "Auburn",
+     "power": 0.778923,
+     "vs_average": 0.840446,
+     "rank": 20
+    },
+    {
+     "team": "Florida",
+     "power": 0.746877,
+     "vs_average": 0.806477,
+     "rank": 21
+    },
+    {
+     "team": "Wisconsin",
+     "power": 0.723334,
+     "vs_average": 0.780203,
+     "rank": 22
+    },
+    {
+     "team": "Nebraska",
+     "power": 0.717811,
+     "vs_average": 0.773861,
+     "rank": 23
+    },
+    {
+     "team": "Missouri",
+     "power": 0.704409,
+     "vs_average": 0.758129,
+     "rank": 24
+    },
+    {
+     "team": "Arizona",
+     "power": 0.703672,
+     "vs_average": 0.75726,
+     "rank": 25
+    },
+    {
+     "team": "Liberty",
+     "power": 0.697477,
+     "vs_average": 0.7496,
+     "rank": 26
+    },
+    {
+     "team": "Texas A&M",
+     "power": 0.695067,
+     "vs_average": 0.746869,
+     "rank": 27
+    },
+    {
+     "team": "Boise State",
+     "power": 0.694525,
+     "vs_average": 0.746254,
+     "rank": 28
+    },
+    {
+     "team": "Houston",
+     "power": 0.686784,
+     "vs_average": 0.736981,
+     "rank": 29
+    },
+    {
+     "team": "Georgia Southern",
+     "power": 0.684745,
+     "vs_average": 0.734164,
+     "rank": 30
+    },
+    {
+     "team": "Oregon State",
+     "power": 0.682203,
+     "vs_average": 0.731221,
+     "rank": 31
+    },
+    {
+     "team": "Kansas",
+     "power": 0.671273,
+     "vs_average": 0.717975,
+     "rank": 32
+    },
+    {
+     "team": "Penn State",
+     "power": 0.670825,
+     "vs_average": 0.717478,
+     "rank": 33
+    },
+    {
+     "team": "Washington",
+     "power": 0.667954,
+     "vs_average": 0.713921,
+     "rank": 34
+    },
+    {
+     "team": "Texas State",
+     "power": 0.666821,
+     "vs_average": 0.712351,
+     "rank": 35
+    },
+    {
+     "team": "James Madison",
+     "power": 0.663924,
+     "vs_average": 0.708564,
+     "rank": 36
+    },
+    {
+     "team": "North Carolina",
+     "power": 0.662071,
+     "vs_average": 0.706473,
+     "rank": 37
+    },
+    {
+     "team": "South Carolina",
+     "power": 0.655431,
+     "vs_average": 0.698247,
+     "rank": 38
+    },
+    {
+     "team": "Kentucky",
+     "power": 0.654559,
+     "vs_average": 0.697132,
+     "rank": 39
+    },
+    {
+     "team": "Duke",
+     "power": 0.645522,
+     "vs_average": 0.68557,
+     "rank": 40
+    },
+    {
+     "team": "Northwestern",
+     "power": 0.642951,
+     "vs_average": 0.682318,
+     "rank": 41
+    },
+    {
+     "team": "Baylor",
+     "power": 0.641761,
+     "vs_average": 0.680764,
+     "rank": 42
+    },
+    {
+     "team": "New Mexico",
+     "power": 0.626267,
+     "vs_average": 0.660444,
+     "rank": 43
+    },
+    {
+     "team": "Virginia",
+     "power": 0.613564,
+     "vs_average": 0.644182,
+     "rank": 44
+    },
+    {
+     "team": "Oklahoma State",
+     "power": 0.610151,
+     "vs_average": 0.63961,
+     "rank": 45
+    },
+    {
+     "team": "SMU",
+     "power": 0.608268,
+     "vs_average": 0.637303,
+     "rank": 46
+    },
+    {
+     "team": "UCLA",
+     "power": 0.604638,
+     "vs_average": 0.632448,
+     "rank": 47
+    },
+    {
+     "team": "TCU",
+     "power": 0.599874,
+     "vs_average": 0.626093,
+     "rank": 48
+    },
+    {
+     "team": "Louisiana Tech",
+     "power": 0.591132,
+     "vs_average": 0.614137,
+     "rank": 49
+    },
+    {
+     "team": "Clemson",
+     "power": 0.583899,
+     "vs_average": 0.604957,
+     "rank": 50
+    },
+    {
+     "team": "Toledo",
+     "power": 0.575944,
+     "vs_average": 0.593695,
+     "rank": 51
+    },
+    {
+     "team": "Tulsa",
+     "power": 0.567424,
+     "vs_average": 0.582355,
+     "rank": 52
+    },
+    {
+     "team": "Jacksonville State",
+     "power": 0.551994,
+     "vs_average": 0.561405,
+     "rank": 53
+    },
+    {
+     "team": "Memphis",
+     "power": 0.54908,
+     "vs_average": 0.557688,
+     "rank": 54
+    },
+    {
+     "team": "Arizona State",
+     "power": 0.549008,
+     "vs_average": 0.557855,
+     "rank": 55
+    },
+    {
+     "team": "Vanderbilt",
+     "power": 0.541366,
+     "vs_average": 0.547798,
+     "rank": 56
+    },
+    {
+     "team": "North Texas",
+     "power": 0.535855,
+     "vs_average": 0.539655,
+     "rank": 57
+    },
+    {
+     "team": "UTSA",
+     "power": 0.531873,
+     "vs_average": 0.534399,
+     "rank": 58
+    },
+    {
+     "team": "Air Force",
+     "power": 0.531811,
+     "vs_average": 0.534065,
+     "rank": 59
+    },
+    {
+     "team": "Maryland",
+     "power": 0.529226,
+     "vs_average": 0.531067,
+     "rank": 60
+    },
+    {
+     "team": "Florida State",
+     "power": 0.525392,
+     "vs_average": 0.526029,
+     "rank": 61
+    },
+    {
+     "team": "Colorado",
+     "power": 0.524191,
+     "vs_average": 0.524182,
+     "rank": 62
+    },
+    {
+     "team": "Michigan",
+     "power": 0.523315,
+     "vs_average": 0.523368,
+     "rank": 63
+    },
+    {
+     "team": "Louisiana",
+     "power": 0.521608,
+     "vs_average": 0.520237,
+     "rank": 64
+    },
+    {
+     "team": "Army",
+     "power": 0.519981,
+     "vs_average": 0.518244,
+     "rank": 65
+    },
+    {
+     "team": "Arkansas",
+     "power": 0.515267,
+     "vs_average": 0.512345,
+     "rank": 66
+    },
+    {
+     "team": "UConn",
+     "power": 0.507459,
+     "vs_average": 0.501078,
+     "rank": 67
+    },
+    {
+     "team": "Iowa State",
+     "power": 0.503086,
+     "vs_average": 0.495491,
+     "rank": 68
+    },
+    {
+     "team": "South Florida",
+     "power": 0.501923,
+     "vs_average": 0.493762,
+     "rank": 69
+    },
+    {
+     "team": "UCF",
+     "power": 0.498919,
+     "vs_average": 0.489916,
+     "rank": 70
+    },
+    {
+     "team": "Virginia Tech",
+     "power": 0.496419,
+     "vs_average": 0.486602,
+     "rank": 71
+    },
+    {
+     "team": "Illinois",
+     "power": 0.488319,
+     "vs_average": 0.47571,
+     "rank": 72
+    },
+    {
+     "team": "Florida Atlantic",
+     "power": 0.487011,
+     "vs_average": 0.473613,
+     "rank": 73
+    },
+    {
+     "team": "Navy",
+     "power": 0.485155,
+     "vs_average": 0.471068,
+     "rank": 74
+    },
+    {
+     "team": "Cincinnati",
+     "power": 0.479139,
+     "vs_average": 0.463187,
+     "rank": 75
+    },
+    {
+     "team": "West Virginia",
+     "power": 0.476078,
+     "vs_average": 0.459034,
+     "rank": 76
+    },
+    {
+     "team": "North Dakota State",
+     "power": 0.464668,
+     "vs_average": 0.443365,
+     "rank": 77
+    },
+    {
+     "team": "Western Michigan",
+     "power": 0.458907,
+     "vs_average": 0.435906,
+     "rank": 78
+    },
+    {
+     "team": "NC State",
+     "power": 0.454981,
+     "vs_average": 0.430981,
      "rank": 79
     },
     {
      "team": "Minnesota",
      "power": 0.444801,
-     "vs_average": 0.417518,
+     "vs_average": 0.41756,
      "rank": 80
     },
     {
      "team": "Mississippi State",
-     "power": 0.436375,
-     "vs_average": 0.406468,
+     "power": 0.436357,
+     "vs_average": 0.406486,
      "rank": 81
     },
     {
      "team": "Pittsburgh",
-     "power": 0.434643,
-     "vs_average": 0.404043,
+     "power": 0.43463,
+     "vs_average": 0.404067,
      "rank": 82
     },
     {
      "team": "Miami (OH)",
-     "power": 0.421326,
-     "vs_average": 0.386294,
+     "power": 0.421304,
+     "vs_average": 0.386303,
      "rank": 83
     },
     {
      "team": "UNLV",
-     "power": 0.413763,
-     "vs_average": 0.376538,
+     "power": 0.413745,
+     "vs_average": 0.376551,
      "rank": 84
     },
     {
      "team": "Delaware",
-     "power": 0.403618,
-     "vs_average": 0.363577,
+     "power": 0.403592,
+     "vs_average": 0.363579,
      "rank": 85
     },
     {
      "team": "Kansas State",
-     "power": 0.399901,
-     "vs_average": 0.359092,
+     "power": 0.399884,
+     "vs_average": 0.359104,
      "rank": 86
     },
     {
      "team": "Kennesaw State",
-     "power": 0.397669,
-     "vs_average": 0.355986,
+     "power": 0.39765,
+     "vs_average": 0.355997,
      "rank": 87
     },
     {
      "team": "Fresno State",
-     "power": 0.394289,
-     "vs_average": 0.351669,
+     "power": 0.394274,
+     "vs_average": 0.351683,
      "rank": 88
     },
     {
      "team": "Utah State",
-     "power": 0.393916,
-     "vs_average": 0.351223,
+     "power": 0.393912,
+     "vs_average": 0.35125,
      "rank": 89
     },
     {
      "team": "Washington State",
-     "power": 0.39104,
-     "vs_average": 0.347679,
+     "power": 0.391026,
+     "vs_average": 0.347693,
      "rank": 90
     },
     {
      "team": "San Diego State",
-     "power": 0.389826,
-     "vs_average": 0.346155,
+     "power": 0.389824,
+     "vs_average": 0.346186,
      "rank": 91
     },
     {
      "team": "Ohio",
-     "power": 0.388129,
-     "vs_average": 0.343857,
+     "power": 0.388109,
+     "vs_average": 0.343863,
      "rank": 92
     },
     {
      "team": "Syracuse",
-     "power": 0.387664,
-     "vs_average": 0.343461,
+     "power": 0.387645,
+     "vs_average": 0.343469,
      "rank": 93
     },
     {
      "team": "Georgia State",
-     "power": 0.381741,
-     "vs_average": 0.335845,
+     "power": 0.381718,
+     "vs_average": 0.335847,
      "rank": 94
     },
     {
      "team": "East Carolina",
      "power": 0.364648,
-     "vs_average": 0.314739,
+     "vs_average": 0.314766,
      "rank": 95
     },
     {
      "team": "Michigan State",
-     "power": 0.364221,
-     "vs_average": 0.314343,
+     "power": 0.364214,
+     "vs_average": 0.314363,
      "rank": 96
     },
     {
      "team": "Purdue",
-     "power": 0.358985,
-     "vs_average": 0.307933,
+     "power": 0.358971,
+     "vs_average": 0.307944,
      "rank": 97
     },
     {
      "team": "UAB",
-     "power": 0.343782,
-     "vs_average": 0.289501,
+     "power": 0.343783,
+     "vs_average": 0.289527,
      "rank": 98
     },
     {
      "team": "South Alabama",
-     "power": 0.341597,
-     "vs_average": 0.286907,
+     "power": 0.341579,
+     "vs_average": 0.28691,
      "rank": 99
     },
     {
      "team": "Stanford",
-     "power": 0.341224,
-     "vs_average": 0.286539,
+     "power": 0.341214,
+     "vs_average": 0.286552,
      "rank": 100
     },
     {
      "team": "Rutgers",
-     "power": 0.340082,
-     "vs_average": 0.285253,
+     "power": 0.340077,
+     "vs_average": 0.285272,
      "rank": 101
     },
     {
      "team": "Wyoming",
-     "power": 0.33989,
-     "vs_average": 0.284888,
+     "power": 0.339879,
+     "vs_average": 0.284899,
      "rank": 102
     },
     {
      "team": "App State",
-     "power": 0.336336,
-     "vs_average": 0.280654,
+     "power": 0.33633,
+     "vs_average": 0.280671,
      "rank": 103
     },
     {
      "team": "Boston College",
-     "power": 0.331652,
-     "vs_average": 0.275206,
+     "power": 0.331651,
+     "vs_average": 0.275229,
      "rank": 104
     },
     {
      "team": "Tulane",
      "power": 0.32348,
-     "vs_average": 0.265623,
+     "vs_average": 0.265646,
      "rank": 105
     },
     {
      "team": "Florida International",
-     "power": 0.319428,
-     "vs_average": 0.260978,
+     "power": 0.319417,
+     "vs_average": 0.260986,
      "rank": 106
     },
     {
      "team": "Buffalo",
-     "power": 0.31831,
-     "vs_average": 0.259729,
+     "power": 0.318312,
+     "vs_average": 0.259752,
      "rank": 107
     },
     {
      "team": "Central Michigan",
-     "power": 0.317941,
-     "vs_average": 0.259248,
+     "power": 0.317935,
+     "vs_average": 0.259262,
      "rank": 108
     },
     {
      "team": "Middle Tennessee",
-     "power": 0.312917,
-     "vs_average": 0.253517,
+     "power": 0.312903,
+     "vs_average": 0.253521,
      "rank": 109
     },
     {
      "team": "Georgia Tech",
-     "power": 0.30497,
-     "vs_average": 0.244654,
+     "power": 0.304968,
+     "vs_average": 0.244672,
      "rank": 110
     },
     {
      "team": "Southern Miss",
-     "power": 0.299764,
-     "vs_average": 0.238731,
+     "power": 0.299762,
+     "vs_average": 0.238747,
      "rank": 111
     },
     {
      "team": "Marshall",
      "power": 0.297356,
-     "vs_average": 0.236032,
+     "vs_average": 0.236049,
      "rank": 112
     },
     {
      "team": "Arkansas State",
-     "power": 0.294037,
-     "vs_average": 0.232363,
+     "power": 0.294025,
+     "vs_average": 0.232366,
      "rank": 113
     },
     {
      "team": "Temple",
-     "power": 0.293387,
-     "vs_average": 0.231616,
+     "power": 0.293377,
+     "vs_average": 0.231622,
      "rank": 114
     },
     {
      "team": "Nevada",
-     "power": 0.292235,
-     "vs_average": 0.230383,
+     "power": 0.292242,
+     "vs_average": 0.230408,
      "rank": 115
     },
     {
      "team": "California",
-     "power": 0.272718,
-     "vs_average": 0.209284,
+     "power": 0.272723,
+     "vs_average": 0.209304,
      "rank": 116
     },
     {
      "team": "Western Kentucky",
-     "power": 0.266079,
-     "vs_average": 0.202257,
+     "power": 0.266077,
+     "vs_average": 0.202268,
      "rank": 117
     },
     {
      "team": "San Jos\u00e9 State",
-     "power": 0.265502,
-     "vs_average": 0.201727,
+     "power": 0.265509,
+     "vs_average": 0.201748,
      "rank": 118
     },
     {
      "team": "Hawai'i",
-     "power": 0.263321,
-     "vs_average": 0.199409,
+     "power": 0.263323,
+     "vs_average": 0.199424,
      "rank": 119
     },
     {
      "team": "Rice",
-     "power": 0.245916,
-     "vs_average": 0.1816,
+     "power": 0.245912,
+     "vs_average": 0.181607,
      "rank": 120
     },
     {
      "team": "New Mexico State",
-     "power": 0.243611,
-     "vs_average": 0.17932,
+     "power": 0.243615,
+     "vs_average": 0.179336,
      "rank": 121
     },
     {
      "team": "Coastal Carolina",
-     "power": 0.233105,
-     "vs_average": 0.16893,
+     "power": 0.233112,
+     "vs_average": 0.168946,
      "rank": 122
     },
     {
      "team": "Missouri State",
-     "power": 0.221714,
-     "vs_average": 0.157886,
+     "power": 0.221717,
+     "vs_average": 0.157897,
      "rank": 123
     },
     {
      "team": "Old Dominion",
-     "power": 0.218197,
-     "vs_average": 0.154536,
+     "power": 0.218219,
+     "vs_average": 0.154564,
      "rank": 124
     },
     {
      "team": "UL Monroe",
-     "power": 0.213361,
-     "vs_average": 0.150028,
+     "power": 0.213365,
+     "vs_average": 0.150039,
      "rank": 125
     },
     {
      "team": "Eastern Michigan",
-     "power": 0.193745,
-     "vs_average": 0.132107,
+     "power": 0.193755,
+     "vs_average": 0.132121,
      "rank": 126
     },
     {
      "team": "Troy",
-     "power": 0.185894,
-     "vs_average": 0.125114,
+     "power": 0.185909,
+     "vs_average": 0.125132,
      "rank": 127
     },
     {
      "team": "Ball State",
-     "power": 0.181148,
-     "vs_average": 0.12118,
+     "power": 0.181154,
+     "vs_average": 0.12119,
      "rank": 128
     },
     {
      "team": "Massachusetts",
-     "power": 0.170141,
-     "vs_average": 0.111905,
+     "power": 0.170147,
+     "vs_average": 0.111914,
      "rank": 129
     },
     {
      "team": "Charlotte",
-     "power": 0.16901,
-     "vs_average": 0.11069,
+     "power": 0.169025,
+     "vs_average": 0.110706,
      "rank": 130
     },
     {
      "team": "Akron",
-     "power": 0.165636,
-     "vs_average": 0.107911,
+     "power": 0.16564,
+     "vs_average": 0.107918,
      "rank": 131
     },
     {
      "team": "Colorado State",
-     "power": 0.164909,
-     "vs_average": 0.107225,
+     "power": 0.164902,
+     "vs_average": 0.107223,
      "rank": 132
     },
     {
      "team": "Bowling Green",
-     "power": 0.164628,
-     "vs_average": 0.107126,
+     "power": 0.164643,
+     "vs_average": 0.107142,
      "rank": 133
     },
     {
      "team": "Sam Houston",
-     "power": 0.141312,
-     "vs_average": 0.088392,
+     "power": 0.140735,
+     "vs_average": 0.087947,
      "rank": 134
     },
     {
      "team": "Northern Illinois",
-     "power": 0.128048,
-     "vs_average": 0.078351,
+     "power": 0.128055,
+     "vs_average": 0.078357,
      "rank": 135
     },
     {
      "team": "Sacramento State",
-     "power": 0.119052,
-     "vs_average": 0.071817,
+     "power": 0.119068,
+     "vs_average": 0.071829,
      "rank": 136
     },
     {
      "team": "Kent State",
-     "power": 0.106799,
-     "vs_average": 0.063034,
+     "power": 0.106818,
+     "vs_average": 0.063048,
      "rank": 137
     },
     {
      "team": "UTEP",
-     "power": 0.077095,
-     "vs_average": 0.043386,
+     "power": 0.07711,
+     "vs_average": 0.043395,
      "rank": 138
     }
    ]
   }
  ],
  "updated_through": {
-  "completed_fbs_games": 762,
+  "completed_fbs_games": 766,
   "week": 15
  },
  "game_history": [
@@ -25337,6 +26172,58 @@
    "away_score": 24,
    "p_home": 0.5380199719600458,
    "home_rating_delta": 0.00902758
+  },
+  {
+   "id": 401874295,
+   "week": 16,
+   "season_type": "postseason",
+   "date": "2026-12-19",
+   "home": "BYU",
+   "away": "Indiana",
+   "neutral": false,
+   "home_score": 31,
+   "away_score": 21,
+   "p_home": 0.5214389013027794,
+   "home_rating_delta": 0.13552976
+  },
+  {
+   "id": 401874296,
+   "week": 16,
+   "season_type": "postseason",
+   "date": "2026-12-19",
+   "home": "Tennessee",
+   "away": "Iowa",
+   "neutral": false,
+   "home_score": 24,
+   "away_score": 25,
+   "p_home": 0.6999349366589858,
+   "home_rating_delta": -0.13237879
+  },
+  {
+   "id": 401874297,
+   "week": 16,
+   "season_type": "postseason",
+   "date": "2026-12-19",
+   "home": "Texas",
+   "away": "Boise State",
+   "neutral": false,
+   "home_score": 44,
+   "away_score": 18,
+   "p_home": 0.8511197157908558,
+   "home_rating_delta": 0.01234268
+  },
+  {
+   "id": 401874298,
+   "week": 16,
+   "season_type": "postseason",
+   "date": "2026-12-20",
+   "home": "Miami",
+   "away": "Texas Tech",
+   "neutral": false,
+   "home_score": 35,
+   "away_score": 33,
+   "p_home": 0.7546321018094249,
+   "home_rating_delta": -0.06737135
   }
  ],
  "game_history_basis": "Replayed start-of-week v5 ensemble; mean member rating change in logit units"

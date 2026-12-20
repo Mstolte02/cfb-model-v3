@@ -23,7 +23,7 @@
      diagnostics.json is not fetched: the Method page was its only reader, and pulling
      25KB on every load to render nothing is a cost with no page behind it.
      scripts/export_diagnostics.py still writes the file. */
-  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend] = await Promise.all([
+  const [teams, schedule, players, ratings, playoffCurrent, playoffPreseason, model, odds, editorial, bettingValidation, warValidity, betTracking, lockedResults, deservingModel, inseason, marketTracking, committeeRankings, resumeScoreSnapshots, committeeTimeline, committeeBacktest, committeeArchive, championshipWeekend, postseason] = await Promise.all([
     fetchJSON("data/teams.json"),
     fetchJSON("data/schedule.json"),
     fetchJSON("data/players.json").catch(() => ({})),
@@ -48,6 +48,9 @@
     fetchJSON("data/committee_backtest.json").catch(() => null),
     fetchJSON("data/committee_forecast_archive.json").catch(() => null),
     fetchJSON("data/championship_weekend.json").catch(() => null),
+    // CFP games only, numbered by the calendar week they are played in
+    // (scripts/capture_market_snapshot.py). Bowls are deliberately absent.
+    fetchJSON("data/postseason.json").catch(() => null),
   ]);
   /* In-season WAR joins by team and player name, the key the exporter writes. Every
      projected roster player is present; PFF updates the measured players while an
@@ -2873,21 +2876,38 @@
   /* The board's universe: FBS vs FBS, with a line posted. Everything downstream -
      the book list, the week list and the bet-filter count - is derived from this one
      list so the strip cannot report a game the table refuses to show. */
+  /* Postseason rows are CFP games only. Bowls stay off the board: opt-outs make
+     their prices and results poor evidence, so a postseason row without a CFP
+     round is dropped here even if a feed ever supplies one. */
   const marketGames = (odds.weekly || []).filter(g =>
-    g.books && g.books.DraftKings && isFBS(g.home) && isFBS(g.away));
+    g.books && g.books.DraftKings && isFBS(g.home) && isFBS(g.away)
+    && (g.seasonType !== "postseason" || g.cfpRound));
 
-  // The official first-round bracket is known before sportsbooks post prices.
-  // Show those matchups as projections, then use the real odds row when it arrives.
-  const postseasonWeek = 15;
+  /* Each CFP round is its own slate, numbered by the calendar week it is played in
+     (Tuesday to Monday Eastern, continuing the regular-season count). ESPN and CFBD
+     file the whole postseason as one "week 1", which once put every playoff game
+     on one slate beside Army-Navy. */
+  const CFP_ROUND_LABEL = { R1: "CFP First Round", QF: "CFP Quarterfinals",
+    SF: "CFP Semifinals", F: "CFP Championship" };
+  const CFP_ROUND_WEEK = { R1: 16, QF: 18, SF: 20, F: 21 };
+  for (const g of postseason?.season === odds.season ? postseason.games || [] : [])
+    if (g.r && g.w) CFP_ROUND_WEEK[g.r] = g.w;
+  const sameGame = (a, b) => (a.home === b.home && a.away === b.away)
+    || (a.home === b.away && a.away === b.home);
+  // The bracket is known before sportsbooks post prices. Show those matchups as
+  // projections, then use the real odds row when it arrives.
   const playoffFixtures = (playoffCurrent?.bracket?.games || [])
-    .filter(g => g.round === "R1" && g.top && g.bottom)
+    .filter(g => CFP_ROUND_WEEK[g.round] && g.top && g.bottom)
     .map(g => ({ home: g.site === g.bottom ? g.bottom : g.top,
-      away: g.site === g.bottom ? g.top : g.bottom, neutral: false,
-      week: postseasonWeek, playoffFixture: true, books: {} }))
-    .filter(g => !marketGames.some(quoted =>
-      quoted.home === g.home && quoted.away === g.away));
+      away: g.site === g.bottom ? g.top : g.bottom, neutral: g.round !== "R1",
+      week: CFP_ROUND_WEEK[g.round], seasonType: "postseason", cfpRound: g.round,
+      playoffFixture: true, books: {} }))
+    .filter(g => !marketGames.some(quoted => quoted.cfpRound && sameGame(quoted, g)));
   const boardGames = [...marketGames, ...playoffFixtures];
-  const slateLabel = w => w === postseasonWeek ? "Post-Season" : `Week ${w}`;
+  const slateRound = new Map(boardGames.filter(g => g.cfpRound)
+    .map(g => [g.week, g.cfpRound]));
+  const slateLabel = w => slateRound.has(w)
+    ? `Week ${w} · ${CFP_ROUND_LABEL[slateRound.get(w)]}` : `Week ${w}`;
 
   /* Which week is "now". Weeks run Tuesday to Monday in practice, but the only
      calendar the page has is the kickoff times themselves, so the current week is
@@ -2901,7 +2921,7 @@
     for (const w of weeks) {
       const last = Math.max(...boardGames.filter(g => g.week === w && g.start)
         .map(g => new Date(g.start).getTime() || 0));
-      if (w === postseasonWeek && playoffFixtures.length) return w;
+      if (playoffFixtures.some(g => g.week === w)) return w;
       if (now < last + OVER) return w;
     }
     return weeks[weeks.length - 1];
@@ -3042,7 +3062,7 @@
       const profit = final ? settleBet(g, market, final.home, final.away) : null;
       const resultClass = profit > 0 ? " win" : profit < 0 ? " loss"
         : profit === 0 ? " push" : "";
-      return `<div class="weekly-row${resultClass}"><div><small>${slateLabel(g.week)}${g.playoffFixture ? " · CFP first round" : ""}</small>${teamMini(g.away)}<i>at</i>${teamMini(g.home)}</div><div><b>${marketText}</b><small>${g.playoffFixture ? "Line pending" : marketLabel}</small></div><div><b>${modelText}</b><small>${g.r ? `${Math.round(g.r.scoreB)}–${Math.round(g.r.scoreA)}` : "unrated opponent"}</small></div><div class="edge"><b>${gapText}</b></div><div class="bet-cell">${bet ? `<span class="bet-tag">BET</span><b>${bet}</b>` : `<span class="bet-none">—</span>`}</div></div>`;
+      return `<div class="weekly-row${resultClass}"><div><small>Week ${g.week}</small>${teamMini(g.away)}<i>at</i>${teamMini(g.home)}</div><div><b>${marketText}</b><small>${g.playoffFixture ? "Line pending" : marketLabel}</small></div><div><b>${modelText}</b><small>${g.r ? `${Math.round(g.r.scoreB)}–${Math.round(g.r.scoreA)}` : "unrated opponent"}</small></div><div class="edge"><b>${gapText}</b></div><div class="bet-cell">${bet ? `<span class="bet-tag">BET</span><b>${bet}</b>` : `<span class="bet-none">—</span>`}</div></div>`;
     }).join("")}</div>`;
     wireTeamLinks();
   }
@@ -3129,6 +3149,10 @@
      is a margin, not a literal score, so display the winning margin honestly. */
   const finals = new Map(schedule.filter(g => g.f && g.id != null)
     .map(g => [g.id, { home: g.hp, away: g.ap, week: g.w, d: g.d }]));
+  // CFP finals live in postseason.json, keyed by the same ESPN id as the board row.
+  for (const g of postseason?.season === odds.season ? postseason.games || [] : [])
+    if (g.f && g.id != null && !finals.has(g.id))
+      finals.set(g.id, { home: g.hp, away: g.ap, week: g.w, d: g.d });
   if (championshipWeekend?.season === odds.season) {
     const quoted = new Map(marketGames.map(g => [String(g.id), g]));
     for (const g of championshipWeekend.games || []) {
@@ -3272,7 +3296,7 @@
   const trackingWeek = document.getElementById("tk-week");
   trackingWeek.add(new Option("All weeks", "all"));
   [...new Set(marketGames.map(g => g.week))].sort((a,b) => b-a).forEach(w =>
-    trackingWeek.add(new Option(`Week ${w}`, String(w))));
+    trackingWeek.add(new Option(slateLabel(w), String(w))));
   trackingWeek.addEventListener("change", renderTracking);
 
   function renderTracking() {

@@ -12,7 +12,9 @@ from scripts.capture_market_snapshot import (display_candidates, fetch_cfbd, fet
                                              quote_key, quote_payload_hash, quote_value,
                                              replay_published_results,
                                              freeze_weekly_model_snapshots,
-                                             update_weekly_board, weekly_payload)
+                                             update_weekly_board, weekly_payload,
+                                             fetch_espn_cfp, cfp_line_rows,
+                                             postseason_week, publish_postseason)
 from war_model.materialize_availability import current_rows
 
 
@@ -287,6 +289,99 @@ class MarketTrackingTests(unittest.TestCase):
         self.assertEqual(freeze_weekly_model_snapshots(
             odds, model, ratings, "2026-09-07T00:00:00Z"), 0)
         self.assertEqual(odds["weekly"][0]["modelSnapshot"], frozen)
+
+    def test_postseason_weeks_follow_the_calendar_week_played(self):
+        # ET Tuesday-to-Monday weeks continuing from week 15 (Army-Navy).
+        self.assertEqual(postseason_week("2026-12-13T00:30Z"), 15)
+        self.assertEqual(postseason_week("2026-12-19T01:00Z"), 16)  # Fri 18 Dec ET
+        self.assertEqual(postseason_week("2026-12-20T00:30Z"), 16)  # Sat 19 Dec ET
+        self.assertEqual(postseason_week("2026-12-31T00:30Z"), 18)  # Wed 30 Dec ET
+        self.assertEqual(postseason_week("2027-01-02T01:00Z"), 18)  # Fri 1 Jan ET
+        self.assertEqual(postseason_week("2027-01-15T00:30Z"), 20)
+        self.assertEqual(postseason_week("2027-01-26T00:30Z"), 21)  # Mon 25 Jan ET
+
+    def test_cfp_feed_keeps_playoff_games_only_with_scores_and_draftkings(self):
+        def event(eid, date, headline, home, away, status="STATUS_SCHEDULED",
+                  hs="0", as_="0", odds=None, neutral=True):
+            return {"id": eid, "date": date, "competitions": [{
+                "notes": [{"headline": headline}], "neutralSite": neutral,
+                "status": {"type": {"name": status,
+                                    "completed": status == "STATUS_FINAL"}},
+                "competitors": [
+                    {"homeAway": "home", "score": hs, "team": {"location": home}},
+                    {"homeAway": "away", "score": as_, "team": {"location": away}}],
+                "odds": odds or []}]}
+        dk = {"provider": {"name": "DraftKings"},
+              "pointSpread": {"home": {"close": {"line": "-9.5"}, "open": {"line": "-8"}}},
+              "moneyline": {"home": {"close": {"odds": "-380"}},
+                            "away": {"close": {"odds": "+300"}}}}
+        payload = {"events": [
+            event("1", "2026-12-19T01:00Z", "College Football Playoff First Round Game",
+                  "BYU", "Indiana", "STATUS_FINAL", "31", "21", neutral=False),
+            event("2", "2027-01-01T17:00Z",
+                  "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+                  "Notre Dame", "Iowa", odds=[dk]),
+            event("3", "2026-12-30T16:30Z", "TaxSlayer Gator Bowl", "Auburn", "Louisville",
+                  odds=[dk]),
+            event("4", "2027-01-15T00:30Z", "College Football Playoff Semifinal", "TBD", "TBD")]}
+        def fetch(url):
+            self.assertIn("seasontype=3", url)
+            self.assertIn("week=999", url)
+            return payload
+        known = {"BYU", "Indiana", "Notre Dame", "Iowa", "Auburn", "Louisville"}
+        now = datetime(2026, 12, 20, 22, tzinfo=timezone.utc)
+        games = fetch_espn_cfp(now, known, fetch)
+        self.assertEqual([g["id"] for g in games], [1, 2])  # no bowl, no TBD
+        r1, qf = games
+        self.assertEqual((r1["week"], r1["cfpRound"], r1["completed"],
+                          r1["homePoints"], r1["awayPoints"], r1["neutralSite"]),
+                         (16, "R1", True, 31, 21, False))
+        self.assertEqual((qf["week"], qf["cfpRound"], qf["line"]["spread"],
+                          qf["line"]["homeMoneyline"]), (18, "QF", -9.5, -380))
+        rows = cfp_line_rows(games, now)
+        self.assertEqual([r["id"] for r in rows], [2])
+        flat = flatten(rows, "2026-12-20T22:00:00Z")
+        board = weekly_payload({quote_key(r): r for r in flat})
+        self.assertEqual((board[0]["week"], board[0]["seasonType"], board[0]["cfpRound"]),
+                         (18, "postseason", "QF"))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "postseason.json"
+            self.assertEqual(publish_postseason(games, path), 2)
+            self.assertEqual(publish_postseason(games, path), 0)
+            # A final, once written, survives a later payload without the score.
+            publish_postseason([{**r1, "completed": False, "homePoints": None,
+                                 "awayPoints": None}], path)
+            row = json.loads(path.read_text())["games"][0]
+            self.assertEqual((row["st"], row["w"], row["r"], row["f"], row["hp"], row["ap"]),
+                             ("postseason", 16, "R1", 1, 31, 21))
+
+    def test_snapshot_skips_text_ids_and_uses_postseason_slate(self):
+        odds = {"weekly": [
+            {"id": "cfp-hand-entered", "week": 16, "start": "2026-12-19T00:00:00Z",
+             "home": "A", "away": "B", "books": {"DraftKings": {"spread": -3}}},
+            {"id": 7, "week": 16, "seasonType": "postseason", "cfpRound": "R1",
+             "start": "2026-12-19T00:00:00Z", "home": "A", "away": "B",
+             "books": {"DraftKings": {"spread": -3}}}]}
+        model = {"teams": {"A": [1.0], "B": [-1.0]},
+            "logistic": {"coef": [.5], "hfa": .2, "intercept": 0},
+            "margin": {"coef": [3.0], "hfa": 2.0, "intercept": 0, "sigma": 10},
+            "ens_w": .5, "probability_scale": 1.0,
+            "dynamic": {"blend": 1.0, "ratings": {"A": 9.0, "B": -9.0}}}
+        ratings = {"teams": [{"team": "A", "power": .99}, {"team": "B", "power": .01}],
+            "history": [
+                {"week": 15, "teams": [{"team": "A", "power": .65},
+                                        {"team": "B", "power": .35}]},
+                {"week": 116, "teams": [{"team": "A", "power": .70},
+                                         {"team": "B", "power": .30}]}],
+            "game_history": [{"id": 7, "week": 16, "season_type": "postseason",
+                              "p_home": .58}]}
+        self.assertEqual(freeze_weekly_model_snapshots(
+            odds, model, ratings, "2026-12-20T00:00:00Z"), 1)
+        self.assertNotIn("modelSnapshot", odds["weekly"][0])
+        snap = odds["weekly"][1]["modelSnapshot"]
+        self.assertEqual(snap["homeWinProbability"], .58)
+        # Start-of-slate power: the week-15 table, not the table after the round.
+        self.assertEqual((snap["homePower"], snap["awayPower"]), (.65, .35))
 
     def test_unplayed_game_does_not_read_same_week_result(self):
         odds = {"weekly": [{"id": 1, "week": 2,

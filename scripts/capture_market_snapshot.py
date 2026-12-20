@@ -23,7 +23,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 try:  # imported as scripts.capture_market_snapshot by the exporter and the tests
@@ -45,6 +45,13 @@ STATUS = LEDGER_DIR / "status.json"
 ODDS = ROOT / "viz" / "data" / "odds.json"
 TRACKING = ROOT / "viz" / "data" / "market_tracking.json"
 SCHEDULE = ROOT / "viz" / "data" / "schedule.json"
+# CFP games only (no bowls), numbered by the calendar week they are played in.
+POSTSEASON = ROOT / "viz" / "data" / "postseason.json"
+# Tuesday that opens week 15 (Army-Navy, 12 December 2026). Postseason weeks count on
+# from here in whole Tuesday-to-Monday weeks.
+POSTSEASON_WEEK_ANCHOR = (date(2026, 12, 8), 15)
+CFP_ROUNDS = (("first round", "R1"), ("quarterfinal", "QF"), ("semifinal", "SF"),
+              ("national championship", "F"))
 MODEL = ROOT / "viz" / "data" / "model_v4.json"
 RATINGS = ROOT / "viz" / "data" / "ratings.json"
 TEAMS = ROOT / "viz" / "data" / "teams.json"
@@ -306,6 +313,138 @@ def fetch_espn_games(now: datetime, schedule_path: Path = SCHEDULE,
                         "completed": completed and None not in points.values(),
                         "homePoints": points["home"], "awayPoints": points["away"]})
     return out
+
+
+def postseason_week(start: str) -> int:
+    """Calendar week a postseason game is played in, continuing the regular count.
+
+    ESPN and CFBD file every bowl and playoff game under one "postseason week 1",
+    which put the whole CFP on a single board slate and let its rows collide with
+    the last regular week. Weeks run Tuesday to Monday Eastern, like the board's
+    own regular weeks, so the first round is week 16, the quarterfinals week 18,
+    the semifinals week 20 and the title game week 21.
+    """
+    eastern = parse_time(start) - timedelta(hours=5)  # EST for the whole postseason
+    anchor, week = POSTSEASON_WEEK_ANCHOR
+    return week + (eastern.date() - anchor).days // 7
+
+
+def cfp_round(event: dict) -> str | None:
+    comp = (event.get("competitions") or [{}])[0]
+    text = " ".join(n.get("headline") or "" for n in comp.get("notes") or []).lower()
+    if "college football playoff" not in text:
+        return None
+    return next((code for phrase, code in CFP_ROUNDS if phrase in text), None)
+
+
+def fetch_espn_cfp(now: datetime, known_teams: set[str] | None = None,
+                   fetch=None) -> list[dict]:
+    """Every College Football Playoff game ESPN lists, with scores and DraftKings odds.
+
+    Bowls are left out on purpose: opt-outs make their prices and results poor
+    evidence, so only CFP games reach the board, the grading and the ratings.
+    ESPN's postseason week 999 is its CFP-only calendar entry. Games whose sides are
+    still TBD, or name a team the model does not rate, are skipped.
+    """
+    get = fetch or _fetch_public_json
+    query = {"dates": YEAR, "seasontype": 3, "week": 999, "groups": 80, "limit": 500}
+    payload = get(f"{ESPN_SCOREBOARD}?{urllib.parse.urlencode(query)}")
+    if "events" not in payload:
+        raise RuntimeError("ESPN postseason response has no events")
+    out = []
+    for event in payload["events"]:
+        round_code = cfp_round(event)
+        start = event.get("date")
+        if round_code is None or not start:
+            continue
+        comp = (event.get("competitions") or [{}])[0]
+        sides = {c.get("homeAway"): c for c in comp.get("competitors", [])}
+        names = {side: ((sides.get(side) or {}).get("team") or {}).get("location")
+                 for side in ("home", "away")}
+        if not all(names.values()) or "TBD" in names.values():
+            continue
+        if known_teams is not None and not set(names.values()) <= known_teams:
+            continue
+        status = (comp.get("status") or event.get("status") or {}).get("type", {})
+        completed = bool(status.get("completed")) and status.get("name") == "STATUS_FINAL"
+        points = {}
+        for side in ("home", "away"):
+            score = (sides.get(side) or {}).get("score")
+            points[side] = int(score) if completed and score not in (None, "") else None
+        line = None
+        for odds in comp.get("odds") or []:
+            provider = (odds.get("provider") or {}).get("name", "")
+            if provider.replace(" ", "").lower() != "draftkings":
+                continue
+
+            def number(market, side, phase, field):
+                value = (((odds.get(market) or {}).get(side) or {}).get(phase) or {}).get(field)
+                try:
+                    value = float(value)
+                    return value if (math.isfinite(value) and abs(value) < 100000
+                                     and (field != "odds" or value != 0)) else None
+                except (TypeError, ValueError):
+                    return None
+            line = {"provider": "DraftKings", "source": "ESPN scoreboard",
+                    "spread": number("pointSpread", "home", "close", "line"),
+                    "spreadOpen": number("pointSpread", "home", "open", "line"),
+                    "homeMoneyline": number("moneyline", "home", "close", "odds"),
+                    "awayMoneyline": number("moneyline", "away", "close", "odds")}
+            if all(line[field] is None for field in QUOTE_FIELDS):
+                line = None
+            break
+        out.append({"id": int(event["id"]), "week": postseason_week(start),
+                    "seasonType": "postseason", "cfpRound": round_code,
+                    "startDate": start, "homeTeam": names["home"],
+                    "awayTeam": names["away"], "neutralSite": bool(comp.get("neutralSite")),
+                    "completed": completed and None not in points.values(),
+                    "homePoints": points["home"], "awayPoints": points["away"],
+                    "line": line})
+    return out
+
+
+def cfp_line_rows(cfp: list[dict], now: datetime) -> list[dict]:
+    """Upcoming CFP games with a DraftKings price, in the line-feed shape."""
+    return [{**{k: g[k] for k in ("id", "week", "seasonType", "cfpRound", "startDate",
+                                  "homeTeam", "awayTeam", "neutralSite")},
+             "lines": [dict(g["line"])]}
+            for g in cfp if g.get("line") and parse_time(g["startDate"]) > now]
+
+
+def publish_postseason(cfp: list[dict], path: Path = POSTSEASON) -> int:
+    """Merge CFP fixtures and finals into viz/data/postseason.json.
+
+    Kept apart from schedule.json on purpose: the playoff simulation, the committee
+    archive and Most Deserving read that file as the regular season. A row ESPN
+    stops returning is kept, and a final, once written, is never removed.
+    """
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    rows = {int(r["id"]): r for r in old.get("games", [])}
+    for g in cfp:
+        row = {"id": g["id"], "w": g["week"], "st": "postseason", "r": g["cfpRound"],
+               "start": g["startDate"], "d": g["startDate"][:10],
+               "h": g["homeTeam"], "a": g["awayTeam"], "n": int(bool(g["neutralSite"]))}
+        prior = rows.get(g["id"], {})
+        if prior.get("f"):
+            row.update({k: prior[k] for k in ("f", "hp", "ap")})
+        elif g.get("completed"):
+            row.update({"f": 1, "hp": g["homePoints"], "ap": g["awayPoints"]})
+        rows[g["id"]] = {**prior, **row}
+    games = sorted(rows.values(), key=lambda r: (r["start"], r["id"]))
+    payload = {"season": YEAR, "source": "ESPN scoreboard, CFP calendar (seasontype 3, week 999)",
+               "week_basis": "calendar week played, Tuesday to Monday Eastern",
+               "games": games}
+    before = {int(r["id"]): r for r in old.get("games", [])}
+    changed = sum(1 for g in games if before.get(int(g["id"])) != g)
+    if payload != old:
+        path.write_text(json.dumps(payload, indent=1), encoding="utf-8")
+    return changed
+
+
+def load_postseason(path: Path = POSTSEASON) -> list[dict]:
+    if not path.exists():
+        return []
+    return json.loads(path.read_text(encoding="utf-8")).get("games", [])
 
 
 def publish_form(raw: list[dict], form_path: Path = FORM) -> int:
@@ -594,7 +733,8 @@ def replay_published_results(schedule_path: Path = SCHEDULE, model_path: Path = 
                              ratings_path: Path = RATINGS,
                              teams_path: Path | None = TEAMS,
                              playoff_path: Path | None = PLAYOFF,
-                             form_path: Path = FORM, pff_path: Path = PFF_FORM) -> int:
+                             form_path: Path = FORM, pff_path: Path = PFF_FORM,
+                             postseason_path: Path | None = POSTSEASON) -> int:
     """Replay every published final from the preseason baseline, grouped by week.
 
     Rebuilding from the baseline on every capture makes the operation idempotent and
@@ -607,8 +747,12 @@ def replay_published_results(schedule_path: Path = SCHEDULE, model_path: Path = 
     model = json.loads(model_path.read_text(encoding="utf-8"))
     ratings = json.loads(ratings_path.read_text(encoding="utf-8"))
     if model.get("ensemble"):
-        return _replay_ensemble(schedule, model, ratings, model_path, ratings_path,
-                                teams_path, playoff_path, form_path, pff_path)
+        # CFP finals replay after the regular season (slate week + 100), so each
+        # round is predicted from ratings that include the rounds before it.
+        postseason = load_postseason(postseason_path) if postseason_path else []
+        return _replay_ensemble(schedule + postseason, model, ratings, model_path,
+                                ratings_path, teams_path, playoff_path, form_path,
+                                pff_path, strength_schedule=schedule)
     dynamic = model.get("dynamic") or {}
     current = dynamic.get("ratings") or {}
     # The compact model is the authoritative FBS universe. This deliberately does
@@ -734,7 +878,8 @@ def _merge_rating_rows(ratings: dict, model: dict, names: list[str], current_row
 
 
 def _replay_ensemble(schedule, model, ratings, model_path, ratings_path,
-                     teams_path, playoff_path, form_path, pff_path=None) -> int:
+                     teams_path, playoff_path, form_path, pff_path=None,
+                     strength_schedule=None) -> int:
     """v5: replay every published final into all ensemble members from week 0.
 
     Like the v4 path this rebuilds from the preseason baseline on every capture, so
@@ -794,8 +939,10 @@ def _replay_ensemble(schedule, model, ratings, model_path, ratings_path,
         "home_rating_delta": round(e["home_rating_delta"], 8)}
         for e in result["events"]]
 
-    ratings["teams"] = _merge_rating_rows(ratings, model, names, history[-1]["teams"],
-                                          schedule, teams_path, playoff_path)
+    ratings["teams"] = _merge_rating_rows(
+        ratings, model, names, history[-1]["teams"],
+        schedule if strength_schedule is None else strength_schedule,
+        teams_path, playoff_path)
     ratings["history"] = history
     ratings["game_history"] = game_history
     ratings["game_history_basis"] = (
@@ -858,6 +1005,9 @@ def flatten(raw: list[dict], captured_at: str) -> list[dict]:
                    "away": game.get("awayTeam"), "neutral": fixture_neutral(
                        venues, game['id'], game.get('homeTeam'), game.get('awayTeam'), game.get('neutralSite')),
                    "provider": provider, "source": line.get("source", "CFBD /lines")}
+            for field in ("seasonType", "cfpRound"):
+                if game.get(field):
+                    row[field] = game[field]
             values = {field: line.get(field) for field in QUOTE_FIELDS}
             # CFBD/Bovada uses -100000 as an unavailable-moneyline sentinel on some
             # large favorites and underdogs. It is not a tradable price and, if read
@@ -1025,6 +1175,13 @@ def _model_at_start_of_week(model: dict, ratings: dict, week: int,
     return {**model, "dynamic": {**dynamic, "ratings": state}}
 
 
+def _game_id(value) -> int | None:
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
 def _snapshot_fingerprint(model: dict) -> str:
     payload = json.dumps(model, sort_keys=True, separators=(",", ":"),
                          allow_nan=False).encode()
@@ -1041,8 +1198,8 @@ def freeze_weekly_model_snapshots(odds: dict, model: dict, ratings: dict,
     row has a snapshot this function never rewrites it; a later scheduled board lock
     may replace only games that have not kicked off yet.
     """
-    history = {int(row["id"]): row for row in ratings.get("game_history", [])
-               if row.get("id") is not None}
+    history = {_game_id(row["id"]): row for row in ratings.get("game_history", [])
+               if _game_id(row.get("id")) is not None}
     current_power = {row["team"]: row for row in ratings.get("teams", [])}
     fingerprint = _snapshot_fingerprint(model)
     added = 0
@@ -1053,18 +1210,26 @@ def freeze_weekly_model_snapshots(odds: dict, model: dict, ratings: dict,
         if home not in model.get("teams", {}) or away not in model.get("teams", {}):
             continue
         week = int(game.get("week") or 0)
-        event = history.get(int(game["id"])) if game.get("id") is not None else None
+        season_type = game.get("seasonType") or "regular"
+        slate = ER.slate_key(week, season_type)
+        game_id = _game_id(game.get("id"))
+        if game_id is None:
+            # A hand-entered row with a text id once stopped every capture. Skip it
+            # rather than crash; the board shows it without a model number.
+            print(f"::warning::Board row {game.get('id')!r} has no numeric game id; no snapshot.")
+            continue
+        event = history.get(game_id)
         if event is not None:
             probability = float(event["p_home"])
-            power = _rating_snapshot_for_week(ratings, week)
+            power = _rating_snapshot_for_week(ratings, slate)
             basis = "replayed start-of-week ratings"
         else:
-            pregame_model = _model_at_start_of_week(model, ratings, week,
+            pregame_model = _model_at_start_of_week(model, ratings, week, season_type,
                                                     form_path=form_path,
                                                     pff_path=pff_path)
             probability = model_probability(
                 pregame_model, home, away, bool(game.get("neutral")))
-            power = _rating_snapshot_for_week(ratings, week) or current_power
+            power = _rating_snapshot_for_week(ratings, slate) or current_power
             basis = "latest eligible start-of-week ratings"
         if probability is None:
             continue
@@ -1128,6 +1293,9 @@ def weekly_payload(quotes: dict[tuple, dict]) -> list[dict]:
                "away": first.get("away"), "neutral": fixture_neutral(
                    venues, first['game_id'], first.get('home'), first.get('away'), first.get('neutral')),
                "books": books}
+        for field in ("seasonType", "cfpRound"):
+            if first.get(field):
+                row[field] = first[field]
         if int(first["game_id"]) in BET_EXCLUDED_GAME_IDS:
             row["bettingExcluded"] = True
         out.append(row)
@@ -1156,8 +1324,8 @@ def update_weekly_board(odds: dict, quotes: dict[tuple, dict], captured_at: str,
     # rewrite a line or model snapshot after kickoff. Preserve started rows even when
     # the provider stops returning them in its current payload.
     cutoff = parse_time(captured_at)
-    existing = {int(row["id"]): row for row in odds.get("weekly", [])
-                if row.get("id") is not None}
+    existing = {_game_id(row["id"]): row for row in odds.get("weekly", [])
+                if _game_id(row.get("id")) is not None}
     incoming = {int(row["id"]): row for row in replacement
                 if row.get("id") is not None}
     for game_id, row in existing.items():
@@ -1406,6 +1574,16 @@ def main() -> None:
             raise
         print(f"ESPN scoreboard unavailable ({exc}); final scores from CFBD /games.")
         games = fetch_games(key)
+    try:
+        known = set(json.loads(MODEL.read_text())["teams"])
+        cfp = fetch_espn_cfp(now, known)
+        changed = publish_postseason(cfp)
+        games = list(games or []) + [g for g in cfp]
+        print(f"ESPN CFP games: {len(cfp)} ({changed} postseason rows changed).")
+    except (urllib.error.URLError, TimeoutError, subprocess.TimeoutExpired,
+            RuntimeError, KeyError, ValueError) as exc:
+        cfp = []
+        print(f"ESPN CFP feed unavailable ({exc}); keeping the committed postseason file.")
     lines = None
     if key:
         try:
@@ -1417,7 +1595,7 @@ def main() -> None:
         print("CFBD_API_KEY is not configured; using ESPN odds.")
     line_source = "CFBD /lines"
     try:
-        espn_lines = fetch_espn_lines(now)
+        espn_lines = fetch_espn_lines(now) + cfp_line_rows(cfp, now)
         if espn_lines:
             lines = merge_line_feeds(lines, espn_lines)
             line_source = "ESPN scoreboard (DraftKings); CFBD /lines fallback" if key else "ESPN scoreboard (DraftKings)"

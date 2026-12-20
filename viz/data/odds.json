@@ -33,7 +33,7 @@
   },
   "cfbd_lines": {
    "book": "DraftKings",
-   "as_of": "2026-12-08T05:44:18Z",
+   "as_of": "2026-12-20T21:56:56Z",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
    "timestamp_semantics": "weekly board lock; Monday 12:30 PM ET",
    "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback"
@@ -1445,7 +1445,7 @@
    "week": 1,
    "start": "2026-08-29T19:00:00.000Z",
    "home": "USC",
-   "away": "San José State",
+   "away": "San Jos\u00e9 State",
    "books": {
     "DraftKings": {
      "spread": -37.5,
@@ -2261,7 +2261,7 @@
    "week": 1,
    "start": "2026-09-04T22:30:00.000Z",
    "home": "Eastern Michigan",
-   "away": "San José State",
+   "away": "San Jos\u00e9 State",
    "books": {
     "DraftKings": {
      "spread": -1.5,
@@ -6546,7 +6546,7 @@
    "id": 401864504,
    "week": 2,
    "start": "2026-09-13T01:00:00.000Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "Cal Poly",
    "neutral": false,
    "books": {
@@ -9188,7 +9188,7 @@
    "id": 401860888,
    "week": 3,
    "start": "2026-09-20T03:00:00.000Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "Fresno State",
    "neutral": false,
    "books": {
@@ -14075,7 +14075,7 @@
    "week": 5,
    "start": "2026-10-04T03:59:00.000Z",
    "home": "Hawai'i",
-   "away": "San José State",
+   "away": "San Jos\u00e9 State",
    "neutral": false,
    "books": {
     "DraftKings": {
@@ -14416,7 +14416,7 @@
    "id": 401864519,
    "week": 6,
    "start": "2026-10-10T01:00Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "Wyoming",
    "neutral": false,
    "books": {
@@ -19035,7 +19035,7 @@
    "week": 7,
    "start": "2026-10-18T01:00Z",
    "home": "UTEP",
-   "away": "San José State",
+   "away": "San Jos\u00e9 State",
    "neutral": false,
    "books": {
     "DraftKings": {
@@ -21223,7 +21223,7 @@
    "week": 8,
    "start": "2026-10-24T21:00Z",
    "home": "Nevada",
-   "away": "San José State",
+   "away": "San Jos\u00e9 State",
    "neutral": false,
    "books": {
     "DraftKings": {
@@ -23806,7 +23806,7 @@
    "id": 401864529,
    "week": 9,
    "start": "2026-10-31T20:00Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "New Mexico",
    "neutral": false,
    "books": {
@@ -26428,7 +26428,7 @@
    "id": 401864534,
    "week": 10,
    "start": "2026-11-07T21:00Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "Northern Illinois",
    "neutral": false,
    "books": {
@@ -29781,7 +29781,7 @@
    "week": 11,
    "start": "2026-11-15T00:00Z",
    "home": "Air Force",
-   "away": "San José State",
+   "away": "San Jos\u00e9 State",
    "neutral": false,
    "books": {
     "DraftKings": {
@@ -32834,7 +32834,7 @@
    "id": 401864544,
    "week": 12,
    "start": "2026-11-22T00:00Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "UNLV",
    "neutral": false,
    "books": {
@@ -33552,7 +33552,7 @@
    "id": 401864549,
    "week": 13,
    "start": "2026-11-27T20:30Z",
-   "home": "San José State",
+   "home": "San Jos\u00e9 State",
    "away": "North Dakota State",
    "neutral": false,
    "books": {
@@ -35777,6 +35777,63 @@
    }
   },
   {
+   "id": 401934111,
+   "week": 15,
+   "start": "2026-12-12T02:00:00.000Z",
+   "home": "Montana State",
+   "away": "Mercer",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -17.5,
+     "spreadOpen": -14.5,
+     "homeMoneyline": -980,
+     "awayMoneyline": 586,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "regular"
+  },
+  {
+   "id": 401934112,
+   "week": 15,
+   "start": "2026-12-12T17:00:00.000Z",
+   "home": "South Dakota State",
+   "away": "Youngstown State",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -11.5,
+     "spreadOpen": -14.5,
+     "homeMoneyline": -473,
+     "awayMoneyline": 340,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "regular"
+  },
+  {
+   "id": 401934114,
+   "week": 15,
+   "start": "2026-12-12T20:00:00.000Z",
+   "home": "Stephen F. Austin",
+   "away": "Austin Peay",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -12.5,
+     "spreadOpen": -11.5,
+     "homeMoneyline": -506,
+     "awayMoneyline": 359,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "regular"
+  },
+  {
    "id": 401862844,
    "week": 15,
    "start": "2026-12-12T20:00Z",
@@ -35805,8 +35862,27 @@
    }
   },
   {
-   "id": "cfp-2026-r1-byu-indiana",
+   "id": 401934113,
    "week": 15,
+   "start": "2026-12-13T00:45:00.000Z",
+   "home": "Tarleton State",
+   "away": "South Dakota",
+   "neutral": false,
+   "books": {
+    "DraftKings": {
+     "spread": -7,
+     "spreadOpen": -7.5,
+     "homeMoneyline": -259,
+     "awayMoneyline": 201,
+     "source": "CFBD /lines",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "regular"
+  },
+  {
+   "id": 401874295,
+   "week": 16,
    "start": "2026-12-19T01:00:00.000Z",
    "home": "BYU",
    "away": "Indiana",
@@ -35820,11 +35896,23 @@
      "source": "DraftKings Sportsbook",
      "retrieved_at": "2026-12-13"
     }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "R1",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-19T01:00:00.000Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "replayed start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.521438901303,
+    "homeMargin": 0.91796652,
+    "homePower": 0.802857,
+    "awayPower": 0.83073
    }
   },
   {
-   "id": "cfp-2026-r1-tennessee-iowa",
-   "week": 15,
+   "id": 401874296,
+   "week": 16,
    "start": "2026-12-19T17:00:00.000Z",
    "home": "Tennessee",
    "away": "Iowa",
@@ -35838,11 +35926,23 @@
      "source": "DraftKings Sportsbook",
      "retrieved_at": "2026-12-13"
     }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "R1",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-19T17:00:00.000Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "replayed start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.699934936659,
+    "homeMargin": 8.95021155,
+    "homePower": 0.871482,
+    "awayPower": 0.818163
    }
   },
   {
-   "id": "cfp-2026-r1-texas-boise-state",
-   "week": 15,
+   "id": 401874297,
+   "week": 16,
    "start": "2026-12-19T20:30:00.000Z",
    "home": "Texas",
    "away": "Boise State",
@@ -35856,11 +35956,23 @@
      "source": "DraftKings Sportsbook",
      "retrieved_at": "2026-12-13"
     }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "R1",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-19T20:30:00.000Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "replayed start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.851119715791,
+    "homeMargin": 17.7778515,
+    "homePower": 0.872401,
+    "awayPower": 0.695728
    }
   },
   {
-   "id": "cfp-2026-r1-miami-texas-tech",
-   "week": 15,
+   "id": 401874298,
+   "week": 16,
    "start": "2026-12-20T00:30:00.000Z",
    "home": "Miami",
    "away": "Texas Tech",
@@ -35874,11 +35986,143 @@
      "source": "DraftKings Sportsbook",
      "retrieved_at": "2026-12-13"
     }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "R1",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-20T00:30:00.000Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "replayed start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.754632101809,
+    "homeMargin": 11.76608603,
+    "homePower": 0.890641,
+    "awayPower": 0.81187
+   }
+  },
+  {
+   "id": 401874299,
+   "week": 18,
+   "start": "2026-12-31T00:30Z",
+   "home": "Utah",
+   "away": "Miami",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": 1.5,
+     "spreadOpen": 2.5,
+     "homeMoneyline": 100.0,
+     "awayMoneyline": -120.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "QF",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-20T21:56:56Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.363779786887,
+    "homeMargin": -5.94799386,
+    "homePower": 0.834376,
+    "awayPower": 0.887398
+   }
+  },
+  {
+   "id": 401874320,
+   "week": 18,
+   "start": "2027-01-01T17:00Z",
+   "home": "Notre Dame",
+   "away": "Iowa",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": -9.5,
+     "spreadOpen": -10.0,
+     "homeMoneyline": -380.0,
+     "awayMoneyline": 300.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "QF",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-20T21:56:56Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.816534115842,
+    "homeMargin": 15.40441146,
+    "homePower": 0.943453,
+    "awayPower": 0.827135
+   }
+  },
+  {
+   "id": 401874342,
+   "week": 18,
+   "start": "2027-01-01T21:00Z",
+   "home": "Georgia",
+   "away": "BYU",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": -17.5,
+     "spreadOpen": -16.5,
+     "homeMoneyline": -900.0,
+     "awayMoneyline": 600.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "QF",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-20T21:56:56Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.885453736207,
+    "homeMargin": 20.53441863,
+    "homePower": 0.961355,
+    "awayPower": 0.812545
+   }
+  },
+  {
+   "id": 401874321,
+   "week": 18,
+   "start": "2027-01-02T01:00Z",
+   "home": "Wake Forest",
+   "away": "Texas",
+   "neutral": true,
+   "books": {
+    "DraftKings": {
+     "spread": 3.0,
+     "spreadOpen": 3.5,
+     "homeMoneyline": 140.0,
+     "awayMoneyline": -166.0,
+     "source": "ESPN scoreboard",
+     "retrieved_at": "2026-12-20T21:56:56Z"
+    }
+   },
+   "seasonType": "postseason",
+   "cfpRound": "QF",
+   "modelSnapshot": {
+    "lockedAt": "2026-12-20T21:56:56Z",
+    "recordedAt": "2026-12-20T21:56:56Z",
+    "basis": "latest eligible start-of-week ratings",
+    "modelFingerprint": "c19d92a74a6dc528",
+    "homeWinProbability": 0.560912947925,
+    "homeMargin": 2.61711484,
+    "homePower": 0.894331,
+    "awayPower": 0.873133
    }
   }
  ],
  "weekly_lock": {
-  "locked_at": "2026-12-08T05:44:18Z",
+  "locked_at": "2026-12-20T21:56:56Z",
   "cadence": "Monday 12:30 PM ET",
   "timezone": "America/New_York",
   "reason": "scheduled"

@@ -20,10 +20,11 @@ test('confirmed championship margins settle locked games without inventing score
   const schedule = read('schedule');
   const odds = read('odds');
   const championshipWeekend = read('championship_weekend');
+  const postseason = read('postseason');
   const marketGames = odds.weekly.filter(g => g.books?.DraftKings);
   const block = source.slice(source.indexOf('  const finals = new Map('),
     source.indexOf('  /* ---------- CFBD Model Pick'));
-  const ctx = vm.createContext({schedule, odds, championshipWeekend, marketGames});
+  const ctx = vm.createContext({schedule, odds, championshipWeekend, postseason, marketGames});
   vm.runInContext(block + '\nthis.results = finals;', ctx);
   for (const title of championshipWeekend.games.filter(g => Number.isFinite(g.result))) {
     const final = ctx.results.get(Number(title.id));
@@ -35,7 +36,28 @@ test('confirmed championship margins settle locked games without inventing score
     assert.equal(final.marginOnly, true);
   }
   assert.equal(ctx.results.size, schedule.filter(g => g.f && g.id != null).length +
-    championshipWeekend.games.filter(g => Number.isFinite(g.result)).length);
+    championshipWeekend.games.filter(g => Number.isFinite(g.result)).length +
+    postseason.games.filter(g => g.f).length);
+  // CFP finals grade the board row with the same ESPN id.
+  for (const g of postseason.games.filter(g => g.f)) {
+    assert.deepEqual([ctx.results.get(g.id).home, ctx.results.get(g.id).away], [g.hp, g.ap]);
+    assert(marketGames.some(q => q.id === g.id && q.cfpRound === g.r), `no board row for ${g.id}`);
+  }
+});
+test('every postseason board row is a CFP game on its own calendar-week slate', () => {
+  const odds = JSON.parse(fs.readFileSync(require.resolve('../viz/data/odds.json'), 'utf8'));
+  const post = odds.weekly.filter(g => g.seasonType === 'postseason');
+  assert(post.length >= 8);
+  for (const g of post) {
+    assert(['R1', 'QF', 'SF', 'F'].includes(g.cfpRound), `bowl or unknown round ${g.id}`);
+    assert(Number.isInteger(g.id), `non-numeric id ${g.id}`);
+    assert(g.week > 15, `postseason row ${g.id} shares a regular week`);
+    assert(g.modelSnapshot, `no model number for ${g.id}`);
+  }
+  const weeks = new Map();
+  for (const g of post) weeks.set(g.cfpRound, (weeks.get(g.cfpRound) || new Set()).add(g.week));
+  for (const [round, set] of weeks) assert.equal(set.size, 1, `${round} spans weeks`);
+  assert.notEqual([...weeks.get('R1')][0], [...weeks.get('QF')][0]);
 });
 test('locked bets remain visible throughout the week and after kickoff without quote checks', () => {
   for (const day of ['06', '10', '12']) {
