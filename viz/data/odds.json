@@ -33,7 +33,7 @@
   },
   "cfbd_lines": {
    "book": "DraftKings",
-   "as_of": "2026-12-20T21:56:56Z",
+   "as_of": "2026-12-21T23:43:35Z",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
    "timestamp_semantics": "weekly board lock; Monday 12:30 PM ET",
    "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback"
@@ -36014,16 +36014,16 @@
      "homeMoneyline": 100.0,
      "awayMoneyline": -120.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-12-20T21:56:56Z"
+     "retrieved_at": "2026-12-21T23:43:35Z"
     }
    },
    "seasonType": "postseason",
    "cfpRound": "QF",
    "modelSnapshot": {
-    "lockedAt": "2026-12-20T21:56:56Z",
-    "recordedAt": "2026-12-20T21:56:56Z",
+    "lockedAt": "2026-12-21T23:43:35Z",
+    "recordedAt": "2026-12-21T23:43:35Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "c19d92a74a6dc528",
+    "modelFingerprint": "4c0a19bad2f50a2b",
     "homeWinProbability": 0.363779786887,
     "homeMargin": -5.94799386,
     "homePower": 0.834376,
@@ -36044,16 +36044,16 @@
      "homeMoneyline": -380.0,
      "awayMoneyline": 300.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-12-20T21:56:56Z"
+     "retrieved_at": "2026-12-21T23:43:35Z"
     }
    },
    "seasonType": "postseason",
    "cfpRound": "QF",
    "modelSnapshot": {
-    "lockedAt": "2026-12-20T21:56:56Z",
-    "recordedAt": "2026-12-20T21:56:56Z",
+    "lockedAt": "2026-12-21T23:43:35Z",
+    "recordedAt": "2026-12-21T23:43:35Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "c19d92a74a6dc528",
+    "modelFingerprint": "4c0a19bad2f50a2b",
     "homeWinProbability": 0.816534115842,
     "homeMargin": 15.40441146,
     "homePower": 0.943453,
@@ -36074,16 +36074,16 @@
      "homeMoneyline": -900.0,
      "awayMoneyline": 600.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-12-20T21:56:56Z"
+     "retrieved_at": "2026-12-21T23:43:35Z"
     }
    },
    "seasonType": "postseason",
    "cfpRound": "QF",
    "modelSnapshot": {
-    "lockedAt": "2026-12-20T21:56:56Z",
-    "recordedAt": "2026-12-20T21:56:56Z",
+    "lockedAt": "2026-12-21T23:43:35Z",
+    "recordedAt": "2026-12-21T23:43:35Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "c19d92a74a6dc528",
+    "modelFingerprint": "4c0a19bad2f50a2b",
     "homeWinProbability": 0.885453736207,
     "homeMargin": 20.53441863,
     "homePower": 0.961355,
@@ -36104,16 +36104,16 @@
      "homeMoneyline": 140.0,
      "awayMoneyline": -166.0,
      "source": "ESPN scoreboard",
-     "retrieved_at": "2026-12-20T21:56:56Z"
+     "retrieved_at": "2026-12-21T23:43:35Z"
     }
    },
    "seasonType": "postseason",
    "cfpRound": "QF",
    "modelSnapshot": {
-    "lockedAt": "2026-12-20T21:56:56Z",
-    "recordedAt": "2026-12-20T21:56:56Z",
+    "lockedAt": "2026-12-21T23:43:35Z",
+    "recordedAt": "2026-12-21T23:43:35Z",
     "basis": "latest eligible start-of-week ratings",
-    "modelFingerprint": "c19d92a74a6dc528",
+    "modelFingerprint": "4c0a19bad2f50a2b",
     "homeWinProbability": 0.560912947925,
     "homeMargin": 2.61711484,
     "homePower": 0.894331,
@@ -36122,7 +36122,7 @@
   }
  ],
  "weekly_lock": {
-  "locked_at": "2026-12-20T21:56:56Z",
+  "locked_at": "2026-12-21T23:43:35Z",
   "cadence": "Monday 12:30 PM ET",
   "timezone": "America/New_York",
   "reason": "scheduled"
