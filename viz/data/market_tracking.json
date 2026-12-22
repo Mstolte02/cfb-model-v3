@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-21T23:43:35Z",
+  "checked_at": "2026-12-22T00:46:06Z",
   "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
   "results_source": "ESPN scoreboard",
   "lines_checked_this_check": true,
-  "lines_last_checked_at": "2026-12-21T23:43:35Z",
+  "lines_last_checked_at": "2026-12-22T00:46:06Z",
   "quote_events": 21111,
-  "successful_checks": 400,
+  "successful_checks": 401,
   "changed_quotes_this_check": 0,
   "games_with_quotes": 1577,
   "books_with_quotes": [
@@ -19,14 +19,14 @@
     "uncertainty_gate": "80% Jeffreys lower bound > best-price break-even + 1pp",
     "status": "forward research; never an automatic bet"
   },
-  "weekly_board_updated_this_check": true,
+  "weekly_board_updated_this_check": false,
   "weekly_board_lock": {
     "locked_at": "2026-12-21T23:43:35Z",
     "cadence": "Monday 12:30 PM ET",
     "timezone": "America/New_York",
     "reason": "scheduled"
   },
-  "frozen_model_snapshots_this_check": 4,
+  "frozen_model_snapshots_this_check": 0,
   "current_candidates": [],
   "entries": 27,
   "new_entries_this_check": 0,
