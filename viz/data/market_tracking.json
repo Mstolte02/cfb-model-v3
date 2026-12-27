@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-27T05:57:43Z",
+  "checked_at": "2026-12-27T13:34:59Z",
   "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
   "results_source": "ESPN scoreboard",
   "lines_checked_this_check": true,
-  "lines_last_checked_at": "2026-12-27T05:57:43Z",
+  "lines_last_checked_at": "2026-12-27T13:34:59Z",
   "quote_events": 21113,
-  "successful_checks": 414,
-  "changed_quotes_this_check": 1,
+  "successful_checks": 415,
+  "changed_quotes_this_check": 0,
   "games_with_quotes": 1577,
   "books_with_quotes": [
     "Bovada",
