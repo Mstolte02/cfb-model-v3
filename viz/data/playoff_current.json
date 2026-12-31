@@ -823,7 +823,7 @@
       "qf": 0.5627,
       "sf": 0.0658,
       "final": 0.0223,
-      "champ": 0.0058,
+      "champ": 0.0059,
       "seeds": [
         0.0,
         0.0,
@@ -1711,7 +1711,7 @@
       "qf": 1.0,
       "sf": 0.87985,
       "final": 0.6975,
-      "champ": 0.4843,
+      "champ": 0.4857,
       "seeds": [
         1.0,
         0.0,
@@ -2114,8 +2114,8 @@
       "bye": 0.0,
       "qf": 0.3335,
       "sf": 0.06045,
-      "final": 0.025,
-      "champ": 0.00505,
+      "final": 0.0256,
+      "champ": 0.00515,
       "seeds": [
         0.0,
         0.0,
@@ -3000,10 +3000,10 @@
       "conf_champ": 0,
       "playoff": 1.0,
       "bye": 0.0,
-      "qf": 0.7399,
-      "sf": 0.4742,
-      "final": 0.171,
-      "champ": 0.0545,
+      "qf": 0.7076,
+      "sf": 0.39175,
+      "final": 0.12805,
+      "champ": 0.0367,
       "seeds": [
         0.0,
         0.0,
@@ -3988,8 +3988,8 @@
       "bye": 1.0,
       "qf": 1.0,
       "sf": 0.7767,
-      "final": 0.5896,
-      "champ": 0.29025,
+      "final": 0.5974,
+      "champ": 0.29395,
       "seeds": [
         0.0,
         0.0,
@@ -5317,8 +5317,8 @@
       "bye": 0.0,
       "qf": 0.6665,
       "sf": 0.16285,
-      "final": 0.0839,
-      "champ": 0.0208,
+      "final": 0.08465,
+      "champ": 0.02065,
       "seeds": [
         0.0,
         0.0,
@@ -5373,7 +5373,7 @@
       "qf": 0.85265,
       "sf": 0.3734,
       "final": 0.09095,
-      "champ": 0.0335,
+      "champ": 0.0338,
       "seeds": [
         0.0,
         0.0,
@@ -5523,9 +5523,9 @@
       "conf_champ": 0,
       "playoff": 1.0,
       "bye": 0.0,
-      "qf": 0.2601,
-      "sf": 0.118,
-      "final": 0.02655,
+      "qf": 0.2924,
+      "sf": 0.12275,
+      "final": 0.0277,
       "champ": 0.00545,
       "seeds": [
         0.0,
@@ -6118,9 +6118,9 @@
       "playoff": 1.0,
       "bye": 1.0,
       "qf": 1.0,
-      "sf": 0.4078,
-      "final": 0.10395,
-      "champ": 0.02245,
+      "sf": 0.4855,
+      "final": 0.1366,
+      "champ": 0.0344,
       "seeds": [
         0.0,
         1.0,
@@ -6469,7 +6469,7 @@
       "qf": 1.0,
       "sf": 0.60325,
       "final": 0.1669,
-      "champ": 0.0722,
+      "champ": 0.0726,
       "seeds": [
         0.0,
         0.0,
@@ -7081,7 +7081,7 @@
   "committee_model_revision": "unified-nonlinear-opponent-margin-2026-11-21",
   "simulation_scope": "official-bracket-playoffs",
   "postseason_simulated": true,
-  "generated_at": "2026-12-30T19:43:50Z",
+  "generated_at": "2026-12-31T06:46:59Z",
   "championship_games": [
     {
       "conference": "Big 12",
