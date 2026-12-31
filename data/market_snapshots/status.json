@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-30T19:41:59Z",
+  "checked_at": "2026-12-31T06:45:06Z",
   "source": "ESPN scoreboard (DraftKings); CFBD /lines fallback",
   "timestamp_semantics": "retrieval time, not sportsbook quote time",
-  "games": 1577,
-  "quotes": 2471,
+  "games": 1576,
+  "quotes": 2470,
   "changed_quotes": 1,
-  "payload_hash": "6a776aba031a84d7c67ad32a5b4698e655395baf47e26e5d11e7217503b8f439"
+  "payload_hash": "3df41c89448da3046791178c6abd46c1fc4c0119d5c130e664e66c613bce48c6"
 }
